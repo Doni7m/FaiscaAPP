@@ -1,0 +1,22 @@
+<!-- @dsCard group="Controles" height=260 -->
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>TextField — preview</title></head>
+<body>
+<div id="root" class="fa-grain">
+<div class="fa-row" style="align-items:flex-start;gap:32px">
+  <div class="fa-field" style="width:300px">
+    <label class="fa-label" for="em1">E-mail</label>
+    <input class="fa-input" id="em1" type="email" placeholder="voce@exemplo.com" autocomplete="email">
+    <p class="fa-help">Mandamos um link de acesso. Sem senha.</p>
+  </div>
+  <div class="fa-field" style="width:300px">
+    <label class="fa-label" for="em2">E-mail</label>
+    <input class="fa-input" id="em2" type="email" value="doni@" aria-invalid="true" aria-describedby="em2e">
+    <p class="fa-error" id="em2e">Falta o resto do e-mail, depois do @.</p>
+  </div>
+</div>
+</div>
+<script>/* estático: só HTML + classes fa-* */</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Faísca</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .brasa { fill: var(--brasa); }
+  .ink { fill: var(--ink); }
+  .soft { fill: var(--brasa-soft); }
+  .blk { rx: var(--radius-lg); }
+  .ray { stroke: var(--brasa); stroke-width: 12; stroke-linecap: round; fill: none; }
+  .words { position: absolute; left: 32px; bottom: 32px; max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: 120px; line-height: .92; letter-spacing: -0.02em; color: var(--ink); }
+  .name span { color: var(--brasa-text); }
+  .tag { margin: 8px 0 0 4px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brasa 160×248 bled off the top (identity, largest) · ink 200×168 (papel in Carvão, carvão in Papel) · brasa-soft 112×112 bled off the right edge — ≈ 40% of 960×288
+  arrangement one tall brasa slab with two satellites, bottoms on one line at y=232 (space-8 − space-2 above the edge), space-4 gutters
+  pattern     literal motif, the logo's spark: six round-capped rays (pills) and a disc built from radius-pill, in brasa over the ink block — the brand is literally "a spark"
+  scales      gutters space-4 (16), insets space-5 (24), corners radius-lg (22), rays 12 wide = pills (radius-pill)
+-->
+<rect class="brasa blk" x="24" y="-16" width="160" height="248" rx="22"/>
+<rect class="ink blk" x="200" y="64" width="200" height="168" rx="22"/>
+<rect class="soft blk" x="416" y="120" width="112" height="112" rx="22"/>
+<g transform="translate(240 88) scale(1.2)">
+  <line class="ray" x1="50" y1="28" x2="50" y2="8"/>
+  <line class="ray" x1="68" y1="37.4" x2="80" y2="29"/>
+  <line class="ray" x1="70.7" y1="57.5" x2="88" y2="64"/>
+  <line class="ray" x1="53.8" y1="71.7" x2="55.8" y2="83"/>
+  <line class="ray" x1="32" y1="62.6" x2="18.5" y2="72"/>
+  <line class="ray" x1="30.1" y1="40.7" x2="18.5" y2="35.3"/>
+  <circle class="brasa" cx="50" cy="50" r="13"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Fa<span>í</span>sca</h1>
+<p class="tag">Role o feed. Saia com repertório.</p>
+</div>
+</div>
+</body>
+</html>
