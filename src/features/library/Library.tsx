@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Button } from '../../components/Button'
 import { Chip } from '../../components/Chip'
 import { Icon } from '../../components/Icons'
-import { IdeaCard } from '../../components/IdeaCard'
+import { IdeaReading } from '../../components/IdeaCard'
 import { PageHeader } from '../../components/PageHeader'
 import { topics, type Idea } from '../../lib/data'
 
@@ -15,8 +15,7 @@ export function Library({ saved }: { saved: Idea[] }) {
   if (selected) {
     return <main className="fa-page fa-library-detail">
       <Button variant="ghost" onClick={() => setSelected(null)}><Icon name="voltar"/>Biblioteca</Button>
-      <IdeaCard idea={selected}/>
-      {selected.source.url && <a className="fa-btn fa-btn-outline" href={selected.source.url} target="_blank" rel="noreferrer">Consultar a fonte</a>}
+      <IdeaReading idea={selected}/>
     </main>
   }
 
@@ -34,7 +33,7 @@ export function Library({ saved }: { saved: Idea[] }) {
         {visible.map((idea) => <li key={idea.id}>
           <button className="fa-library-item" type="button" onClick={() => setSelected(idea)}>
             <span className="fa-meta">{idea.source.title}</span>
-            <span className="fa-idea">{idea.body}</span>
+            <span className="fa-idea">{idea.title}</span>
             <Icon name="avancar" size={20}/>
           </button>
         </li>)}

@@ -10,6 +10,7 @@ import { Onboarding, Ready } from '../features/onboarding/Onboarding'
 import { Profile } from '../features/profile/Profile'
 import { Streak } from '../features/streak/Streak'
 import { closeSession, finishOnboarding, getSaved, resetLocal, useLocal } from '../lib/local'
+import { signOut, supabase } from '../lib/supabase'
 import { PwaUpdate } from './PwaUpdate'
 
 function Information({ privacy }: { privacy: boolean }) {
@@ -43,6 +44,22 @@ export function App() {
     return () => window.clearTimeout(timer)
   }, [])
 
+  // Back from Google: Supabase restores the session from the URL, then we continue the usual entry flow.
+  const [signedInPending, setSignedInPending] = useState(false)
+  useEffect(() => {
+    if (!supabase) return
+    const { data } = supabase.auth.onAuthStateChange((event, session) => {
+      if (session && event === 'SIGNED_IN') setSignedInPending(true)
+    })
+    return () => data.subscription.unsubscribe()
+  }, [])
+
+  useEffect(() => {
+    if (!signedInPending || booting) return
+    setSignedInPending(false)
+    if (path === '/entrar') navigate(state.onboardingDone ? '/feed' : '/interesses', { replace: true })
+  }, [signedInPending, booting, path, state.onboardingDone, navigate])
+
   useEffect(() => {
     if (lastPath.current === '/feed' && !inFeed) {
       const result = closeSession()
@@ -65,6 +82,7 @@ export function App() {
   }
 
   function reset() {
+    void signOut()
     resetLocal()
     navigate('/entrar', { replace: true })
   }
@@ -82,7 +100,7 @@ export function App() {
         onHideNav={() => setNavVisible(false)} onSessionLimit={setSummary}/>)}/>
       <Route path="/biblioteca" element={authenticated(<Library saved={getSaved(state)}/>)}/>
       <Route path="/ofensiva" element={authenticated(<Streak state={state}/>)}/>
-      <Route path="/perfil" element={authenticated(<Profile state={state} onSignOut={() => navigate('/entrar', { replace: true })} onReset={reset}/>)}/>
+      <Route path="/perfil" element={authenticated(<Profile state={state} onSignOut={() => { void signOut(); navigate('/entrar', { replace: true }) }} onReset={reset}/>)}/>
       <Route path="/privacidade" element={<Information privacy/>}/>
       <Route path="/termos" element={<Information privacy={false}/>}/>
       <Route path="*" element={<Navigate to="/" replace/>}/>

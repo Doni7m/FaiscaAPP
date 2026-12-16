@@ -158,3 +158,43 @@ h1, h2, p { margin: 0; }
   .fa-splash .fa-wordmark { animation: none; }
   .fa-onboard-card { transition: none; }
 }
+
+/* Card com conteúdo: título, resumo, "Na prática" e acesso à leitura completa */
+.fa-card-copy > h2.fa-idea { margin: 0; text-wrap: balance; }
+.fa-card-summary { font-size: 1rem; line-height: 1.5; }
+.fa-card-practice { display: grid; gap: var(--space-1); padding: var(--space-3) var(--space-4); border-left: 3px solid var(--brasa); background: var(--brasa-soft); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+.fa-card-practice p { margin: 0; font-size: .9375rem; line-height: 1.45; color: var(--ink); }
+.fa-card-practice .fa-meta { color: var(--brasa-text); }
+.fa-card-papel .fa-card-practice { background: rgba(232, 93, 4, .09); }
+.fa-card-papel .fa-card-practice p { color: var(--on-papel); }
+.fa-card-brasa .fa-card-practice { border-color: var(--on-brasa); background: rgba(0, 0, 0, .12); }
+.fa-card-brasa .fa-card-practice p, .fa-card-brasa .fa-card-practice .fa-meta { color: var(--on-brasa); }
+.fa-card-more { display: inline-flex; align-items: center; gap: var(--space-1); min-height: 44px; padding: 0 var(--space-3); margin-right: calc(var(--space-3) * -1); border: 0; border-radius: var(--radius-pill); background: transparent; color: inherit; font: inherit; font-size: .875rem; font-weight: 600; cursor: pointer; }
+.fa-card-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.fa-card-more:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Leitura completa */
+.fa-detail { width: min(100%, 640px); max-width: 100%; height: 100dvh; max-height: 100%; margin: 0 auto; padding: 0; border: 0; background: var(--bg); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+.fa-detail::backdrop { background: rgba(21, 18, 15, .84); }
+.fa-detail-shell { position: relative; display: grid; gap: var(--space-6); padding: calc(var(--space-5) + env(safe-area-inset-top)) var(--space-5) calc(var(--space-6) + env(safe-area-inset-bottom)); }
+.fa-detail-close { position: sticky; top: var(--space-2); justify-self: end; margin-bottom: calc(var(--space-6) * -1 - 52px); z-index: 1; }
+.fa-reading { display: grid; gap: var(--space-4); }
+.fa-reading > p { margin: 0; font-size: 1.0625rem; line-height: 1.65; color: var(--ink-soft); max-width: 62ch; }
+.fa-reading > .fa-meta { color: var(--brasa-text); padding-right: 64px; }
+.fa-reading-title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.75rem, 6vw, 2.4rem); line-height: 1.12; text-wrap: balance; padding-right: 48px; }
+.fa-reading > .fa-reading-lede { font-size: 1.1875rem; line-height: 1.55; color: var(--ink); }
+.fa-reading-excerpt { margin: var(--space-2) 0; padding: var(--space-2) 0 var(--space-2) var(--space-4); border-left: 2px solid var(--line-strong); display: grid; gap: var(--space-2); }
+.fa-reading-excerpt blockquote { margin: 0; font-family: var(--font-serif); font-style: italic; font-size: 1.3rem; line-height: 1.35; }
+.fa-reading-box, .fa-reading-question, .fa-reading-source { display: grid; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-md); border: 1px solid var(--line); background: var(--surface); }
+.fa-reading-box h3, .fa-reading-question h3, .fa-reading-source h3 { margin: 0; }
+.fa-reading-box p, .fa-reading-question p, .fa-reading-source p { margin: 0; line-height: 1.55; }
+.fa-reading-practice { border-color: transparent; border-left: 3px solid var(--brasa); background: var(--brasa-soft); }
+.fa-reading-practice h3 { color: var(--brasa-text); }
+.fa-reading-question { background: var(--brasa); border-color: var(--brasa); color: var(--on-brasa); }
+.fa-reading-question h3 { color: var(--on-brasa); }
+.fa-reading-question p { font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.3; }
+.fa-reading-source { background: transparent; }
+.fa-reading-source p { font-size: .9375rem; color: var(--ink-soft); }
+.fa-reading-source a { color: var(--brasa-text); font-weight: 600; justify-self: start; min-height: 44px; display: inline-flex; align-items: center; }
+.fa-reading-pd { color: var(--ink-muted); }
+.fa-library-detail .fa-reading { width: 100%; }

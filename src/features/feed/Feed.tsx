@@ -5,7 +5,7 @@ import {
 } from 'react'
 import { IdeaCard } from '../../components/IdeaCard'
 import { Brand, Icon, type IconName } from '../../components/Icons'
-import { getThread, ideaById, ideas, sourceLabel, type Idea } from '../../lib/data'
+import { getThread, ideaById, ideas, shareText, sourceLabel, type Idea } from '../../lib/data'
 import {
   closeSession, pauseSessionClock, readLocal, readSession, rememberIdea, startSession, touchSession,
   track, useLocal, type SessionSummary,
@@ -253,7 +253,7 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
 }
 
 async function shareIdea(idea: Idea) {
-  const text = `${idea.body}\n\n${sourceLabel(idea)}`
+  const text = shareText(idea)
   if (navigator.share) {
     await navigator.share({ title: 'Faísca', text })
     return 'Compartilhada'
@@ -490,7 +490,7 @@ function ShareFallback({ idea, onExit }: { idea: Idea; onExit: () => void }) {
     <dialog ref={dialog} className="fa-share-fallback" aria-labelledby="fa-share-title" onClose={onExit}>
       <h2 id="fa-share-title">Passar a faísca</h2>
       <label htmlFor="fa-share-text">Copie a ideia para compartilhar.</label>
-      <textarea id="fa-share-text" readOnly value={`${idea.body}\n\n${sourceLabel(idea)}`}
+      <textarea id="fa-share-text" readOnly value={shareText(idea)}
         onFocus={event => event.currentTarget.select()}/>
       <button className="fa-btn fa-btn-outline" type="button" onClick={onExit}>Fechar</button>
     </dialog>

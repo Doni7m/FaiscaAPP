@@ -1,28 +1,115 @@
-import type { HTMLAttributes } from 'react'
-import { type Idea, sourceLabel, topicName } from '../lib/data'
+import { useLayoutEffect, useRef, useState, type HTMLAttributes } from 'react'
+import { createPortal } from 'react-dom'
+import { cardTypeLabel, type Idea, sourceLabel, topicName } from '../lib/data'
+import { Icon } from './Icons'
 
 type IdeaCardProps = HTMLAttributes<HTMLElement> & {
   idea: Idea
   variant?: 'papel' | 'dark' | 'brasa'
+  /** Only the headline, for decorative previews. */
+  compact?: boolean
+  onOpenDetail?: () => void
 }
 
-export function IdeaCard({ idea, variant, className = '', ...props }: IdeaCardProps) {
-  const tone = variant ?? (idea.card_type === 'curiosidade' ? 'dark' : idea.card_type === 'pergunta' ? 'brasa' : 'papel')
+export function cardTone(idea: Idea) {
+  return idea.card_type === 'curiosidade' ? 'dark' : idea.card_type === 'pergunta' ? 'brasa' : 'papel'
+}
+
+export function IdeaCard({ idea, variant, compact, onOpenDetail, className = '', ...props }: IdeaCardProps) {
+  const [detail, setDetail] = useState(false)
+  const tone = variant ?? cardTone(idea)
   const source = sourceLabel(idea)
+  const hasDetail = !compact && Boolean(idea.explanation || idea.example || idea.original_excerpt)
   return (
-    <article {...props} aria-label={source} className={`fa-card ${tone === 'dark' ? '' : 'fa-card-' + tone} ${className}`}>
+    <article {...props} aria-label={idea.title} className={`fa-card ${tone === 'dark' ? '' : 'fa-card-' + tone} ${className}`}>
       <header className="fa-card-source">
-        <span className="fa-meta">{source}</span>
-        {idea.reference && <span className="fa-card-reference">{idea.reference}</span>}
+        <span className="fa-meta">{cardTypeLabel(idea)} · {source}</span>
+        {idea.reference && !compact && <span className="fa-card-reference">{idea.reference}</span>}
       </header>
       <div className="fa-card-copy">
-        <p className="fa-idea">{idea.body}</p>
-        {idea.explanation && <p className="fa-body">{idea.explanation}</p>}
+        <h2 className="fa-idea">{idea.title}</h2>
+        {!compact && <p className="fa-body fa-card-summary">{idea.body}</p>}
+        {!compact && idea.practice && (
+          <div className="fa-card-practice">
+            <span className="fa-meta">Na prática</span>
+            <p>{idea.practice}</p>
+          </div>
+        )}
       </div>
       <footer className="fa-card-foot">
         <span className="fa-tag"><span className="fa-dot"/>{topicName(idea.topics[0])}</span>
-        <span className="fa-draft">Rascunho</span>
+        {hasDetail && (
+          <button type="button" className="fa-card-more" onClick={() => { onOpenDetail?.(); setDetail(true) }}>
+            Entender a fundo <Icon name="avancar" size={16}/>
+          </button>
+        )}
       </footer>
+      {detail && <IdeaDetail idea={idea} onExit={() => setDetail(false)}/>}
     </article>
+  )
+}
+
+/** The full lesson: explanation, example, original text, practice and a question. */
+export function IdeaReading({ idea }: { idea: Idea }) {
+  const paragraphs = (idea.explanation ?? '').split(/\n{2,}/).filter(Boolean)
+  return (
+    <div className="fa-reading">
+      <p className="fa-meta">{cardTypeLabel(idea)} · {idea.topics.map(topicName).join(' · ')}</p>
+      <h2 className="fa-reading-title">{idea.title}</h2>
+      <p className="fa-reading-lede">{idea.body}</p>
+      {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+      {idea.original_excerpt && (
+        <figure className="fa-reading-excerpt">
+          <blockquote>“{idea.original_excerpt}”</blockquote>
+          <figcaption className="fa-meta">{idea.source.author} · {idea.reference ?? idea.source.title}</figcaption>
+        </figure>
+      )}
+      {idea.example && (
+        <section className="fa-reading-box">
+          <h3 className="fa-meta">Exemplo</h3>
+          <p>{idea.example}</p>
+        </section>
+      )}
+      {idea.practice && (
+        <section className="fa-reading-box fa-reading-practice">
+          <h3 className="fa-meta">Na prática</h3>
+          <p>{idea.practice}</p>
+        </section>
+      )}
+      {idea.question && (
+        <section className="fa-reading-question">
+          <h3 className="fa-meta">Para pensar</h3>
+          <p>{idea.question}</p>
+        </section>
+      )}
+      <footer className="fa-reading-source">
+        <h3 className="fa-meta">Fonte</h3>
+        <p>
+          {sourceLabel(idea)}{idea.reference ? ` — ${idea.reference}` : ''}
+          {idea.source.public_domain && <span className="fa-reading-pd"> · domínio público</span>}
+        </p>
+        {idea.source.url && <a href={idea.source.url} target="_blank" rel="noreferrer">Consultar a fonte</a>}
+      </footer>
+    </div>
+  )
+}
+
+function IdeaDetail({ idea, onExit }: { idea: Idea; onExit: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null)
+  useLayoutEffect(() => { ref.current?.showModal() }, [])
+  // Portal: keeps the feed's swipe and long-press listeners away from the reading view.
+  return createPortal(
+    <dialog ref={ref} className="fa-detail" aria-label={idea.title}
+      onCancel={event => { event.preventDefault(); onExit() }}
+      onPointerDown={event => event.stopPropagation()} onPointerUp={event => event.stopPropagation()} onContextMenu={event => event.stopPropagation()}>
+      <div className="fa-detail-shell">
+        <button type="button" className="fa-btn fa-btn-icon fa-detail-close" aria-label="Fechar leitura" onClick={onExit}>
+          <Icon name="fechar" size={20}/>
+        </button>
+        <IdeaReading idea={idea}/>
+        <button type="button" className="fa-btn fa-btn-outline fa-btn-block" onClick={onExit}>Fechar leitura</button>
+      </div>
+    </dialog>,
+    document.body,
   )
 }

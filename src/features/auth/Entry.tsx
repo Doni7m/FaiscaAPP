@@ -1,8 +1,10 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Brand, Icon, Mark, Wordmark } from '../../components/Icons'
 import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
 import { ideas } from '../../lib/data'
+import { signInWithGoogle, supabase } from '../../lib/supabase'
 
 export function Splash() {
   return (
@@ -17,7 +19,17 @@ export function Splash() {
 }
 
 export function Entry({ onEnter }: { onEnter: () => void }) {
-  const first = ideas[0]
+  const [error, setError] = useState('')
+  async function google() {
+    setError('')
+    try {
+      if (!(await signInWithGoogle())) onEnter()
+    } catch (reason) {
+      console.warn('[faisca] login com Google falhou', reason)
+      setError('Não foi possível abrir o login do Google. Use o acesso de teste por enquanto.')
+    }
+  }
+  const first = ideas.find((idea) => idea.id === 'esto-brevidade-vida') ?? ideas.find((idea) => idea.card_type === 'ideia') ?? ideas[0]
   const mechanics = ideas.find((idea) => idea.card_type === 'curiosidade' && idea.topics.includes('mecanica')) ?? ideas[1]
   return (
     <main className="fa-entry fa-grain">
@@ -30,18 +42,19 @@ export function Entry({ onEnter }: { onEnter: () => void }) {
           <div className="fa-entry-motif" aria-hidden="true"><Mark size={340}/></div>
           <article className="fa-card fa-entry-rear" aria-label={`${mechanics.source.author} · ${mechanics.source.title}`}>
             <span className="fa-meta">Curiosidade · Mecânica</span>
-            <p className="fa-idea">{mechanics.body}</p>
+            <p className="fa-idea">{mechanics.title}</p>
           </article>
-          <IdeaCard idea={{ ...first, body: 'Algumas horas somem sem que ninguém tome seu tempo.' }} className="fa-entry-front"/>
+          <IdeaCard idea={first} compact className="fa-entry-front"/>
         </div>
         <div className="fa-entry-copy">
           <h1>Role o feed.<br/>Saia com <em>repertório.</em></h1>
           <p>Ideias de livros, pensadores e curiosidades do dia a dia. Uma por tela, sem anúncios.</p>
           <div className="fa-entry-actions">
-            <Button variant="papel" onClick={onEnter}><span className="fa-g" aria-hidden="true">G</span>Continuar com Google</Button>
+            <Button variant="papel" onClick={() => void google()}><span className="fa-g" aria-hidden="true">G</span>Continuar com Google</Button>
             <Button variant="outline" onClick={onEnter}><Icon name="email"/>Receber link de acesso por e-mail</Button>
           </div>
-          <p className="fa-help">Os dois botões abrem o acesso de teste.</p>
+          {error ? <p className="fa-error" role="alert">{error}</p>
+            : <p className="fa-help">{supabase ? 'O link por e-mail ainda abre o acesso de teste.' : 'Os dois botões abrem o acesso de teste.'}</p>}
         </div>
       </div>
       <footer className="fa-entry-footer">

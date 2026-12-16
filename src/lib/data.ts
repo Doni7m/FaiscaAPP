@@ -1,4 +1,5 @@
 import seed from '../../supabase/seed/ideas.seed.json'
+import { supabase } from './supabase'
 
 export const topics = [
   { slug: 'filosofia', name: 'Filosofia' },
@@ -31,8 +32,16 @@ export interface Idea {
     public_domain: boolean
   }
   card_type: string
+  /** The idea in one line. */
+  title: string
+  /** Short summary that already teaches something. */
   body: string
+  /** What to do with it. */
+  practice: string | null
+  /** The full explanation, paragraphs separated by blank lines. */
   explanation: string | null
+  example: string | null
+  question: string | null
   original_excerpt: string | null
   reference: string | null
   topics: string[]
@@ -41,12 +50,51 @@ export interface Idea {
   status: string
 }
 
-export const ideas: Idea[] = seed.map((idea, index) => ({
-  ...idea,
-  id: String(index + 1),
-}))
+const cacheKey = 'faisca:ideas:v2'
 
-export const ideaById = new Map(ideas.map(idea => [idea.id, idea]))
+/** Live catalog. Filled once by loadIdeas() before the app renders. */
+export let ideas: Idea[] = seed as Idea[]
+export let ideaById = new Map(ideas.map(idea => [idea.id, idea]))
+export let catalogSource: 'supabase' | 'cache' | 'local' = 'local'
+
+function setCatalog(next: Idea[], from: typeof catalogSource) {
+  ideas = next
+  ideaById = new Map(next.map(idea => [idea.id, idea]))
+  catalogSource = from
+}
+
+function readCache(): Idea[] | null {
+  try {
+    const stored = localStorage.getItem(cacheKey)
+    const parsed = stored ? JSON.parse(stored) : null
+    return Array.isArray(parsed) && parsed.length ? parsed : null
+  } catch {
+    return null
+  }
+}
+
+/** Loads ideas from Supabase; falls back to the last copy fetched, then to the bundled seed. */
+export async function loadIdeas(timeoutMs = 4000) {
+  if (!supabase || !navigator.onLine) {
+    const cached = readCache()
+    if (cached) setCatalog(cached, 'cache')
+    return catalogSource
+  }
+  try {
+    const query = supabase.from('ideas_feed').select('*').order('thread_key').order('thread_order')
+    const timeout = new Promise<never>((_, reject) => window.setTimeout(() => reject(new Error('timeout')), timeoutMs))
+    const { data, error } = await Promise.race([query, timeout])
+    if (error) throw error
+    if (!data?.length) throw new Error('empty catalog')
+    setCatalog(data as Idea[], 'supabase')
+    try { localStorage.setItem(cacheKey, JSON.stringify(data)) } catch { /* storage full: keep in memory */ }
+  } catch (error) {
+    console.warn('[faisca] catálogo do Supabase indisponível, usando cópia local', error)
+    const cached = readCache()
+    if (cached) setCatalog(cached, 'cache')
+  }
+  return catalogSource
+}
 
 export function topicName(slug: string) {
   return topics.find(topic => topic.slug === slug)?.name ?? slug
@@ -56,6 +104,16 @@ export function sourceLabel(idea: Idea) {
   return [idea.source.author || (idea.card_type === 'curiosidade' ? 'Curiosidade' : null), idea.source.title]
     .filter(Boolean)
     .join(' · ')
+}
+
+export function cardTypeLabel(idea: Idea) {
+  return idea.card_type === 'curiosidade' ? 'Curiosidade' : idea.card_type === 'pergunta' ? 'Pergunta' : 'Ideia'
+}
+
+export function shareText(idea: Idea) {
+  return [idea.title, idea.body, idea.practice && `Na prática: ${idea.practice}`, `— ${sourceLabel(idea)}`]
+    .filter(Boolean)
+    .join('\n\n')
 }
 
 export function getThread(idea: Idea) {
