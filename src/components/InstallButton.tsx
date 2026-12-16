@@ -18,7 +18,12 @@ function AddGlyph() {
   </svg>
 }
 
-export function InstallButton({ variant = 'outline', className = '' }: { variant?: 'outline' | 'primary' | 'papel' | 'ghost'; className?: string }) {
+export function InstallButton({ variant = 'outline', compact, className = '' }: {
+  variant?: 'outline' | 'primary' | 'papel' | 'ghost'
+  /** Small pill for headers. */
+  compact?: boolean
+  className?: string
+}) {
   const mode = useInstallMode()
   const dialog = useRef<HTMLDialogElement>(null)
   if (mode === 'installed') return null
@@ -28,8 +33,9 @@ export function InstallButton({ variant = 'outline', className = '' }: { variant
   }
 
   return <>
-    <Button variant={variant} className={`fa-install-button ${className}`} onClick={() => void install()}>
-      <AddGlyph/>Instalar o Faísca no aparelho
+    <Button variant={variant} className={`fa-install-button ${compact ? 'fa-btn-sm fa-install-compact' : ''} ${className}`}
+      aria-label={compact ? 'Instalar o Faísca no aparelho' : undefined} onClick={() => void install()}>
+      <AddGlyph/>{compact ? 'Instalar app' : 'Instalar o Faísca no aparelho'}
     </Button>
     <dialog ref={dialog} className="fa-dialog fa-install" aria-labelledby="fa-install-title"
       onClick={event => { if (event.target === dialog.current) dialog.current?.close() }}>

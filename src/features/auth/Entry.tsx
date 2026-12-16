@@ -36,7 +36,7 @@ export function Entry({ onEnter }: { onEnter: () => void }) {
     <main className="fa-entry fa-grain">
       <header className="fa-entry-header">
         <Brand/>
-        <span className="fa-meta fa-preview"><span className="fa-dot"/>Prévia local</span>
+        <InstallButton variant="outline" compact/>
       </header>
       <div className="fa-entry-main">
         <div className="fa-entry-deck" aria-label="Exemplos do feed">
@@ -54,13 +54,12 @@ export function Entry({ onEnter }: { onEnter: () => void }) {
             <Button variant="papel" onClick={() => void google()}><span className="fa-g" aria-hidden="true">G</span>Continuar com Google</Button>
             <Button variant="outline" onClick={onEnter}><Icon name="email"/>Receber link de acesso por e-mail</Button>
           </div>
-          <InstallButton variant="ghost" className="fa-entry-install"/>
           {error ? <p className="fa-error" role="alert">{error}</p>
             : <p className="fa-help">{supabase ? 'O link por e-mail ainda abre o acesso de teste.' : 'Os dois botões abrem o acesso de teste.'}</p>}
         </div>
       </div>
       <footer className="fa-entry-footer">
-        <p>Sem senha guardada. Seus dados ficam no aparelho.</p>
+        <p>Sem senha guardada. Com o Google, seus temas e preferências ficam salvos na sua conta.</p>
         <nav aria-label="Informações"><Link to="/termos">Termos</Link><Link to="/privacidade">Privacidade</Link></nav>
       </footer>
     </main>

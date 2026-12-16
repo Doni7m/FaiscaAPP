@@ -100,6 +100,11 @@ export function finishOnboarding(choices: Record<string, boolean>) {
   })
 }
 
+/** Brings back the choices saved in the account (sign-in on a new device). */
+export function restoreAccount(saved: Pick<LocalState, 'theme' | 'dailyGoal' | 'interests' | 'weights'>) {
+  writeLocal({ ...local, ...saved, weights: { ...local.weights, ...saved.weights }, onboardingDone: true })
+}
+
 export function setPreferences(preferences: Partial<Pick<LocalState, 'theme' | 'dailyGoal' | 'interests'>>) {
   const weights = { ...local.weights }
   if (preferences.interests) {
