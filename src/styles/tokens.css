@@ -1,0 +1,152 @@
+/* Faísca Design System — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --bg: #15120f; /* Fundo da tela. O app abre sempre no tema Carvão; o Papel é opcional nas configurações. */
+  --surface: #1f1a16; /* Campos de texto, folhas e áreas um nível acima do fundo. */
+  --surface-raised: #26201b; /* Cards escuros do feed, botão de ícone, painéis. */
+  --line: #3a332d; /* Divisórias e bordas de cards. Decorativa: nunca é o único sinal de um controle. */
+  --line-strong: #6b6259; /* Borda de controles (campo, chip, botão contorno). Passa 3:1 contra bg em ambos os temas. */
+  --ink: #f3ede3; /* Texto principal sobre bg, surface e surface-raised. */
+  --ink-soft: #cfc6ba; /* Texto de apoio, corpo de cards escuros, subtítulos. */
+  --ink-muted: #a89f94; /* Metadados (autor, fonte, tema), legendas, placeholder. Passa 4.5:1 sobre bg. */
+  --brasa: #ff5a1f; /* A cor da marca. Preenchimentos: botão principal, logo, dia de ofensiva cumprido, chip ativo. Uma ação brasa por tela. */
+  --brasa-text: #ff6a33; /* Brasa como TEXTO (palavra destacada, contador de ofensiva). No tema Papel escurece para passar 4.5:1. */
+  --on-brasa: #15120f; /* Texto e ícones sobre fundo brasa. Nunca branco. */
+  --brasa-soft: #3a2116; /* Fundo suave de selos e da pílula de ofensiva; o texto por cima é brasa-text. */
+  --papel: #f3ede3; /* O card claro do feed (ideia em destaque) e o botão do Google. Igual nos dois temas. */
+  --on-papel: #15120f; /* Texto principal sobre papel. */
+  --on-papel-soft: #3d3630; /* Texto de apoio sobre papel. */
+  --on-papel-muted: #6b6259; /* Metadados mono sobre papel (5.2:1). */
+  --success: #6fcf8e; /* Só confirmação (ideia guardada, link enviado). Pequeno, nunca decorativo. */
+  --danger: #ff7a7a; /* Só erro de campo ou falha. Pequeno, nunca decorativo. */
+  --focus: #ff5a1f; /* Anel de foco do teclado: 2px, afastado 3px do controle. */
+  --shadow-card: 0 18px 40px rgba(0,0,0,0.45); /* Só no card papel e em cards empilhados (onboarding). O resto do sistema usa bordas, não sombras. */
+}
+[data-theme="light"] {
+  --bg: #f3ede3;
+  --surface: #fbf8f2;
+  --surface-raised: #ffffff;
+  --line: #ddd4c7;
+  --line-strong: #8a7f73;
+  --ink: #15120f;
+  --ink-soft: #3d3630;
+  --ink-muted: #6b6259;
+  --brasa: #ff5a1f;
+  --brasa-text: #b33a0b;
+  --on-brasa: #15120f;
+  --brasa-soft: #ffe3d6;
+  --papel: #f3ede3;
+  --on-papel: #15120f;
+  --on-papel-soft: #3d3630;
+  --on-papel-muted: #6b6259;
+  --success: #1f7a3e;
+  --danger: #b42318;
+  --focus: #b33a0b;
+  --shadow-card: 0 12px 32px rgba(21,18,15,0.14);
+}
+:root {
+  --space-1: 4px; /* Entre ícone e texto colados. */
+  --space-2: 8px; /* Entre rótulo e campo; dentro de chips. */
+  --space-3: 12px; /* Entre botões empilhados. */
+  --space-4: 16px; /* Padding de campos e cards pequenos. */
+  --space-5: 24px; /* Margem lateral da tela no celular; padding de cards do feed. */
+  --space-6: 32px; /* Entre blocos de uma tela. */
+  --space-7: 48px; /* Respiro acima de títulos grandes. */
+  --space-8: 64px; /* Margem de páginas no desktop. */
+  --radius-sm: 8px; /* Botões pequenos, selos. */
+  --radius-md: 16px; /* Botões, campos. */
+  --radius-lg: 22px; /* Cards de ideia e folhas. */
+  --radius-xl: 38px; /* Ícone do app (168px). */
+  --radius-pill: 999px; /* Chips, pílula de ofensiva, botão de ícone redondo. */
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --text-display: 400 56px/1 var(--font-serif); /* Títulos de tela grandes: login, fim de sessão. */
+  --text-headline: 400 40px/1.05 var(--font-serif); /* Título de seção e onboarding. */
+  --text-idea: 400 28px/1.15 var(--font-serif); /* O texto de uma ideia no feed. Máximo de 3 frases. */
+  --text-quote: italic 400 24px/1.2 var(--font-serif); /* Trecho original citado, sempre com autor e obra. */
+  --text-title: 600 20px/26px var(--font-sans); /* Título de barra e de folha. */
+  --text-button: 600 16px/20px var(--font-sans); /* Rótulo de botão. */
+  --text-body: 400 16px/24px var(--font-sans); /* Texto corrido de interface. */
+  --text-small: 400 14px/20px var(--font-sans); /* Ajuda, chips, rótulos de campo. */
+  --text-caption: 400 12px/16px var(--font-sans); /* Rodapés e notas legais. */
+  --text-label: 500 12px/16px var(--font-mono); /* Autor, obra e tema no topo do card. Sempre maiúsculas. */
+  --text-overline: 500 11px/14px var(--font-mono); /* Rótulos curtos de seção e estados de carregamento. */
+}
+.display {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.headline {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  line-height: 1.05;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.idea {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.quote {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.title {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+.overline {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}

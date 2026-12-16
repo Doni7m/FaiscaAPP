@@ -1,0 +1,39 @@
+import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
+import { VitePWA } from 'vite-plugin-pwa'
+
+export default defineConfig({
+  plugins: [
+    react(),
+    VitePWA({
+      injectRegister: false,
+      registerType: 'autoUpdate',
+      manifest: {
+        id: '/',
+        name: 'Faísca',
+        short_name: 'Faísca',
+        description: 'Ideias de livros, pensadores e curiosidades do dia a dia.',
+        display: 'standalone',
+        orientation: 'portrait',
+        background_color: '#15120F',
+        theme_color: '#15120F',
+        start_url: '/',
+        scope: '/',
+        lang: 'pt-BR',
+        icons: [
+          { src: '/icons/faisca-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: '/icons/faisca-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: '/icons/faisca-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,woff2}', 'icons/faisca-180.png'],
+        navigateFallback: 'index.html',
+        cleanupOutdatedCaches: true,
+        // The app registers the worker itself and prompts after activation.
+        clientsClaim: true,
+        skipWaiting: true,
+      },
+    }),
+  ],
+})

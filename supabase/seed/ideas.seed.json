@@ -1,0 +1,656 @@
+[
+  {
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    },
+    "card_type": "ideia",
+    "body": "Algumas horas somem sem que ninguém tome seu tempo. Sêneca convida você a perceber por onde o dia escapa e a reservar parte dele para o que importa.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Carta 1, §§1–3",
+    "topics": [
+      "estoicismo",
+      "filosofia",
+      "habitos"
+    ],
+    "thread_key": "seneca-cartas",
+    "thread_order": 1,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Como funcionam os carros elétricos",
+      "author": "Departamento de Energia dos EUA",
+      "public_domain": false,
+      "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+    },
+    "card_type": "curiosidade",
+    "body": "No carro elétrico, a bateria guarda energia e o motor faz as rodas girarem.",
+    "explanation": "O motor converte energia elétrica em movimento. A transmissão leva esse movimento até as rodas.",
+    "original_excerpt": null,
+    "reference": "Motor elétrico de tração e transmissão",
+    "topics": [
+      "mecanica",
+      "carros-e-motores",
+      "tecnologia"
+    ],
+    "thread_key": "carro-eletrico",
+    "thread_order": 1,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Fatos sobre a Lua",
+      "author": "NASA",
+      "public_domain": false,
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    "card_type": "curiosidade",
+    "body": "O pedaço iluminado da Lua parece crescer e encolher ao longo do mês.",
+    "explanation": "Conforme a Lua orbita a Terra, muda o ângulo de onde vemos a parte iluminada pelo Sol.",
+    "original_excerpt": null,
+    "reference": "Órbita e rotação",
+    "topics": [
+      "ciencia",
+      "natureza"
+    ],
+    "thread_key": "lua-nasa",
+    "thread_order": 1,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "livro",
+      "title": "Manual de Epicteto",
+      "author": "Epicteto",
+      "public_domain": true,
+      "url": "https://classics.mit.edu/Epictetus/epicench.html"
+    },
+    "card_type": "ideia",
+    "body": "Você pode preparar uma boa conversa. A reação de quem ouve depende da outra pessoa. Epicteto propõe separar sua parte daquilo que você não pode decidir.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "§1",
+    "topics": [
+      "estoicismo",
+      "comunicacao",
+      "filosofia"
+    ],
+    "thread_key": "epicteto-manual",
+    "thread_order": 1,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    },
+    "card_type": "ideia",
+    "body": "Dê tempo para uma leitura fazer efeito. Sêneca sugere ficar com poucos autores por vez e levar uma ideia de cada leitura para pensar durante o dia.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Carta 2, §§2–5",
+    "topics": [
+      "estoicismo",
+      "habitos",
+      "filosofia"
+    ],
+    "thread_key": "seneca-cartas",
+    "thread_order": 2,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "O dia dos dois meios-dias",
+      "author": "Biblioteca do Congresso dos EUA",
+      "public_domain": false,
+      "url": "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons"
+    },
+    "card_type": "curiosidade",
+    "body": "Em 1883, algumas cidades dos Estados Unidos tiveram dois meios-dias no mesmo dia.",
+    "explanation": "As ferrovias passaram a usar horários padronizados. Em algumas cidades, o meio-dia do relógio local e o do novo fuso caíram em momentos diferentes.",
+    "original_excerpt": null,
+    "reference": "A adoção da hora-padrão ferroviária em 18 de novembro de 1883",
+    "topics": [
+      "historia",
+      "negocios",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Ação capilar e água",
+      "author": "Serviço Geológico dos EUA",
+      "public_domain": false,
+      "url": "https://www.usgs.gov/water-science-school/science/capillary-action-and-water"
+    },
+    "card_type": "curiosidade",
+    "body": "Quando a ponta de um papel-toalha encosta na água, a parte molhada sobe pelas fibras.",
+    "explanation": "A água se agarra às fibras e suas moléculas mantêm contato entre si. Assim, ela avança pelos espaços estreitos do papel.",
+    "original_excerpt": null,
+    "reference": "Ação capilar no papel-toalha",
+    "topics": [
+      "ciencia",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Como funcionam os carros elétricos",
+      "author": "Departamento de Energia dos EUA",
+      "public_domain": false,
+      "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+    },
+    "card_type": "curiosidade",
+    "body": "Um carro elétrico pode recuperar parte da energia enquanto desacelera.",
+    "explanation": "Na frenagem regenerativa, o movimento das rodas aciona um gerador. Parte da energia elétrica produzida volta para a bateria.",
+    "original_excerpt": null,
+    "reference": "Motor gerador elétrico e frenagem regenerativa",
+    "topics": [
+      "mecanica",
+      "carros-e-motores",
+      "tecnologia"
+    ],
+    "thread_key": "carro-eletrico",
+    "thread_order": 2,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Fatos sobre a Lua",
+      "author": "NASA",
+      "public_domain": false,
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    "card_type": "curiosidade",
+    "body": "Da Terra, vemos quase sempre a mesma face da Lua, embora ela gire sobre si mesma.",
+    "explanation": "Uma rotação da Lua leva o mesmo tempo que uma volta dela em torno da Terra.",
+    "original_excerpt": null,
+    "reference": "Rotação sincronizada",
+    "topics": [
+      "ciencia",
+      "natureza"
+    ],
+    "thread_key": "lua-nasa",
+    "thread_order": 2,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "ensaio",
+      "title": "A importância de recuperar informações da memória",
+      "author": "Jeffrey Karpicke e Henry Roediger",
+      "public_domain": false,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+    },
+    "card_type": "ideia",
+    "body": "Em um experimento com vocabulário de outra língua, os estudantes que tentavam lembrar as traduções durante o estudo recordaram mais palavras no teste uma semana depois do que os que apenas as releram.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Experimento de aprendizagem de vocabulário",
+    "topics": [
+      "psicologia",
+      "linguas",
+      "habitos"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    },
+    "card_type": "ideia",
+    "body": "Sêneca sugere conhecer alguém antes de confiar assuntos pessoais. Uma vez estabelecida a amizade, conversar com franqueza é parte de cuidar dela.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Carta 3, §§1–3",
+    "topics": [
+      "estoicismo",
+      "comunicacao",
+      "filosofia"
+    ],
+    "thread_key": "seneca-cartas",
+    "thread_order": 3,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "ensaio",
+      "title": "Tutorial de alternativas para imagens",
+      "author": "W3C",
+      "public_domain": false,
+      "url": "https://www.w3.org/WAI/tutorials/images/"
+    },
+    "card_type": "ideia",
+    "body": "Se a imagem de uma lupa serve de botão, a descrição que importa é Buscar. Quem usa leitor de tela precisa saber o que o botão faz.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Imagens funcionais",
+    "topics": [
+      "tecnologia",
+      "comunicacao",
+      "arte"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "livro",
+      "title": "Manual de Epicteto",
+      "author": "Epicteto",
+      "public_domain": true,
+      "url": "https://classics.mit.edu/Epictetus/epicench.html"
+    },
+    "card_type": "ideia",
+    "body": "Uma mensagem curta pode parecer irritada quando você a lê com pressa. Epicteto chama atenção para a interpretação que você faz antes de reagir.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "§5",
+    "topics": [
+      "estoicismo",
+      "psicologia",
+      "comunicacao"
+    ],
+    "thread_key": "epicteto-manual",
+    "thread_order": 2,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Xilogravuras no estilo ukiyo-e",
+      "author": "Museu Metropolitano de Arte",
+      "public_domain": false,
+      "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style"
+    },
+    "card_type": "curiosidade",
+    "body": "Uma gravura japonesa multicolorida pode começar com vários blocos de madeira esculpidos.",
+    "explanation": "Cada bloco imprime uma cor. A imagem se forma à medida que o papel recebe as cores em sequência.",
+    "original_excerpt": null,
+    "reference": "Impressão em várias cores",
+    "topics": [
+      "arte",
+      "historia",
+      "tecnologia"
+    ],
+    "thread_key": "gravura-ukiyo-e",
+    "thread_order": 1,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Fatos sobre a Lua",
+      "author": "NASA",
+      "public_domain": false,
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    "card_type": "curiosidade",
+    "body": "A face da Lua que não vemos da Terra também recebe luz do Sol.",
+    "explanation": "Conforme a Lua muda de posição em sua órbita, o Sol ilumina partes diferentes da superfície, inclusive a face distante.",
+    "original_excerpt": null,
+    "reference": "Iluminação da face distante",
+    "topics": [
+      "ciencia",
+      "natureza",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": "lua-nasa",
+    "thread_order": 3,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "ensaio",
+      "title": "O que é inflação",
+      "author": "Banco Central do Brasil",
+      "public_domain": false,
+      "url": "https://www.bcb.gov.br/controleinflacao/oqueinflacao"
+    },
+    "card_type": "ideia",
+    "body": "Se os preços em geral sobem e sua renda fica igual, o mesmo dinheiro compra menos. O valor que aparece na conta e o que ele consegue pagar são duas coisas diferentes.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Inflação e poder de compra",
+    "topics": [
+      "dinheiro",
+      "negocios",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "livro",
+      "title": "Eclesiastes",
+      "author": null,
+      "public_domain": true,
+      "url": "https://bible.usccb.org/bible/ecclesiastes/3"
+    },
+    "card_type": "ideia",
+    "body": "Em Eclesiastes, as atividades da vida aparecem em pares, como lançar e juntar pedras ou falar e fazer silêncio. O poema convida você a pensar no que cabe em cada momento.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Capítulo 3, versículos 1–8",
+    "topics": [
+      "fe-e-espiritualidade",
+      "filosofia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Como ouvimos",
+      "author": "NIDCD",
+      "public_domain": false,
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    },
+    "card_type": "curiosidade",
+    "body": "Para você ouvir, o corpo transforma uma vibração em sinal elétrico.",
+    "explanation": "Na cóclea, células sensoriais respondem ao movimento do líquido, e o nervo auditivo leva o sinal ao cérebro.",
+    "original_excerpt": null,
+    "reference": "Da vibração no ouvido ao sinal no nervo auditivo",
+    "topics": [
+      "saude-do-corpo",
+      "ciencia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Como funcionam os carros elétricos",
+      "author": "Departamento de Energia dos EUA",
+      "public_domain": false,
+      "url": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+    },
+    "card_type": "curiosidade",
+    "body": "Um carro elétrico também tem uma bateria auxiliar, além da que alimenta o motor.",
+    "explanation": "Os acessórios precisam de uma tensão menor que a da bateria de tração. Um conversor reduz essa tensão e permite recarregar a bateria auxiliar.",
+    "original_excerpt": null,
+    "reference": "Bateria auxiliar e conversor DC/DC",
+    "topics": [
+      "mecanica",
+      "carros-e-motores",
+      "tecnologia"
+    ],
+    "thread_key": "carro-eletrico",
+    "thread_order": 3,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "ensaio",
+      "title": "Trabalho padronizado",
+      "author": "Lean Enterprise Institute",
+      "public_domain": false,
+      "url": "https://www.lean.org/lexicon-terms/standardized-work/"
+    },
+    "card_type": "ideia",
+    "body": "Uma equipe que registra como faz o trabalho tem de onde partir quando tenta melhorar. O padrão serve para comparar o processo de hoje com o que mudou.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Trabalho padronizado como base para melhoria contínua",
+    "topics": [
+      "negocios",
+      "habitos",
+      "comunicacao"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "livro",
+      "title": "Manual de Epicteto",
+      "author": "Epicteto",
+      "public_domain": true,
+      "url": "https://classics.mit.edu/Epictetus/epicench.html"
+    },
+    "card_type": "pergunta",
+    "body": "Que parte do seu dia ficaria mais leve se você ajustasse sua expectativa ao que já aconteceu?",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "§8",
+    "topics": [
+      "estoicismo",
+      "filosofia",
+      "psicologia"
+    ],
+    "thread_key": "epicteto-manual",
+    "thread_order": 3,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Por que o oceano é salgado?",
+      "author": "NOAA",
+      "public_domain": false,
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+    },
+    "card_type": "curiosidade",
+    "body": "Parte do sal do mar chega de muito longe da praia.",
+    "explanation": "A chuva desgasta rochas em terra e libera sais minerais. Rios e riachos carregam parte desse material dissolvido até o oceano.",
+    "original_excerpt": null,
+    "reference": "Origem dos sais dissolvidos na água do mar",
+    "topics": [
+      "natureza",
+      "ciencia",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Xilogravuras no estilo ukiyo-e",
+      "author": "Museu Metropolitano de Arte",
+      "public_domain": false,
+      "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style"
+    },
+    "card_type": "curiosidade",
+    "body": "Ao trocar o bloco de madeira numa gravura, o impressor precisa pôr o papel na mesma posição.",
+    "explanation": "Entalhes na borda de cada bloco servem de guia. Eles ajudam a encaixar uma cor na outra sem deslocar o desenho.",
+    "original_excerpt": null,
+    "reference": "Marcas de registro na borda dos blocos",
+    "topics": [
+      "arte",
+      "historia",
+      "tecnologia"
+    ],
+    "thread_key": "gravura-ukiyo-e",
+    "thread_order": 2,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Por que o céu é azul?",
+      "author": "NASA Space Place",
+      "public_domain": false,
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    "card_type": "curiosidade",
+    "body": "Perto do pôr do sol, as cores quentes se destacam ao redor do Sol.",
+    "explanation": "Com o Sol baixo, a luz atravessa um caminho maior na atmosfera. Mais luz azul se espalha pelo caminho, e tons de vermelho e amarelo predominam na luz que chega diretamente aos olhos.",
+    "original_excerpt": null,
+    "reference": "Pôr do sol vermelho",
+    "topics": [
+      "ciencia",
+      "natureza",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Dicionário da Língua Espanhola",
+      "author": "Real Academia Espanhola e ASALE",
+      "public_domain": false,
+      "url": "https://dle.rae.es/embarazado",
+      "notes": "Em português, veja também o verbete embaraçado no Dicionário Priberam (https://dicionario.priberam.org/embara%C3%A7ado)."
+    },
+    "card_type": "curiosidade",
+    "body": "Em espanhol, embarazada costuma indicar que alguém está grávida. Em português, embaraçada pode indicar constrangimento.",
+    "explanation": "Palavras parecidas em duas línguas podem ter sentidos diferentes. Embarazada e embaraçada são exemplos do que se chama de falsos amigos.",
+    "original_excerpt": null,
+    "reference": "Verbete embarazado, embarazada",
+    "topics": [
+      "linguas",
+      "comunicacao"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Xilogravuras no estilo ukiyo-e",
+      "author": "Museu Metropolitano de Arte",
+      "public_domain": false,
+      "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style"
+    },
+    "card_type": "curiosidade",
+    "body": "Nas xilogravuras japonesas, a folha passa várias vezes pela impressão antes de receber todas as cores.",
+    "explanation": "O papel feito da casca interna da amoreira era escolhido porque absorvia os pigmentos e resistia ao atrito de cada passagem.",
+    "original_excerpt": null,
+    "reference": "Papel de amoreira na impressão",
+    "topics": [
+      "arte",
+      "historia",
+      "tecnologia"
+    ],
+    "thread_key": "gravura-ukiyo-e",
+    "thread_order": 3,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Por que existem estações do ano?",
+      "author": "Serviço Nacional de Meteorologia dos EUA",
+      "public_domain": false,
+      "url": "https://www.weather.gov/fgz/Seasons"
+    },
+    "card_type": "curiosidade",
+    "body": "Quando é verão no sul, é inverno no norte.",
+    "explanation": "A inclinação do eixo da Terra faz um hemisfério receber luz mais direta e ter dias mais longos nessa parte da órbita. No outro, ocorre o inverso.",
+    "original_excerpt": null,
+    "reference": "Inclinação do eixo terrestre e duração dos dias",
+    "topics": [
+      "ciencia",
+      "natureza"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius"
+    },
+    "card_type": "ideia",
+    "body": "Uma boa amizade dá espaço para os dois lados ensinarem e aprenderem. Sêneca recomenda buscar companhia de quem ajuda você a crescer e retribuir essa atenção.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Carta 7, §8",
+    "topics": [
+      "estoicismo",
+      "comunicacao",
+      "filosofia"
+    ],
+    "thread_key": "seneca-cartas",
+    "thread_order": 4,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "ensaio",
+      "title": "Índices de preços",
+      "author": "Banco Central do Brasil",
+      "public_domain": false,
+      "url": "https://www.bcb.gov.br/controleinflacao/indicepreco"
+    },
+    "card_type": "ideia",
+    "body": "Um índice de preços acompanha os preços de uma cesta de bens e serviços. Como sua lista de compras pode ser diferente dessa cesta, a alta que você percebe no bolso pode ficar acima ou abaixo do índice.",
+    "explanation": null,
+    "original_excerpt": null,
+    "reference": "Composição e abrangência dos índices de preços",
+    "topics": [
+      "dinheiro",
+      "negocios",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  },
+  {
+    "source": {
+      "kind": "curiosidade",
+      "title": "Por que o céu é azul?",
+      "author": "NASA Space Place",
+      "public_domain": false,
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    "card_type": "curiosidade",
+    "body": "Em Marte, o céu perto do Sol pode ficar azulado ao anoitecer, mesmo quando o céu durante o dia parece alaranjado.",
+    "explanation": "A poeira fina da atmosfera de Marte espalha a luz de modo diferente do ar terrestre. Por isso, a faixa de céu perto do Sol ganha um tom azul-acinzentado.",
+    "original_excerpt": null,
+    "reference": "Cor do céu em Marte",
+    "topics": [
+      "ciencia",
+      "natureza",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": null,
+    "thread_order": null,
+    "status": "rascunho"
+  }
+]

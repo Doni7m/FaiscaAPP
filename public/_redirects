@@ -1,0 +1,2 @@
+# Cloudflare Pages serves the root index.html for routes without a matching file.
+# Keep this fallback enabled by leaving the build without a top-level 404.html.
