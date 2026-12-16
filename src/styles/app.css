@@ -198,3 +198,18 @@ h1, h2, p { margin: 0; }
 .fa-reading-source a { color: var(--brasa-text); font-weight: 600; justify-self: start; min-height: 44px; display: inline-flex; align-items: center; }
 .fa-reading-pd { color: var(--ink-muted); }
 .fa-library-detail .fa-reading { width: 100%; }
+
+/* Instalar na tela de início */
+.fa-install-button .fa-install-glyph { flex: none; }
+.fa-entry-install.fa-btn { justify-self: center; min-height: 44px; height: 44px; font-size: .875rem; color: var(--ink-soft); }
+.fa-profile-install .fa-btn { justify-self: start; }
+.fa-profile-install:has(> h2:only-child) { display: none; }
+.fa-install h2 { font: 400 1.75rem/1.1 var(--font-serif); margin: 0 0 var(--space-2); }
+.fa-install-head { display: grid; grid-template-columns: auto 1fr; gap: var(--space-4); align-items: start; }
+.fa-install-head p { margin: 0; }
+.fa-install-icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 15px; background: var(--bg); border: 1px solid var(--line-strong); }
+.fa-install-steps { list-style: none; margin: var(--space-5) 0 var(--space-4); padding: 0; display: grid; gap: var(--space-3); }
+.fa-install-steps li { display: grid; grid-template-columns: 28px 1fr; gap: var(--space-3); align-items: start; line-height: 1.5; color: var(--ink-soft); }
+.fa-install-steps b { color: var(--ink); font-weight: 600; }
+.fa-install-steps .fa-install-glyph { vertical-align: -4px; color: var(--brasa-text); }
+.fa-install-num { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--brasa); color: var(--on-brasa); font-weight: 700; font-size: .875rem; }

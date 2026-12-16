@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Brand, Icon, Mark, Wordmark } from '../../components/Icons'
 import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
+import { InstallButton } from '../../components/InstallButton'
 import { ideas } from '../../lib/data'
 import { signInWithGoogle, supabase } from '../../lib/supabase'
 
@@ -53,6 +54,7 @@ export function Entry({ onEnter }: { onEnter: () => void }) {
             <Button variant="papel" onClick={() => void google()}><span className="fa-g" aria-hidden="true">G</span>Continuar com Google</Button>
             <Button variant="outline" onClick={onEnter}><Icon name="email"/>Receber link de acesso por e-mail</Button>
           </div>
+          <InstallButton variant="ghost" className="fa-entry-install"/>
           {error ? <p className="fa-error" role="alert">{error}</p>
             : <p className="fa-help">{supabase ? 'O link por e-mail ainda abre o acesso de teste.' : 'Os dois botões abrem o acesso de teste.'}</p>}
         </div>

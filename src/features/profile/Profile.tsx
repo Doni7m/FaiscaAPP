@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { Button } from '../../components/Button'
 import { Chip } from '../../components/Chip'
+import { InstallButton } from '../../components/InstallButton'
 import { PageHeader } from '../../components/PageHeader'
 import { topics } from '../../lib/data'
 import { setPreferences, type LocalState } from '../../lib/local'
@@ -35,6 +36,10 @@ export function Profile({ state, onSignOut, onReset }: {
         <Chip pressed={theme === 'dark'} onClick={() => setPreferences({ theme: 'dark' })}>Carvão</Chip>
         <Chip pressed={theme === 'light'} onClick={() => setPreferences({ theme: 'light' })}>Papel</Chip>
       </div>
+    </section>
+    <section className="fa-settings fa-profile-install">
+      <h2>App no aparelho</h2>
+      <InstallButton variant="outline"/>
     </section>
     <section className="fa-settings fa-profile-actions">
       <Button variant="outline" onClick={onSignOut}>Sair</Button>
