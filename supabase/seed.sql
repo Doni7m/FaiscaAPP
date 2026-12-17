@@ -388,7 +388,73 @@ insert into public.sources (kind, title, author, url, public_domain) values
   ('guia', 'Mangroves', 'Smithsonian Ocean', 'https://ocean.si.edu/ocean-life/plants-algae/mangroves', false),
   ('guia', 'Radiocarbon Dating', 'Oxford Radiocarbon Accelerator Unit', 'https://c14.arch.ox.ac.uk/dating.html', false),
   ('artigo', 'Multi-tracer study of gas trapping in an East Antarctic ice core', 'Kévin Fourteau e colaboradores', 'https://tc.copernicus.org/articles/13/3383/2019/tc-13-3383-2019.html', false),
-  ('guia', 'Coral Cores: Ocean Timelines', 'NOAA National Ocean Service', 'https://flowergarden.noaa.gov/education/coralcores.html', false)
+  ('guia', 'Coral Cores: Ocean Timelines', 'NOAA National Ocean Service', 'https://flowergarden.noaa.gov/education/coralcores.html', false),
+  ('livro', 'Refraction', 'OpenStax', 'https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction', false),
+  ('livro', 'Total Internal Reflection', 'OpenStax', 'https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection', false),
+  ('livro', 'Polarization', 'OpenStax', 'https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization', false),
+  ('livro', 'Fluids, Density, and Pressure', 'OpenStax', 'https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure', false),
+  ('livro', 'Pascal’s Principle and Hydraulics', 'OpenStax', 'https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics', false),
+  ('livro', 'Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action', 'OpenStax', 'https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action', false),
+  ('livro', 'Mechanisms of Heat Transfer', 'OpenStax', 'https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer', false),
+  ('livro', 'Phase Changes', 'OpenStax', 'https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes', false),
+  ('livro', 'Corrosion', 'OpenStax', 'https://openstax.org/books/chemistry-2e/pages/17-6-corrosion', false),
+  ('guia', 'Sodium Bicarbonate', 'Chemistry LibreTexts', 'https://chem.libretexts.org/Courses/University_of_North_Carolina_Charlotte/CHEM_2141%3A__Survey_of_Physical_Chemistry/08%3A_Optional-_Special_topics/8.01%3A_Chemistry_of_Cooking_%28Rodriguez-Velazquez%29/8.1.05%3A_Leavening_Agents/8.1.5.06%3A_Sodium_Bicarbonate', false),
+  ('guia', 'Soaps and Detergents', 'Chemistry LibreTexts', 'https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/General_Chemistry_Labs_II/12.1%3A_Soaps_and_Detergents', false),
+  ('livro', 'Ferromagnets and Electromagnets', 'OpenStax', 'https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets', false),
+  ('livro', 'Transformers', 'OpenStax', 'https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers', false),
+  ('livro', 'Magnetism in Matter', 'OpenStax', 'https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter', false),
+  ('livro', 'The Brightness of Stars', 'OpenStax', 'https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars', false),
+  ('livro', 'Ancient Astronomy', 'OpenStax', 'https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy', false),
+  ('livro', 'Fundamental Units of Distance', 'OpenStax', 'https://openstax.org/books/astronomy-2e/pages/19-1-fundamental-units-of-distance', false),
+  ('guia', 'Igneous Rocks', 'U.S. National Park Service', 'https://home.nps.gov/subjects/geology/igneous.htm', false),
+  ('guia', 'Sedimentary Rocks', 'U.S. National Park Service', 'https://www.nps.gov/subjects/geology/sedimentary.htm', false),
+  ('guia', 'Metamorphic Rocks', 'U.S. National Park Service', 'https://www.nps.gov/subjects/geology/metamorphic.htm', false),
+  ('guia', 'A Soil Profile', 'USDA Natural Resources Conservation Service', 'https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile', false),
+  ('guia', 'Soil Texture Calculator', 'USDA Natural Resources Conservation Service', 'https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-texture-calculator', false),
+  ('guia', 'Soil Tech Note 15A: Cation Exchange Capacity', 'USDA Natural Resources Conservation Service', 'https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-15a-cation-exchange-capacity', false),
+  ('livro', 'Seedless Vascular Plants', 'OpenStax', 'https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants', false),
+  ('livro', 'Pollination and Fertilization', 'OpenStax', 'https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization', false),
+  ('livro', 'Asexual Reproduction', 'OpenStax', 'https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction', false),
+  ('guia', 'Beaver', 'U.S. National Park Service', 'https://www.nps.gov/kaww/learn/nature/beavers.htm', false),
+  ('guia', 'Red-cockaded Woodpecker Life History', 'Cornell Lab of Ornithology', 'https://www.allaboutbirds.org/guide/Red-cockaded_Woodpecker/lifehistory', false),
+  ('guia', 'Dung Beetles', 'Australian Museum', 'https://australian.museum/learn/animals/insects/dung-beetles/', false),
+  ('artigo', 'Promiscuous Whales Make Good Use of Their Pelvises', 'Smithsonian Magazine', 'https://www.smithsonianmag.com/science-nature/promiscuous-whales-make-good-use-pelvises-180952620/', false),
+  ('guia', 'Convergent evolution explained with 13 examples', 'Natural History Museum', 'https://www.nhm.ac.uk/discover/convergent-evolution.html', false),
+  ('livro', 'Population Genetics', 'OpenStax', 'https://openstax.org/books/biology-2e/pages/19-2-population-genetics', false),
+  ('guia', 'Developing the Theory', 'U.S. Geological Survey', 'https://pubs.usgs.gov/gip/dynamic/developing.html', false),
+  ('guia', 'Evolution of Hawaiian Volcanoes', 'U.S. Geological Survey', 'https://www.usgs.gov/observatories/hvo/evolution-hawaiian-volcanoes', false),
+  ('guia', 'Understanding Plate Motions', 'U.S. Geological Survey', 'https://pubs.usgs.gov/gip/dynamic/understanding.html', false),
+  ('guia', 'Voto da mulher', 'Tribunal Superior Eleitoral', 'https://www.tse.jus.br/servicos-eleitorais/glossario/termos/voto-da-mulher', false),
+  ('documento', 'Tratado de Petrópolis', 'Ministério das Relações Exteriores', 'https://concordia.itamaraty.gov.br/acordo/243', false),
+  ('guia', 'Conselho Consultivo aprova tombamento de estações telegráficas', 'Conselho de Arquitetura e Urbanismo do Brasil', 'https://caubr.gov.br/conselho-consultivo-aprova-por-unanimidade-tombamento-de-estacoes-telegraficas-em-rondonia/', false),
+  ('guia', 'Food and Drink in Old English', 'University of Glasgow', 'https://oldenglishteaching.arts.gla.ac.uk/Units/10_Food_Drink.html', false),
+  ('artigo', 'How Come the Past of Go Is Went?', 'Anatoly Liberman', 'https://blog.oup.com/2013/01/why-is-the-past-tense-of-go-went-suppletion/', false),
+  ('livro', 'Introducing the History of the English Language', 'Seth Lerer', 'https://users.pfw.edu/dfleming/_HEL2022/LererME.pdf', false),
+  ('guia', 'Woodcut', 'The Metropolitan Museum of Art', 'https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut', false),
+  ('guia', 'Engraving', 'The Metropolitan Museum of Art', 'https://www.metmuseum.org/de/perspectives/materials-and-techniques-printmaking-engraving', false),
+  ('guia', 'African Lost-Wax Casting', 'The Metropolitan Museum of Art', 'https://www.metmuseum.org/pt/essays/african-lost-wax-casting', false),
+  ('guia', 'Steelband', 'National Library and Information System Authority of Trinidad and Tobago', 'https://www.nalis.gov.tt/resources/tt-content-guide/steelband/', false),
+  ('guia', 'Art of crafting and playing Mbira/Sansi', 'UNESCO', 'https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbirasanza-01541', false),
+  ('guia', 'Kotekan Pattern Bars', 'Miami University Libraries', 'https://albinwml.lib.miamioh.edu/items/show/42', false),
+  ('guia', 'Gothic Architecture, an Introduction', 'Smarthistory', 'https://smarthistory.org/gothic-architecture-an-introduction', false),
+  ('enciclopedia', 'Bādgīr', 'Encyclopaedia Iranica', 'https://www.iranicaonline.org/articles/badgir-traditional-structure-for-passive-air-conditioning/', false),
+  ('guia', 'The Turf House Tradition', 'UNESCO World Heritage Centre', 'https://whc.unesco.org/en/tentativelists/5589', false),
+  ('enciclopedia', 'The Analysis of Knowledge', 'Stanford Encyclopedia of Philosophy', 'https://plato.stanford.edu/entries/knowledge-analysis/', false),
+  ('enciclopedia', 'Qualia: The Knowledge Argument', 'Stanford Encyclopedia of Philosophy', 'https://plato.stanford.edu/entries/qualia-knowledge/', false),
+  ('livro', 'Epistemic Injustice: Power and the Ethics of Knowing', 'Miranda Fricker', 'https://academic.oup.com/book/32817', false),
+  ('documento', 'SI base units', 'Bureau International des Poids et Mesures', 'https://www.bipm.org/en/measurement-units/si-base-units', false),
+  ('documento', 'Resolution 1 of the 26th CGPM', 'Bureau International des Poids et Mesures', 'https://www.bipm.org/en/committees/cg/cgpm/26-2018/resolution-1', false),
+  ('artigo', 'Hearing Lips and Seeing Voices', 'Harry McGurk e John MacDonald', 'https://www.nature.com/articles/264746a0', false),
+  ('artigo', 'Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events', 'Daniel Simons e Christopher Chabris', 'https://journals.sagepub.com/doi/10.1068/p281059', false),
+  ('livro', 'Vision', 'OpenStax', 'https://openstax.org/books/psychology-2e/pages/5-3-vision', false),
+  ('artigo', 'The Shuffling of Mathematics Problems Improves Learning', 'Doug Rohrer e Kelli Taylor', 'https://eric.ed.gov/?id=EJ786797', false),
+  ('guia', 'Organizing Instruction and Study to Improve Student Learning', 'Institute of Education Sciences', 'https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/20072004.pdf', false),
+  ('artigo', 'The Generation Effect: Delineation of a Phenomenon', 'Norman Slamecka e Peter Graf', 'https://cir.nii.ac.jp/crid/1360001113980771328?lang=en', false),
+  ('livro', 'Measures of the Center of the Data', 'OpenStax', 'https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data', false),
+  ('guia', 'Understanding the Margin of Error in Election Polls', 'Pew Research Center', 'https://www.pewresearch.org/short-reads/2016/09/08/understanding-the-margin-of-error-in-election-polls/', false),
+  ('livro', 'Experimental Design and Ethics', 'OpenStax', 'https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics', false),
+  ('guia', 'Percentage Change and Percentage Points', 'Eurostat', 'https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3APercentage_change', false),
+  ('livro', 'Probability Theory', 'OpenStax', 'https://openstax.org/books/principles-data-science/pages/3-4-probability-theory', false)
 on conflict (title, author) do update set kind = excluded.kind, url = excluded.url, public_domain = excluded.public_domain;
 
 insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
@@ -4747,8 +4813,756 @@ on conflict (id) do update set source_id = excluded.source_id, card_type = exclu
   practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
   original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
   thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'luz-canudo-torto', s.id, 'curiosidade', 'O canudo parece dobrar onde entra na água', 'A luz muda de direção ao passar da água para o ar. Seu olho prolonga o caminho que os raios parecem seguir e localiza a parte submersa numa posição diferente da real.', 'Ponha uma moeda no fundo de uma tigela e recue até a borda escondê-la. Sem mover a cabeça, peça a alguém para acrescentar água devagar.', 'A luz se propaga a velocidades diferentes no ar e na água. Quando atravessa a superfície inclinada em relação à direção em que viaja, muda de direção. O nome desse fenômeno é refração. A direção perpendicular à superfície serve de referência para descrever a mudança.
 
-delete from public.idea_topics where idea_id in ('filo-vida-examinada', 'filo-caverna', 'filo-virtude-habito', 'esto-dicotomia-controle', 'esto-manha-marco-aurelio', 'esto-brevidade-vida', 'psi-taco-bola', 'psi-2-4-6', 'psi-se-entao', 'hist-gutenberg', 'hist-peste-salarios', 'hist-fusos-ferrovias', 'cien-semmelweis', 'cien-eratostenes', 'cien-penicilina', 'mec-alavanca', 'mec-engrenagens', 'mec-roda-atrito', 'car-quatro-tempos', 'car-cambio', 'car-freio-regenerativo', 'din-juros-compostos', 'din-inflacao', 'din-reserva-emergencia', 'neg-alfinetes', 'neg-vantagem-comparativa', 'neg-janela-quebrada', 'com-ethos-pathos-logos', 'com-rogers-parafrasear', 'com-piramide', 'hab-loop', 'hab-66-dias', 'hab-ambiente', 'fe-agostinho-inquieto', 'fe-pascal-quarto', 'fe-eclesiastes-tempo', 'sau-sono-memoria', 'sau-150-minutos', 'sau-caminhar-refeicao', 'nat-oxigenio-oceano', 'nat-polinizadores', 'nat-cores-outono', 'tec-pacotes', 'tec-gps-relatividade', 'tec-chave-publica', 'arte-perspectiva', 'arte-tubo-tinta', 'arte-van-gogh-voz', 'lin-arabe-portugues', 'lin-curva-esquecimento', 'lin-input-compreensivel', 'dia-gelo-flutua', 'dia-cebola-choro', 'dia-micro-ondas', 'psi-efeito-holofote', 'psi-aversao-perda', 'psi-efeito-ikea', 'hist-lind-escorbuto', 'hist-john-snow-bomba', 'hist-ano-sem-verao', 'cien-ceu-azul', 'cien-por-do-sol', 'cien-mar-salgado', 'din-efeito-diderot', 'din-ancoragem', 'din-experiencias-coisas', 'tec-qr-code-go', 'tec-bateria-litio', 'tec-wifi-micro-ondas', 'com-pico-fim', 'com-mera-exposicao', 'com-efeito-tropeco', 'esto-sofrer-imaginacao', 'esto-opinioes-perturbam', 'esto-obstaculo-caminho', 'fe-frankl-sentido', 'fe-gratidao-estudo', 'fe-ora-et-labora', 'arte-mona-lisa-roubo', 'arte-azul-ultramarino', 'arte-michelangelo-teto', 'lin-tupi-portugues', 'lin-ok-origem', 'lin-efeito-lingua-estrangeira', 'mec-asa-aviao', 'car-freio-abs', 'car-sulcos-pneu', 'sau-cafeina-meia-vida', 'sau-oito-copos', 'sau-respiracao-lenta', 'filo-navio-teseu', 'filo-navalha-ockham', 'filo-galinha-russell', 'neg-lei-parkinson', 'neg-principio-peter', 'neg-lei-goodhart-ratos', 'nat-polvo-tres-coracoes', 'nat-tardigrados-espaco', 'nat-corvos-ferramentas', 'hab-regra-dois-minutos', 'hab-custo-troca-tarefa', 'hab-pomodoro', 'cien-bacterias-corpo', 'cien-poeira-estrelas', 'cien-atomo-vazio', 'dia-pao-geladeira', 'dia-maca-escurece', 'dia-pipoca-estoura', 'hist-tordesilhas', 'hist-revolta-vacina', 'hist-brasilia-constituicao', 'com-efeito-ben-franklin', 'com-mito-mehrabian', 'com-historias-estatisticas', 'cien-luz-passado', 'cien-iss-16-nasceres', 'cien-voyager-disco', 'din-custo-afundado', 'din-efeito-chamariz', 'din-contabilidade-mental', 'sau-luz-manha', 'sau-cochilo-nasa', 'sau-quarto-fresco', 'mec-geladeira-calor', 'mec-panela-pressao', 'mec-ar-inverter', 'psi-marshmallow-revisto', 'psi-placebo-aberto', 'psi-dunning-kruger', 'hist-muralha-espaco', 'hist-vikings-chifres', 'hist-napoleao-altura', 'nat-danca-abelhas', 'nat-golfinhos-nomes', 'nat-elefantes-infrassom', 'tec-teste-turing', 'tec-lei-moore', 'tec-primeiro-bug', 'arte-arrepio-musica', 'arte-musica-chiclete', 'arte-efeito-mozart', 'lin-voce-vossa-merce', 'lin-cair-ficha', 'lin-salario-sal', 'filo-epicuro-prazer', 'filo-diogenes-sol', 'filo-montaigne-morrer', 'cien-jenner-vacina', 'cien-erradicacao-variola', 'cien-insulina-patente', 'neg-kodak-camera-digital', 'neg-toyota-andon', 'neg-velcro-carrapicho', 'nat-zebras-listras', 'nat-flamingos-rosa', 'nat-camaleao-cristais', 'tec-senha-longa', 'tec-dois-fatores', 'tec-engenharia-social', 'hab-recomeco', 'hab-tentacao-agrupada', 'hab-poupar-amanha', 'car-etanol-70', 'car-cidade-consumo', 'car-turbo', 'psi-asch-linhas', 'psi-efeito-espectador', 'psi-pigmaliao', 'nat-rios-voadores', 'nat-encontro-aguas', 'nat-pantanal-pulso', 'arte-machado-defunto', 'arte-quixote-moinhos', 'arte-23-abril', 'din-selic', 'din-plano-real-urv', 'din-rotativo-cartao', 'fe-salmo-lamento', 'fe-shabat-descanso', 'fe-meditacao-evidencia', 'mat-paradoxo-aniversario', 'mat-monty-hall', 'mat-lei-benford', 'avi-gimli-planador', 'avi-janelas-redondas', 'avi-altitude-cruzeiro', 'arte-monet-catarata', 'arte-degas-retina', 'arte-el-greco-astigmatismo', 'sau-passos-dia', 'sau-forca-preensao', 'sau-exercicio-depressao', 'esto-stockdale', 'esto-terapia-cognitiva', 'esto-marco-peste', 'lin-bebes-cidadaos-mundo', 'lin-bebes-tela-vs-pessoa', 'lin-turnos-conversa', 'nat-mimosa-memoria', 'nat-girassol-relogio', 'nat-plantas-ouvem-lagarta', 'bra-santos-dumont-14bis', 'bra-landell-moura', 'bra-urna-eletronica', 'mem-paciente-hm', 'mem-taxistas-londres', 'mem-efeito-teste', 'num-wald-avioes', 'num-paradoxo-simpson', 'num-nightingale-grafico', 'com-porque-langer', 'com-pe-na-porta', 'com-porta-na-cara', 'fe-bom-samaritano-pressa', 'fe-regra-de-ouro', 'fe-gastar-com-outros', 'din-pedras-yap', 'din-papel-moeda-china', 'din-pix-revolucao', 'sono-rem-descoberta', 'sono-limpeza-cerebro', 'sono-acordado-alcool', 'eng-tacoma-narrows', 'eng-torre-pisa', 'eng-dilatacao-eiffel', 'mat-favo-hexagonal', 'mat-fibonacci-girassol', 'mat-litoral-infinito', 'emo-sorriso-duchenne', 'emo-caneta-dentes', 'emo-pose-poder', 'terra-krakatoa-som', 'terra-wegener-deriva', 'terra-lisboa-1755', 'mito-estalar-dedos', 'mito-acucar-hiperatividade', 'mito-10-por-cento', 'fe-francisco-cantico', 'fe-teresa-nada-te-turbe', 'fe-noite-escura', 'cons-paradoxo-escolha', 'cons-preco-nove', 'cons-musica-mercado', 'obj-codigo-barras', 'obj-ziper', 'obj-post-it', 'lin-esperanto', 'lin-libras', 'lin-sinais-nicaragua', 'mar-challenger-deep', 'mar-bioluminescencia', 'mar-baleia-azul-coracao', 'ori-tao-agua', 'ori-zhuangzi-borboleta', 'ori-segunda-flecha', 'pet-caes-apontar', 'pet-olhar-ocitocina', 'pet-gatos-nome', 'ant-piramides-trabalhadores', 'ant-concreto-romano', 'ant-arquimedes-eureka', 'corpo-bocejo-contagioso', 'corpo-soluco-girino', 'corpo-espirro-sol', 'cor-purpura-tiro', 'cor-azul-prussia', 'cor-verde-arsenico', 'med-eter-1846', 'med-raio-x', 'med-estetoscopio', 'fis-arco-iris', 'fis-noite-escura-olbers', 'fis-choque-estatico', 'bra-corte-1808', 'bra-lei-aurea', 'bra-revolta-chibata', 'psi-ilusao-transparencia', 'psi-ponto-cego-vies', 'psi-falso-consenso', 'ceu-eclipse-sobral', 'ceu-plutao-rebaixado', 'ceu-halley-1910', 'din-regra-72', 'din-calculadora-cidadao', 'din-sem-juros-desconto', 'car-cinto-tres-pontos', 'car-airbag', 'car-eletrico-arrancada', 'esto-zenao-naufragio', 'esto-seneca-ira', 'esto-vista-de-cima', 'hab-monitorar-progresso', 'hab-ser-eleitor', 'hab-contrato-compromisso', 'neg-primeira-oferta', 'neg-oferta-precisa', 'neg-batna', 'lin-bilinguismo-demencia', 'lin-piraha-numeros', 'lin-azuis-russos', 'dia-qwerty', 'dia-teclado-telefone', 'dia-horario-verao', 'filo-quarto-chines', 'filo-dilema-bonde', 'filo-maquina-experiencias', 'fe-filho-prodigo', 'fe-parabola-talentos', 'fe-oferta-viuva', 'psi-efeito-halo', 'psi-efeito-forer', 'psi-enquadramento-carne', 'mig-andorinha-artica', 'mig-enguias-sargacos', 'mig-monarca-geracoes', 'net-primeira-mensagem-lo', 'net-email-arroba', 'net-www-vago', 'car-pneu-frio', 'car-curva-velocidade', 'car-distancia-frenagem', 'esp-mao-quente', 'esp-goleiro-pula', 'esp-cor-vermelha', 'coop-tragedia-comuns', 'coop-ostrom', 'coop-olho-por-olho', 'cine-efeito-kuleshov', 'cine-trem-lumiere', 'cine-muybridge-cavalo', 'fel-dinheiro-75-mil', 'fel-comprar-tempo', 'fel-avaliacao-vs-emocao', 'corpo-pressao-12-8', 'corpo-imc-quetelet', 'corpo-37-graus', 'mus-stradivarius-cego', 'mus-la-440', 'mus-cravo-bem-temperado', 'nat-formigas-agricultoras', 'nat-cupinzeiros-caatinga', 'nat-formigas-jangada', 'hab-falacia-planejamento', 'hab-encontrar-eu-futuro', 'hab-sim-agora-droga-depois', 'filo-kant-imperativo', 'filo-hume-ser-dever', 'filo-mill-dano', 'car-diesel-sem-vela', 'car-ford-qualquer-cor', 'car-proalcool', 'arte-maos-rupestres', 'arte-serra-capivara', 'arte-lascaux-respiracao', 'esto-seneca-vindica-te', 'esto-seneca-ensaiar-pobreza', 'esto-seneca-mudar-alma', 'esto-seneca-escravos-homens', 'esto-marco-retiro-interior', 'esto-marco-promontorio', 'lin-bouba-kiki', 'lin-huh-universal', 'lin-nariz-n', 'fe-boecio-roda', 'fe-irmao-lourenco-cozinha', 'fe-juliana-avela', 'neg-efeito-hawthorne', 'neg-preguica-social', 'neg-lei-brooks', 'dia-pimenta-calor', 'dia-passaros-pimenta', 'dia-umami-ikeda', 'mar-onda-energia', 'mar-lua-amplitude-mares', 'mar-ressurgencia', 'map-mercator-groenlandia', 'map-curvas-de-nivel', 'map-landsat-floresta-vermelha', 'arte-arnolfini-infravermelho', 'arte-aneis-da-madeira', 'arte-van-gogh-retrato-sob-grama', 'mat-vidro-temperado', 'mat-nitinol-memoria-de-forma', 'mat-papelao-ondulado', 'som-doppler-sirene', 'som-decibeis-intensidade', 'som-fone-interferencia', 'lin-roseta-tres-escritas', 'lin-linear-b-kober', 'lin-maia-jaguar-glifos', 'nat-estomatos-abertura', 'nat-xilema-tensao', 'nat-mangue-sal', 'cien-radiocarbono-semente', 'cien-gelo-bolhas-idade', 'cien-coral-historico-do-mar');
+Um ponto do canudo debaixo da água envia luz em várias direções. Parte dessa luz chega aos seus olhos depois de mudar de rumo na superfície. Como você interpreta o trecho final como um caminho reto, o ponto parece mais próximo da superfície quando observado de cima.
+
+A parte seca é vista diretamente. Comparar os dois trechos produz a sensação de descontinuidade no canudo. Quando você se move, o ângulo de observação muda e o deslocamento aparente também muda.', 'A moeda reaparece quando a água desvia até seus olhos raios que antes passavam abaixo da borda.', null, null, 'Refraction', 'luz-em-trajeto', 1, 'rascunho', null
+from public.sources s where s.title = 'Refraction' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'luz-reflexao-fibra', s.id, 'pergunta', 'Como a luz permanece dentro de uma fibra óptica?', 'No núcleo da fibra, a luz pode atingir a interface com o revestimento num ângulo que a faz refletir por inteiro. Reflexões sucessivas guiam o sinal ao longo do cabo.', 'No diagrama de reflexão interna da fonte, compare um raio abaixo do ângulo crítico com outro acima dele.', 'Fibras comuns têm um núcleo cujo índice de refração é maior que o do revestimento. Quando a luz viaja do núcleo em direção ao revestimento, a diferença entre os índices permite um regime no qual o raio é inteiramente refletido de volta.
+
+O limite entre os regimes se chama ângulo crítico e é medido em relação à perpendicular à interface. Acima dele, a reflexão interna total mantém a luz no núcleo. Vista pelo modelo de raios, uma parte do sinal avança num caminho que se reflete sucessivamente nas laterais.
+
+A fibra pode acompanhar curvas suaves. Quando a curva fica muito fechada, parte da luz pode deixar de satisfazer as condições para ficar confinada. Por isso, o raio mínimo de curvatura importa na instalação de cabos.', 'Um cabo instalado em curva suave pode levar um pulso luminoso adiante, mesmo que a saída fique fora da linha de visão da entrada.', 'Por que uma curva apertada pode deixar escapar parte do sinal?', null, 'Total Internal Reflection', 'luz-em-trajeto', 2, 'rascunho', null
+from public.sources s where s.title = 'Total Internal Reflection' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'luz-polarizacao-reflexo', s.id, 'pergunta', 'Por que girar uma lente polarizada muda o brilho de um reflexo?', 'A luz refletida por uma superfície como água ou vidro pode ficar parcialmente polarizada. Uma lente polarizada filtra mais desse brilho em determinada orientação.', 'Em ambiente interno, olhe o reflexo de uma janela sobre uma mesa através de uma lente polarizada e gire a lente devagar.', 'A luz tem um campo elétrico que oscila transversalmente à direção em que ela viaja. Em um feixe polarizado linearmente, a oscilação tem uma direção preferencial definida. Um filtro linear transmite melhor uma componente desse campo e reduz a componente perpendicular.
+
+Quando a luz bate numa superfície lisa como água ou vidro, o reflexo pode ficar mais polarizado numa orientação. O ângulo de incidência influencia esse efeito. A lente reduz mais o brilho quando seu eixo de transmissão está desfavorável à componente predominante da luz refletida.
+
+Ao girar a lente, você muda a relação entre os dois eixos. Um reflexo intenso numa posição pode enfraquecer em outra, enquanto objetos iluminados por luz em várias orientações continuam visíveis.', 'O brilho sobre a superfície de um lago pode diminuir bastante ao olhar através de uma lente polarizada na orientação adequada.', 'O que muda no reflexo quando você gira a lente?', null, 'Polarization', 'luz-em-trajeto', 3, 'rascunho', null
+from public.sources s where s.title = 'Polarization' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'liq-pressao-profundidade', s.id, 'curiosidade', 'A pressão da água aumenta mesmo num recipiente estreito', 'Em água parada com superfície aberta, a pressão aumenta com a profundidade. À mesma altura da coluna, um tanque largo e um tubo estreito podem exercer a mesma pressão.', 'Compare dois recipientes igualmente cheios até uma marca. Desenhe um ponto na mesma profundidade em cada um e compare as pressões previstas.', 'Uma camada de água precisa sustentar o peso das camadas acima dela. Para um líquido de densidade aproximadamente constante, o aumento da pressão é proporcional à profundidade e à densidade. A forma das paredes pode mudar a quantidade total de água sem mudar esse aumento local.
+
+Num reservatório aberto, a pressão atmosférica atua na superfície. Ao descer, soma-se a ela a contribuição da coluna de líquido. Dois pontos na mesma profundidade, no mesmo líquido em repouso e com superfícies submetidas à mesma pressão, têm a mesma pressão local.
+
+Pressão é força por área. Mesmo que a pressão seja igual em dois pontos, ela pode corresponder a forças totais diferentes em superfícies com áreas diferentes. Essa distinção ajuda a ler projetos de tanques e barragens.', 'A parte baixa de uma barragem fica sob pressão maior que um trecho de parede logo abaixo da superfície.', null, null, 'Fluids, Density, and Pressure', 'forcas-nos-liquidos', 1, 'rascunho', null
+from public.sources s where s.title = 'Fluids, Density, and Pressure' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'liq-palanca-hidraulica', s.id, 'curiosidade', 'Um pistão largo pode multiplicar a força de um pistão pequeno', 'Num sistema hidráulico cheio de líquido, a pressão aplicada por um pistão alcança o outro. A mesma pressão agindo sobre área maior produz força maior, acompanhada de um deslocamento menor.', 'Desenhe dois pistões de áreas 1 e 5. Calcule quanto o pistão largo precisa mover para acomodar o líquido deslocado por 5 centímetros do pequeno.', 'Considere dois pistões ligados por um líquido confinado. O princípio de Pascal diz que uma mudança de pressão aplicada ao fluido em equilíbrio se transmite pelo líquido. Pressionar o primeiro pistão com uma força distribuída por sua área determina a mudança de pressão.
+
+No segundo pistão, a mudança de pressão é a mesma no caso ideal. A força que ela produz depende da área. Se a área for cinco vezes maior, a força será cinco vezes maior, ignorando perdas e diferenças de altura.
+
+Como o líquido é quase incompressível, o volume que um pistão empurra é aproximadamente o volume que o outro recebe. Assim, aumentar a força disponível implica percorrer uma distância menor no lado que levanta a carga.', 'Um macaco hidráulico ergue a carga aos poucos enquanto o operador repete movimentos maiores na alavanca.', null, null, 'Pascal’s Principle and Hydraulics', 'forcas-nos-liquidos', 2, 'rascunho', null
+from public.sources s where s.title = 'Pascal’s Principle and Hydraulics' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'liq-tensao-inseto', s.id, 'curiosidade', 'Um inseto consegue repousar sobre a superfície da água', 'A tensão superficial permite que alguns insetos apoiem as patas na água sem romper a superfície. A curvatura ao redor das patas contribui para uma força para cima.', 'Observe uma fotografia lateral de um inseto-patinador e procure as depressões que as patas fazem na superfície.', 'As moléculas de água se atraem. Formar uma superfície nova exige energia porque as moléculas na interface têm vizinhos em menos direções que as de dentro do líquido. Por isso, a superfície tende a diminuir sua área quando pode.
+
+Quando o inseto-patinador apoia uma pata que repele água, a superfície se curva sem encharcá-la. A força de tensão superficial segue a interface curva. Uma parte aponta para cima e ajuda a sustentar o animal. Distribuir o peso por várias patas compridas também favorece o apoio.
+
+Para objetos pequenos, essa contribuição pode ser comparável ao peso. O efeito depende tanto de como a água interage com o material quanto da forma em que o objeto toca a superfície.', 'Um clipe seco colocado delicadamente deitado pode ficar na superfície, embora o aço tenha densidade maior que a água.', null, null, 'Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action', 'forcas-nos-liquidos', 3, 'rascunho', null
+from public.sources s where s.title = 'Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'cal-metal-parece-frio', s.id, 'curiosidade', 'Metal e madeira no mesmo quarto podem parecer estar a temperaturas diferentes', 'Ao tocar os dois materiais à temperatura ambiente, o metal costuma retirar calor da mão mais depressa. O fluxo de calor produz a sensação de frio mesmo quando os objetos começaram na mesma temperatura.', 'Deixe uma colher metálica e uma de madeira sobre a mesa por algumas horas. Toque as duas alternadamente com a mesma mão.', 'Em um ambiente estável, objetos deixados juntos por tempo suficiente tendem a ficar próximos da temperatura do ar. Se essa temperatura estiver abaixo da da pele, tocar qualquer um dos objetos provoca transferência de calor da mão para ele.
+
+A transferência inicial depende das propriedades do material. O metal conduz energia térmica com facilidade e espalha depressa o que recebe no ponto de contato. Na madeira, a região tocada aquece mais perto da superfície e o fluxo de calor para fora da mão costuma ser menor.
+
+O toque informa quão rápido a pele ganha ou perde calor. Se ambos os objetos estiverem mais quentes que a mão, o mesmo mecanismo pode fazer o metal parecer mais quente. Um termômetro permite verificar a temperatura de cada peça.', 'Um corrimão metálico pode parecer mais frio que a madeira ao lado mesmo depois de uma noite inteira no mesmo corredor.', null, null, 'Mechanisms of Heat Transfer', 'calor-em-tres-situacoes', 1, 'rascunho', null
+from public.sources s where s.title = 'Mechanisms of Heat Transfer' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'cal-evaporacao-resfria', s.id, 'curiosidade', 'A água pode resfriar uma superfície sem ferver', 'Para evaporar, a água precisa de energia. Parte dela vem da superfície onde o líquido está, o que pode resfriar um pano úmido ou a parede de um recipiente poroso.', 'Em temperatura ambiente, envolva dois copos iguais em panos, um seco e um úmido. Compare depois a temperatura dos copos e repita com ar em movimento.', 'Mesmo bem abaixo da temperatura de ebulição, algumas moléculas na superfície de um líquido conseguem passar para o ar. A mudança para o estado gasoso requer energia. O líquido restante e os materiais próximos cedem parte dessa energia.
+
+Um pano molhado expõe água numa área grande. Quando o ar é seco, ele pode receber mais vapor. Uma corrente de ar renova o ar úmido junto ao tecido, o que costuma aumentar a velocidade de evaporação e intensificar o resfriamento.
+
+Se o ambiente já estiver muito úmido, o efeito diminui. Parte do vapor também pode voltar ao líquido. O resultado depende da diferença entre a umidade perto da superfície e a do ar que chega, além da temperatura e da ventilação.', 'Num filtro de barro poroso, a evaporação de um pouco de água pela parede externa contribui para resfriar a água armazenada.', null, null, 'Phase Changes', 'calor-em-tres-situacoes', 2, 'rascunho', null
+from public.sources s where s.title = 'Phase Changes' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'cal-radiacao-vacuo', s.id, 'curiosidade', 'O calor do Sol chega à Terra através do espaço quase vazio', 'A radiação eletromagnética transporta energia pelo espaço. Quando a luz solar é absorvida pelo chão ou pela pele, parte dessa energia aquece a matéria.', 'Num dia de sol, compare a sensação ao passar da sombra para a luz sem mudar de lugar o suficiente para entrar em outra corrente de ar.', 'Uma fonte quente emite radiação. No Sol, parte da energia sai em luz visível e em radiação de outras faixas. Ondas eletromagnéticas conseguem viajar através do espaço com pouquíssima matéria entre a estrela e a Terra.
+
+Ao chegar aqui, parte da radiação é refletida e parte é absorvida. Calçadas, paredes e roupas podem aquecer em proporções diferentes conforme suas propriedades e a maneira como recebem luz. O material aquecido também troca energia com o ar e emite sua própria radiação.
+
+Condução e convecção transportam energia por meio de matéria. A radiação permite transferência mesmo num intervalo evacuado. Em situações do dia a dia, os três mecanismos podem agir juntos e ter pesos diferentes.', 'Uma pessoa pode sentir a chegada do calor radiante de uma superfície quente antes que o ar da sala aqueça por completo.', null, null, 'Mechanisms of Heat Transfer', 'calor-em-tres-situacoes', 3, 'rascunho', null
+from public.sources s where s.title = 'Mechanisms of Heat Transfer' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'qui-ferrugem-pelicula', s.id, 'curiosidade', 'Uma película de água já ajuda o ferro a enferrujar', 'A ferrugem se forma por reações eletroquímicas que envolvem ferro, oxigênio e água. Sais dissolvidos podem acelerar o processo porque ajudam a transportar carga na água.', 'Compare, em fotos ou no cotidiano, um parafuso bem protegido com outro exposto à umidade. Procure onde a proteção se rompeu.', 'Na superfície de uma peça de ferro úmida, há regiões em que átomos perdem elétrons e se tornam íons. Esses elétrons podem participar de outra reação em que o oxigênio é reduzido. A camada fina de água ajuda íons a se mover entre regiões da superfície.
+
+Os produtos das reações podem evoluir para uma mistura de óxidos e hidróxidos de ferro que chamamos de ferrugem. Ela costuma ser porosa. Água e oxigênio podem alcançar metal abaixo dela, de modo que a reação pode prosseguir.
+
+O sal dissolvido aumenta a condutividade da água. Pintura e outros revestimentos reduzem a corrosão ao dificultar o contato com água e oxigênio. Um risco que exponha o metal pode, assim, concentrar o problema numa parte pequena da peça.', 'Uma mancha alaranjada pode começar onde uma lasca da tinta deixou o ferro exposto à chuva.', null, null, 'Corrosion', 'quimica-em-casa', 1, 'rascunho', null
+from public.sources s where s.title = 'Corrosion' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'qui-bicarbonato-massa', s.id, 'curiosidade', 'Bicarbonato com ingrediente ácido libera gás dentro da massa', 'O bicarbonato reage com os ácidos presentes na receita e libera gás carbônico. As bolhas ajudam a expandir a massa durante o preparo e o aquecimento.', 'Compare duas receitas que usam bicarbonato e procure onde aparece o ingrediente ácido, como iogurte ou suco de limão.', 'O bicarbonato de sódio fornece íons bicarbonato quando se dissolve. Na presença de ácido, parte deles reage e dá origem a água e gás carbônico. O gás forma bolhas na massa, assim que os ingredientes conseguem entrar em contato.
+
+A viscosidade da mistura permite que parte das bolhas fique retida. Durante o aquecimento, os gases se expandem e a estrutura da massa se firma. A combinação entre geração de gás e estrutura é o que ajuda o bolo ou pão rápido a crescer.
+
+O bicarbonato também altera a acidez. Por isso a receita precisa equilibrar a quantidade usada com as características dos outros ingredientes. O fermento químico geralmente já combina uma fonte de bicarbonato com componentes ácidos.', 'Em uma massa de bolo com iogurte, a acidez do iogurte pode fornecer parte do ácido da reação.', null, null, 'Sodium Bicarbonate', 'quimica-em-casa', 2, 'rascunho', null
+from public.sources s where s.title = 'Sodium Bicarbonate' and s.author is not distinct from 'Chemistry LibreTexts'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'qui-sabao-micelas', s.id, 'curiosidade', 'O sabão ajuda a água a carregar gordura', 'As moléculas do sabão têm uma extremidade que interage com a água e uma cauda que se associa a substâncias gordurosas. Essa combinação ajuda a dispersar a gordura para o enxágue.', 'Em dois copos com água e um pingo de óleo, mexa um deles com uma gota de detergente. Compare quanto tempo as gotinhas demoram para se juntar.', 'Óleo e água tendem a se separar. Um surfactante, como o sabão, reúne duas propriedades na mesma molécula: a cabeça tem afinidade com a água e a cauda prefere contatos com materiais pouco solúveis nela.
+
+Na interface com uma gota de óleo, as caudas podem ficar voltadas para a gordura enquanto as cabeças ficam em contato com a água. Essa disposição facilita a formação e a dispersão de gotas menores. Em solução, moléculas também podem formar micelas, com as caudas abrigadas no interior.
+
+A agitação ajuda a desprender a gordura da superfície. O enxágue carrega embora o líquido com parte do material disperso. O resultado depende da composição da água, do agente de limpeza e do tipo de resíduo.', 'No prato engordurado, o detergente ajuda a distribuir a gordura em pequenas gotas que a água consegue carregar.', null, null, 'Soaps and Detergents', 'quimica-em-casa', 3, 'rascunho', null
+from public.sources s where s.title = 'Soaps and Detergents' and s.author is not distinct from 'Chemistry LibreTexts'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mag-eletroima-corrente', s.id, 'curiosidade', 'O eletroímã liga e desliga com a corrente', 'Uma bobina percorrida por corrente cria um campo magnético. Um núcleo ferromagnético pode concentrar e reforçar o campo, permitindo que o dispositivo atraia uma peça enquanto está ligado.', 'Num diagrama de eletroímã, localize as espiras e o núcleo. Imagine o que muda no campo quando se inverte o sentido da corrente.', 'Uma corrente elétrica produz campo magnético em torno do condutor. Se o fio dá várias voltas no mesmo sentido, os campos das espiras se somam na região interna. Uma bobina longa produz ali um campo relativamente uniforme longe das pontas.
+
+Introduzir um núcleo de material ferromagnético pode aumentar o campo. Um núcleo de ferro adequado se magnetiza enquanto o campo está presente e perde grande parte dessa magnetização quando a corrente é cortada.
+
+Esse controle é valioso em máquinas que precisam agir em momentos específicos. Num relé eletromecânico, a bobina acionada atrai uma peça que move contatos elétricos. Ao desligar a bobina, uma mola pode devolver a peça à posição inicial.', 'Um guindaste de sucata com eletroímã pega pedaços de aço ao ligar a corrente e os solta ao desligá-la.', null, null, 'Ferromagnets and Electromagnets', 'magnetismo-em-dispositivos', 1, 'rascunho', null
+from public.sources s where s.title = 'Ferromagnets and Electromagnets' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mag-transformador-espiras', s.id, 'pergunta', 'Como dois enrolamentos convertem tensão elétrica?', 'Num transformador, a corrente alternada do primeiro enrolamento produz um campo magnético variável. O segundo enrolamento recebe uma tensão cuja relação com a primeira depende do número de espiras.', 'Resolva no papel um exemplo com 100 espiras na entrada e 50 na saída. Use a relação de espiras do transformador ideal.', 'Dois enrolamentos são montados de modo que parte importante do campo magnético de um atravesse o outro. Em muitos transformadores, um núcleo guia o campo. Quando a corrente varia no primeiro enrolamento, muda o fluxo magnético que atravessa o segundo.
+
+A lei de Faraday relaciona a tensão induzida à variação desse fluxo. Se as espiras dos dois enrolamentos compartilham essencialmente o mesmo fluxo por espira, a tensão é proporcional ao número de voltas do fio. Dobrar as espiras no secundário dobra a tensão ideal em relação ao caso de espiras iguais.
+
+Uma corrente contínua que chegou ao regime estável produz um fluxo constante e deixa de induzir tensão no secundário. Essa necessidade de variação explica o uso de corrente alternada ou de circuitos que alternam a corrente.', 'Um transformador ideal com 200 espiras na entrada e 100 na saída entrega 6 volts alternados para uma entrada de 12 volts.', 'Que mudança no número de espiras aumentaria a tensão na saída?', null, 'Transformers', 'magnetismo-em-dispositivos', 2, 'rascunho', null
+from public.sources s where s.title = 'Transformers' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mag-dominios-ima', s.id, 'curiosidade', 'Um ímã de ferro reúne regiões magnetizadas que apontam na mesma direção', 'Em materiais ferromagnéticos, regiões pequenas chamadas domínios têm magnetização própria. Um material se torna um ímã quando a distribuição dos domínios produz magnetização resultante fora dele.', 'Compare os desenhos de domínios de uma amostra magnetizada e outra desmagnetizada na fonte. Observe o sentido do campo resultante.', 'Mesmo num pedaço de material ferromagnético que quase não atrai objetos, existem regiões com magnetização. Em cada domínio, muitos momentos magnéticos atômicos estão alinhados. Domínios orientados em direções diferentes podem se compensar na escala da peça.
+
+Aplicar um campo externo favorece os domínios alinhados com ele. Alguns crescem e outros mudam de orientação. Ao retirar o campo, a distribuição pode voltar perto da anterior ou conservar parte do alinhamento, dependendo do material.
+
+Materiais usados em ímãs permanentes são escolhidos por conservarem magnetização. Materiais para certos núcleos elétricos são escolhidos por mudar de magnetização com mais facilidade. O comportamento dos domínios ajuda a entender por que essas funções pedem materiais diferentes.', 'Um ímã passa a atrair um clipe de aço porque o campo próximo altera a distribuição de magnetização no clipe.', null, null, 'Magnetism in Matter', 'magnetismo-em-dispositivos', 3, 'rascunho', null
+from public.sources s where s.title = 'Magnetism in Matter' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'ceu-magnitude-menor', s.id, 'curiosidade', 'No céu, a estrela de magnitude menor parece mais brilhante', 'A escala de magnitude aparente tem números menores para objetos mais brilhantes. Uma diferença de cinco magnitudes corresponde a um fator de cem na luz que chega ao observador.', 'Pegue dois valores de magnitude aparente num mapa estelar e tente prever qual estrela parece mais brilhante antes de conferir.', 'Astrônomos antigos organizavam as estrelas visíveis numa escala em que a primeira classe reunia as mais brilhantes. A escala moderna preservou a ordem e definiu quantitativamente a relação entre o número e o brilho recebido.
+
+Cinco passos de magnitude representam um fator de cem no fluxo observado na mesma faixa de luz. Um passo corresponde a um fator de aproximadamente 2,51. Os objetos mais brilhantes do céu podem ter valores de magnitude negativos.
+
+A magnitude aparente depende de quanta luz chega aqui. A potência emitida pela estrela, sua distância e a absorção da luz no caminho influenciam essa medida. Para comparar o brilho intrínseco, astrônomos usam grandezas definidas de modo a controlar parte desses efeitos.', 'Uma estrela de magnitude 1 envia cem vezes mais luz ao observador do que uma de magnitude 6, na mesma faixa.', null, null, 'The Brightness of Stars', 'medidas-no-ceu', 1, 'rascunho', null
+from public.sources s where s.title = 'The Brightness of Stars' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'ceu-marte-retrogrado', s.id, 'curiosidade', 'Marte parece recuar no céu quando a Terra o ultrapassa', 'Observado noite após noite contra estrelas distantes, Marte pode formar um laço no mapa do céu. A mudança aparente ocorre quando a Terra, numa órbita interna e mais rápida, passa por ele.', 'Desenhe dois círculos concêntricos e marque posições sucessivas da Terra e de Marte. Trace a direção da Terra até Marte em cada etapa.', 'A Terra e Marte giram em torno do Sol no mesmo sentido. Como a Terra percorre uma órbita menor e completa a volta em menos tempo, chega um momento em que ela alcança e ultrapassa Marte.
+
+Para o observador terrestre, o que muda é a direção da linha de visão em relação às estrelas de fundo. Durante parte da ultrapassagem, o planeta parece deslocar-se para o lado oposto ao de costume. O fenômeno é chamado de movimento retrógrado aparente.
+
+O efeito se desenrola ao longo de várias observações. Em cada noite, é possível registrar a posição de Marte em relação a algumas estrelas próximas. Reunir as imagens em sequência mostra a mudança de direção que é difícil notar a olho nu num único dia.', 'Uma sequência de fotos pode mostrar Marte avançando, recuando por algumas semanas e retomando a direção inicial.', null, null, 'Ancient Astronomy', 'medidas-no-ceu', 2, 'rascunho', null
+from public.sources s where s.title = 'Ancient Astronomy' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'ceu-paralaxe-distancia', s.id, 'curiosidade', 'A órbita da Terra ajuda a medir a distância até uma estrela', 'Uma estrela próxima parece mudar de posição contra o fundo distante quando é vista de pontos diferentes da órbita da Terra. Quanto menor o deslocamento angular, maior a distância medida por paralaxe.', 'Segure o polegar à frente e alterne o olho aberto. Repita com o polegar mais distante e compare o deslocamento aparente.', 'Quando você muda o ponto de observação, um objeto próximo se desloca visualmente em relação ao fundo. Esse deslocamento é a paralaxe. Se a distância entre os dois pontos de observação é conhecida, o ângulo aparente ajuda a calcular a distância do objeto.
+
+Na astronomia, posições da Terra separadas por cerca de seis meses fornecem observações de lados opostos da órbita. Medindo a posição de uma estrela em relação a referências mais distantes, astrônomos estimam o pequeno ângulo associado à mudança.
+
+A paralaxe anual costuma ser expressa pela metade da diferença angular observada entre duas posições extremas. Uma estrela com paralaxe de um segundo de arco fica a um parsec nessa definição. A precisão disponível limita até onde o método pode ser usado.', 'À mesma distância entre pontos de observação, uma estrela duas vezes mais afastada apresenta metade da paralaxe.', null, null, 'Fundamental Units of Distance', 'medidas-no-ceu', 3, 'rascunho', null
+from public.sources s where s.title = 'Fundamental Units of Distance' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'roc-granito-cristais', s.id, 'curiosidade', 'Os cristais visíveis do granito revelam um resfriamento lento', 'O granito se forma quando magma esfria e cristaliza em profundidade. Esse resfriamento costuma dar aos minerais tempo para formar cristais visíveis sem microscópio.', 'Numa amostra de granito, procure grãos claros e escuros. Observe como os limites entre eles formam um mosaico de minerais.', 'Uma rocha ígnea se forma pela solidificação de material fundido. Quando o magma permanece em profundidade, as rochas em volta reduzem a velocidade com que perde calor. Os minerais crescem enquanto o líquido esfria e incorporam elementos do material que ainda está fundido.
+
+O tamanho dos cristais é uma pista sobre esse ambiente. Granitos costumam ter cristais de feldspato, quartzo e outros minerais discerníveis a olho nu. Em certas lavas que esfriam rapidamente na superfície, muitos cristais são pequenos demais para distinguir sem ampliação.
+
+A rocha formada no interior pode aparecer na superfície muito depois. A erosão e a remoção dos materiais acima expõem o que endureceu em profundidade. O grão visível e o lugar atual da rocha contam etapas diferentes da sua história.', 'Numa bancada de granito são comuns manchas de cores distintas, correspondentes a cristais de minerais diferentes.', null, null, 'Igneous Rocks', 'como-as-rochas-se-formam', 1, 'rascunho', null
+from public.sources s where s.title = 'Igneous Rocks' and s.author is not distinct from 'U.S. National Park Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'roc-arenito-cimento', s.id, 'curiosidade', 'Arenito se forma quando grãos de areia ficam unidos', 'Grãos depositados em dunas, rios ou praias podem ficar soterrados. A compactação e a precipitação de minerais nos espaços entre eles transformam o sedimento solto em arenito.', 'Observe uma imagem ampliada de arenito. Procure os grãos individuais e compare sua aparência com grãos de areia soltos.', 'Água e vento conseguem transportar grãos desprendidos de rochas mais antigas. Quando a corrente perde energia, parte do sedimento se deposita. Ao longo do tempo, novos depósitos cobrem as camadas anteriores e aumentam a pressão sobre elas.
+
+A compactação aproxima os grãos e pode reduzir os espaços vazios. Água que circula pelos poros leva substâncias dissolvidas. Quando minerais precipitam ali, podem criar pontes entre os grãos. A cimentação ajuda a formar uma rocha coesa.
+
+Alguns arenitos ainda guardam poros por onde água consegue passar. Outros ficam muito mais fechados. A textura depende da forma e do tamanho dos grãos, da compactação e da quantidade e do tipo de cimento depositado.', 'Numa parede de arenito, certas faixas preservam orientações de camadas que se formaram quando a areia era transportada.', null, null, 'Sedimentary Rocks', 'como-as-rochas-se-formam', 2, 'rascunho', null
+from public.sources s where s.title = 'Sedimentary Rocks' and s.author is not distinct from 'U.S. National Park Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'roc-marmore-recristaliza', s.id, 'curiosidade', 'O mármore nasce quando o calcário recristaliza', 'Calor e pressão podem reorganizar os cristais de uma rocha sem fundi-la por completo. Quando isso acontece num calcário, o resultado pode ser mármore.', 'Compare imagens ampliadas de calcário fossilífero e mármore. Procure os contornos das estruturas antigas e os contornos dos cristais novos.', 'As rochas metamórficas resultam de alterações numa rocha preexistente. Calor, pressão e fluidos podem favorecer a reorganização de seus minerais. A transformação acontece no estado sólido e muda a textura ou a composição em graus variados.
+
+No caso do calcário, a calcita pode recristalizar em grãos que se encaixam entre si. A rocha passa a ter uma textura cristalina característica. Estruturas sedimentares ou fósseis visíveis no calcário original podem se tornar difíceis de reconhecer.
+
+A presença de outros minerais pode gerar variações de cor e veios. Observar o mármore de perto ajuda a distinguir a textura criada pela recristalização das manchas introduzidas por impurezas ou fluidos durante a história daquela rocha.', 'Numa peça de mármore polida, pequenos grãos brilhantes deixam visível a textura cristalina.', null, null, 'Metamorphic Rocks', 'como-as-rochas-se-formam', 3, 'rascunho', null
+from public.sources s where s.title = 'Metamorphic Rocks' and s.author is not distinct from 'U.S. National Park Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'solo-horizontes-perfil', s.id, 'curiosidade', 'Um barranco pode expor a história das camadas do solo', 'As faixas que aparecem num corte do terreno podem ser horizontes do solo. Elas se diferenciam à medida que raízes, água e organismos agem sobre o material ao longo do tempo.', 'Compare fotos de perfis de solo e identifique mudanças de cor, de quantidade de raízes e de textura de cima para baixo.', 'A parte superficial de muitos solos minerais ganha material orgânico com restos de organismos. Onde há água infiltrando, partículas e substâncias dissolvidas também podem passar de um horizonte para outro. O resultado depende do clima, da vegetação e do material de origem.
+
+Um horizonte pode ser identificado por suas características em conjunto. Uma camada escura perto da superfície costuma ter bastante matéria orgânica. Uma camada inferior pode ter mais argila, certas cores de óxidos ou outra estrutura. O padrão varia de um lugar para outro.
+
+Os nomes A, B e C ajudam a descrever horizontes. Um perfil real pode ter outras letras, subdivisões ou camadas ausentes. Ler o corte exige olhar as evidências de cada faixa antes de atribuir um nome.', 'Um corte pode revelar raízes finas num horizonte escuro e, mais abaixo, uma zona clara com fragmentos do material de origem.', null, null, 'A Soil Profile', 'leitura-do-solo', 1, 'rascunho', null
+from public.sources s where s.title = 'A Soil Profile' and s.author is not distinct from 'USDA Natural Resources Conservation Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'solo-triangulo-textura', s.id, 'curiosidade', 'Argila, silte e areia definem a textura mineral do solo', 'A textura é determinada pelas porcentagens de areia, silte e argila na fração fina do solo. Um triângulo permite localizar a classe correspondente à combinação dos três valores.', 'Abra o triângulo do USDA e marque um exemplo com 40% de areia, 40% de silte e 20% de argila.', 'Areia, silte e argila são nomes de faixas de tamanho de partículas. Pelo sistema usado pelo USDA, a areia tem partículas maiores que o silte, e a argila reúne as menores. As porcentagens da fração mineral fina somam cem.
+
+O triângulo organiza as três porcentagens ao mesmo tempo. Cada lado representa uma das frações, e as linhas ajudam a encontrar o ponto que satisfaz as três medidas. O ponto cai numa região com um nome, como franco-arenoso ou argiloso.
+
+A textura influencia retenção de água e circulação de ar, mas a estrutura do solo também importa. A forma em que as partículas se agrupam pode criar poros grandes mesmo num solo com bastante argila. Por isso, a classe é uma informação de partida sobre o terreno.', 'Dois solos com a mesma porcentagem de areia podem pertencer a classes diferentes conforme a divisão do restante entre argila e silte.', null, null, 'Soil Texture Calculator', 'leitura-do-solo', 2, 'rascunho', null
+from public.sources s where s.title = 'Soil Texture Calculator' and s.author is not distinct from 'USDA Natural Resources Conservation Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'solo-troca-cations', s.id, 'curiosidade', 'Certas superfícies do solo seguram nutrientes com carga positiva', 'Partículas de argila e matéria orgânica podem reter íons como potássio, cálcio e magnésio. A capacidade de troca de cátions descreve quanto dessas cargas o solo consegue reter de forma trocável.', 'Num laudo de solo, localize a sigla CTC e veja em que unidade o laboratório a expressa.', 'Cátions são íons de carga positiva. Muitas superfícies do solo apresentam carga negativa e atraem cátions presentes na solução que passa pelos poros. Essa atração permite que alguns nutrientes fiquem retidos nas superfícies em vez de permanecerem apenas dissolvidos na água.
+
+Os íons retidos podem trocar de lugar com outros íons da solução. A capacidade de troca de cátions indica a quantidade de cargas que podem ser mantidas dessa maneira. Ela varia com os minerais de argila, com a matéria orgânica e, em parte dos solos, com o pH.
+
+Uma CTC maior indica mais sítios de troca. Para entender quais nutrientes estão presentes, ainda é preciso saber quem ocupa esses sítios. Solo com grande capacidade pode ter combinações muito diferentes de cátions retidos.', 'Duas amostras com CTC parecida podem ter quantidades trocáveis de cálcio diferentes.', null, null, 'Soil Tech Note 15A: Cation Exchange Capacity', 'leitura-do-solo', 3, 'rascunho', null
+from public.sources s where s.title = 'Soil Tech Note 15A: Cation Exchange Capacity' and s.author is not distinct from 'USDA Natural Resources Conservation Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-samambaia-soros', s.id, 'curiosidade', 'Os pontinhos sob uma samambaia podem produzir esporos', 'Na face inferior de muitas folhas de samambaia, pequenos grupos chamados soros reúnem estruturas que produzem esporos. Um esporo pode originar uma fase pequena com forma diferente da planta adulta.', 'Olhe a parte inferior de uma fronde adulta sem arrancá-la. Compare a distribuição dos soros em fotos de espécies diferentes.', 'A samambaia de frondes grandes forma esporos em estruturas chamadas esporângios. Em muitas espécies, vários esporângios aparecem agrupados em soros. A posição e o desenho desses grupos podem servir para identificar a planta na comparação de folhas adultas.
+
+Um esporo levado a um ambiente favorável pode germinar e formar um gametófito. Essa fase é pequena e produz as células sexuais. Em muitas samambaias, o gametófito é verde e tem poucos centímetros ou menos.
+
+Quando há água disponível na superfície, células masculinas móveis podem alcançar uma oosfera. Depois da fecundação, cresce a fase que reconhecemos como a samambaia de folhas grandes. Observar um soro é ver apenas uma etapa desse ciclo com duas gerações.', 'Soros maduros que aparecem regularmente em linhas no verso da folha fazem parte do ciclo reprodutivo da planta.', null, null, 'Seedless Vascular Plants', 'formas-de-crescer-e-propagar', 1, 'rascunho', null
+from public.sources s where s.title = 'Seedless Vascular Plants' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-semente-dupla-fecundacao', s.id, 'curiosidade', 'Duas fusões celulares ajudam a formar a semente de uma planta com flor', 'Nas angiospermas, uma célula espermática se funde à oosfera e dá origem ao embrião. Outra se funde à célula central e inicia o tecido nutritivo chamado endosperma.', 'Veja o diagrama da fonte e acompanhe em cores diferentes o caminho que leva ao embrião e o que leva ao endosperma.', 'Depois que um grão de pólen compatível chega ao estigma, ele pode formar um tubo polínico. O tubo cresce até o óvulo e leva duas células espermáticas ao saco embrionário. Cada uma participa de uma fusão diferente.
+
+A primeira fusão forma o zigoto, que se desenvolve em embrião. Na segunda, uma célula espermática se funde à célula central, que normalmente reúne dois núcleos polares. A combinação inicia o endosperma, tecido que nutre o embrião durante parte do desenvolvimento.
+
+Em algumas sementes, uma reserva importante de endosperma permanece quando estão maduras. Em outras, o embrião absorve boa parte dele durante a formação da semente. A dupla fecundação explica a origem dos dois tecidos, ainda que o resultado maduro tenha aparências diferentes.', 'No milho, grande parte do grão maduro é ocupada pelo endosperma.', null, null, 'Pollination and Fertilization', 'formas-de-crescer-e-propagar', 2, 'rascunho', null
+from public.sources s where s.title = 'Pollination and Fertilization' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-morango-estolao', s.id, 'curiosidade', 'Um morangueiro pode formar outra planta na ponta de um caule rasteiro', 'O estolão cresce sobre o solo. Em certos pontos, pode criar raízes e folhas próprias, formando uma nova planta por propagação vegetativa.', 'Procure num morangueiro um ramo fino que sai da planta principal e percorre o chão. Siga-o até um nó que já tenha folhas ou raízes.', 'O estolão é um caule que se alonga horizontalmente. Ao tocar um local favorável, um de seus nós pode formar raízes adventícias e um conjunto novo de folhas. No início, a planta jovem continua ligada à original pelo caule.
+
+Com raízes em funcionamento, a muda pode obter água e sais do próprio solo. Ela pode persistir depois que a conexão se rompe. Como surgiu do crescimento da planta original, a muda logo no início carrega, em geral, a mesma constituição genética.
+
+Essa estratégia permite ocupar o espaço ao redor de uma planta estabelecida em pouco tempo. A reprodução por sementes também ocorre no morangueiro e envolve outras etapas. Um canteiro com plantas ligadas por estolões mostra bem a diferença entre as origens das mudas.', 'De uma planta no centro de um vaso podem sair estolões que enraízam mudas em pontos diferentes da borda.', null, null, 'Asexual Reproduction', 'formas-de-crescer-e-propagar', 3, 'rascunho', null
+from public.sources s where s.title = 'Asexual Reproduction' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-castor-represa', s.id, 'curiosidade', 'Um castor pode transformar um trecho de riacho em lagoa', 'Barragens de galhos e lama reduzem o fluxo de água. O nível sobe a montante e áreas alagadas passam a oferecer abrigo e alimento a outras espécies.', 'Compare uma imagem de riacho com e sem barragem de castor. Localize a estrutura e veja de que lado a água se espalha.', 'Castores podem juntar galhos, pedras, vegetação e lama para criar uma barreira em cursos d’água. Quando a estrutura desacelera a passagem da água, a área atrás dela fica mais funda e pode se estender por partes baixas das margens.
+
+A água mais funda ajuda o castor a se mover e manter acessos submersos a abrigos. A lagoa também muda as condições de outros organismos. Sedimentos podem se acumular, e plantas típicas de áreas úmidas podem crescer perto das margens inundadas.
+
+O efeito depende do vale, da vazão e de quanto tempo a barragem permanece. Mesmo uma barragem abandonada pode deixar sedimento e um relevo diferente do encontrado antes da chegada dos castores. A atividade do animal altera fisicamente o ambiente.', 'Numa curva estreita, uma barreira pode elevar a água o suficiente para inundar uma faixa rasa de vegetação lateral.', null, null, 'Beaver', 'animais-que-mudam-o-lugar', 1, 'rascunho', null
+from public.sources s where s.title = 'Beaver' and s.author is not distinct from 'U.S. National Park Service'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-picapau-cavidades', s.id, 'curiosidade', 'Um buraco escavado por pica-pau pode virar ninho de outra espécie', 'Vários pica-paus escavam cavidades em árvores para nidificar. Depois do uso, uma cavidade pode servir a aves que precisam de um buraco pronto.', 'Numa ficha de ave que usa troncos para nidificar, procure se ela escava o próprio ninho ou costuma ocupar uma cavidade existente.', 'Pica-paus removem madeira para abrir cavidades em troncos. As características da árvore e as dimensões da abertura afetam quem consegue utilizar o espaço. Algumas espécies mantêm cavidades por anos ou escavam várias em seu território.
+
+Quando uma delas fica disponível, outros animais podem se instalar. Aves que dependem de cavidades prontas precisam encontrar buracos com entrada e profundidade adequadas. Algumas também disputam o recurso com outros usuários, como ocorreu em áreas com o estorninho introduzido.
+
+A oferta de troncos adequados afeta a rede de espécies que ocupa um bosque. O pica-pau produz um lugar de abrigo que persiste depois do seu uso, e a mesma abertura pode ter moradores diferentes ao longo do tempo.', 'Uma cavidade escavada num ano pode acolher uma ave de outra espécie na estação de reprodução seguinte.', null, null, 'Red-cockaded Woodpecker Life History', 'animais-que-mudam-o-lugar', 2, 'rascunho', null
+from public.sources s where s.title = 'Red-cockaded Woodpecker Life History' and s.author is not distinct from 'Cornell Lab of Ornithology'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'nat-besouro-esterco-solo', s.id, 'curiosidade', 'Besouros enterram esterco e levam nutrientes para debaixo do solo', 'Diversos besouros coprófagos usam fezes como alimento ou abrigo para as larvas. Ao fazer túneis e enterrar porções de esterco, eles redistribuem matéria orgânica.', 'Observe as ilustrações de besouros roladores e escavadores na fonte. Compare onde cada grupo deposita o alimento.', 'Fezes de vertebrados contêm matéria orgânica que pode ser aproveitada por muitos organismos. Entre os besouros coprófagos, alguns moldam porções e as rolam para longe. Outros cavam diretamente abaixo do depósito e carregam material para as galerias.
+
+O esterco enterrado pode alimentar larvas. A mudança de lugar aproxima a matéria orgânica de raízes, microrganismos e outros habitantes do solo. Os túneis criados durante o trabalho também mudam por onde água e ar conseguem entrar.
+
+O efeito sobre um campo depende das espécies presentes e da frequência com que o material é removido. Um grupo que cava sob o depósito distribui matéria de forma diferente de um grupo que transporta bolas antes de enterrá-las.', 'Uma camada de esterco que parecia concentrada na superfície pode acabar repartida entre várias galerias subterrâneas.', null, null, 'Dung Beetles', 'animais-que-mudam-o-lugar', 3, 'rascunho', null
+from public.sources s where s.title = 'Dung Beetles' and s.author is not distinct from 'Australian Museum'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'evo-baleia-pelve', s.id, 'curiosidade', 'Baleias modernas conservam ossos da pelve', 'Pequenos ossos pélvicos permanecem em baleias e golfinhos. Eles descendem de estruturas ligadas às pernas dos ancestrais terrestres e hoje servem de apoio a músculos.', 'Compare em ilustrações a pelve de um mamífero terrestre e a de um cetáceo. Veja quais ligações com o restante do esqueleto mudaram.', 'Os cetáceos descendem de mamíferos que viviam em terra. Fósseis de formas antigas mostram diferentes combinações de adaptações ao nado e de membros posteriores. Nas baleias modernas, as pernas traseiras externas desapareceram, mas ainda existem ossos pélvicos dentro do corpo.
+
+Esses ossos foram reduzidos e perderam sua antiga função de sustentar o peso nas pernas. A anatomia atual conserva ligações com músculos, inclusive os envolvidos na reprodução. Uma estrutura herdada pode continuar sendo útil depois de mudar de tamanho, forma e posição.
+
+A comparação com os fósseis esclarece o que permaneceu e o que mudou. A preservação parcial conta uma história que seria difícil perceber olhando apenas para a silhueta de uma baleia nadando no oceano.', 'Um esqueleto de baleia pode mostrar dois ossos pélvicos pequenos separados do eixo principal da coluna.', null, null, 'Promiscuous Whales Make Good Use of Their Pelvises', 'pistas-da-evolucao', 1, 'rascunho', null
+from public.sources s where s.title = 'Promiscuous Whales Make Good Use of Their Pelvises' and s.author is not distinct from 'Smithsonian Magazine'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'evo-tubarao-golfinho', s.id, 'curiosidade', 'O corpo de tubarões e golfinhos ficou parecido por caminhos diferentes', 'Tubarões são peixes cartilaginosos e golfinhos são mamíferos. Corpos alongados e hidrodinâmicos surgiram nessas linhagens em contextos semelhantes de nado.', 'Em fotos de um tubarão e de um golfinho, compare o perfil do corpo e a orientação da cauda. Anote uma semelhança e uma diferença.', 'Um corpo que afina nas extremidades pode reduzir a resistência da água durante o deslocamento. Pressões semelhantes do ambiente podem favorecer formas parecidas em grupos cuja história evolutiva é diferente. Essa semelhança adquirida independentemente é chamada de convergência.
+
+Um golfinho respira ar e move a cauda horizontal em batidas verticais. Um tubarão tem brânquias e normalmente movimenta uma cauda vertical de um lado para outro. Esses traços ajudam a distinguir soluções que parecem próximas quando observadas apenas pelo contorno externo.
+
+Uma hipótese de parentesco exige comparar várias evidências, como anatomia, fósseis e dados genéticos. Características parecidas podem ter sido herdadas de um ancestral comum ou desenvolvidas independentemente sob condições parecidas.', 'Numa foto tirada de longe, a barbatana no dorso pode lembrar a do outro animal. O movimento e a orientação da cauda oferecem outras pistas.', null, null, 'Convergent evolution explained with 13 examples', 'pistas-da-evolucao', 2, 'rascunho', null
+from public.sources s where s.title = 'Convergent evolution explained with 13 examples' and s.author is not distinct from 'Natural History Museum'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'evo-amostra-fundadora', s.id, 'curiosidade', 'Poucos colonizadores podem mudar as frequências genéticas de uma população', 'Quando um grupo pequeno funda uma população, ele leva apenas parte da diversidade do grupo de origem. O acaso pode fazer algumas variantes começarem mais frequentes na nova população.', 'Imagine dez pessoas sorteadas de uma cidade para iniciar uma colônia. Pense em como dois sorteios diferentes poderiam produzir frequências diferentes no grupo inicial.', 'Uma população pode conter várias versões de um mesmo gene. Quando poucos indivíduos se separam dela, as versões que levam consigo formam uma amostra pequena. Essa amostra pode diferir bastante das proporções da população inteira.
+
+Se o grupo se estabelece e cresce, as frequências iniciais influenciam as gerações seguintes. O fenômeno é chamado de efeito fundador, um caso de deriva genética. Uma versão rara na população de origem pode aparecer por acaso em vários dos fundadores.
+
+Pressões ambientais também podem alterar frequências depois da chegada. Para explicar um padrão atual, pesquisadores consideram o tamanho do grupo inicial, trocas com outras populações e possíveis efeitos de seleção. Frequência elevada por si só é pouca evidência de vantagem.', 'Se dois de cinco fundadores levam uma variante rara na população antiga, ela pode começar relativamente comum na população nova.', null, null, 'Population Genetics', 'pistas-da-evolucao', 3, 'rascunho', null
+from public.sources s where s.title = 'Population Genetics' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'geo-faixas-magneticas', s.id, 'curiosidade', 'Faixas magnéticas espelhadas revelam onde nasce o fundo oceânico', 'Rochas recém-formadas perto de dorsais oceânicas podem registrar a orientação do campo magnético da Terra. As inversões ao longo do tempo deixam faixas parecidas dos dois lados da dorsal.', 'Observe o esquema do USGS e pareie duas faixas de mesma idade em lados opostos da dorsal.', 'Em regiões onde duas placas se afastam, material fundido pode subir e se solidificar. Quando a rocha esfria, certos minerais registram a direção do campo magnético existente naquela época. A crosta recém-formada se afasta enquanto outras rochas se formam perto do centro.
+
+O campo terrestre inverteu sua polaridade muitas vezes. Cada período deixa rochas com um tipo de registro magnético. Num levantamento, faixas com polaridades alternadas aparecem em padrão aproximadamente simétrico dos dois lados de muitas dorsais.
+
+A combinação de idade das rochas e polaridade ofereceu uma forma de testar a expansão do fundo oceânico. As rochas mais jovens ficam perto da dorsal, e a sequência de registros preserva uma ordem semelhante enquanto as placas se afastam.', 'Uma inversão pode aparecer como duas bandas de idade próxima, uma em cada lado da zona onde se forma crosta.', null, null, 'Developing the Theory', 'placas-e-paisagens', 1, 'rascunho', null
+from public.sources s where s.title = 'Developing the Theory' and s.author is not distinct from 'U.S. Geological Survey'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'geo-havai-rastro-vulcanico', s.id, 'curiosidade', 'As idades das ilhas do Havaí ajudam a rastrear o movimento da placa', 'Um ponto quente alimenta vulcões enquanto a placa do Pacífico passa sobre ele. À medida que alguns centros se afastam da região ativa, novos vulcões crescem em outra posição da cadeia.', 'Ordene as ilhas do arquipélago num mapa e veja onde ficam as rochas jovens e os vulcões ativos.', 'Em um modelo de ponto quente, material quente sobe no interior da Terra e favorece a produção de magma. No Havaí, a placa do Pacífico se move em relação a essa fonte. A atividade constrói vulcões que podem emergir acima do nível do mar.
+
+Com o deslocamento da placa, um vulcão se afasta da região que o alimentava e sua atividade acaba diminuindo. Perto do ponto quente, pode surgir outro centro de atividade. Assim, parte do arquipélago forma uma sequência de idades que acompanha o movimento relativo.
+
+A cadeia se estende além das ilhas visíveis por meio de montes submarinos. Estudos das idades, da posição e do relevo desses vulcões ajudam a reconstituir deslocamentos em intervalos muito maiores que o tempo de observação humana.', 'A ilha do Havaí concentra vulcões jovens e ativos, enquanto ilhas a noroeste têm rochas vulcânicas mais antigas.', null, null, 'Evolution of Hawaiian Volcanoes', 'placas-e-paisagens', 2, 'rascunho', null
+from public.sources s where s.title = 'Evolution of Hawaiian Volcanoes' and s.author is not distinct from 'U.S. Geological Survey'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'geo-falha-transformante', s.id, 'curiosidade', 'Placas podem deslizar de lado uma pela outra', 'Numa fronteira transformante, duas placas se movem lateralmente. Trechos da falha podem ficar presos enquanto o movimento carrega tensão, que se libera em parte quando há deslizamento.', 'No mapa do USGS, encontre uma fronteira transformante e desenhe setas paralelas à falha para indicar o movimento relativo.', 'Em uma fronteira transformante, a direção principal do movimento é aproximadamente paralela ao limite. O arranjo é comum em alguns trechos do fundo do mar e também ocorre em terra, como no sistema da falha de San Andreas.
+
+A superfície da falha tem rugosidades e atrito. Enquanto um trecho permanece travado, as rochas ao redor deformam lentamente com o movimento das placas. Se o trecho desliza de repente, parte da energia acumulada sai como ondas sísmicas.
+
+As consequências na superfície dependem de quanto e onde houve deslocamento. Em alguns pontos, formas de relevo antes alinhadas podem ficar deslocadas lateralmente. A geometria ajuda geólogos a reconhecer o tipo de movimento responsável.', 'Um córrego que cruza a falha pode apresentar um trecho desviado para o lado em relação ao curso original.', null, null, 'Understanding Plate Motions', 'placas-e-paisagens', 3, 'rascunho', null
+from public.sources s where s.title = 'Understanding Plate Motions' and s.author is not distinct from 'U.S. Geological Survey'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'bra-codigo-eleitoral-voto-feminino', s.id, 'curiosidade', 'O Código Eleitoral de 1932 reconheceu o voto feminino no Brasil', 'A regra federal de 1932 reconheceu o alistamento eleitoral sem distinção de sexo. Antes dela, experiências locais já tinham aberto caminho, como no Rio Grande do Norte.', 'Consulte a cronologia do TSE e localize a experiência do Rio Grande do Norte e a mudança nacional. Marque o alcance de cada uma.', 'A conquista do voto feminino veio depois de campanhas públicas e iniciativas em diferentes estados. No Rio Grande do Norte, uma norma de 1927 permitiu o alistamento de mulheres. Celina Guimarães Viana se alistou em Mossoró naquele contexto.
+
+O Código Eleitoral de 1932 levou o reconhecimento a todo o país ao admitir o alistamento de cidadãos sem distinção de sexo, conforme seus critérios. As mulheres participaram da eleição nacional para a Assembleia Constituinte em 1933.
+
+A leitura da cronologia mostra como uma conquista política pode avançar primeiro em espaços locais e depois chegar à regra federal. Ela também ajuda a distinguir o reconhecimento do voto de outras etapas, como o alistamento e a possibilidade de ocupar uma cadeira eletiva.', 'O alistamento de Celina em 1927 é um marco estadual. A eleição da Constituinte em 1933 é um marco do exercício do direito em escala nacional.', null, null, 'Voto da mulher', 'brasil-em-documentos', 1, 'rascunho', null
+from public.sources s where s.title = 'Voto da mulher' and s.author is not distinct from 'Tribunal Superior Eleitoral'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'bra-acre-permuta-1903', s.id, 'curiosidade', 'O Tratado de Petrópolis redesenhou a fronteira do Acre', 'O acordo de 1903 incorporou o Acre ao Brasil por meio de uma negociação com a Bolívia que incluiu cessões territoriais, compensação financeira e um compromisso ferroviário.', 'No texto do tratado, encontre onde aparecem a fronteira, a indenização e a ferrovia. Anote a função de cada cláusula.', 'No fim do século XIX, a exploração de borracha atraiu trabalhadores e comerciantes para uma área que pertencia formalmente à Bolívia. Conflitos em torno do controle da região levaram a negociações entre os dois governos no começo do século seguinte.
+
+O Tratado de Petrópolis, assinado em novembro de 1903, definiu uma nova organização da fronteira e previu uma compensação de dois milhões de libras esterlinas pelo Brasil. Também incluiu o compromisso brasileiro de construir uma ferrovia para contornar trechos encachoeirados da rota pelos rios Madeira e Mamoré.
+
+O documento permite ler a mudança territorial junto às condições da negociação. A estrada de ferro tinha relação com a circulação comercial boliviana, e a indenização fazia parte do acordo que encerrou a disputa entre os dois governos.', 'A Madeira-Mamoré veio a ser construída após o tratado, ligando pontos que permitiam contornar trechos do rio difíceis de navegar.', null, null, 'Tratado de Petrópolis', 'brasil-em-documentos', 2, 'rascunho', null
+from public.sources s where s.title = 'Tratado de Petrópolis' and s.author is not distinct from 'Ministério das Relações Exteriores'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'bra-rondon-rede-telegrafica', s.id, 'curiosidade', 'A rede telegráfica de Rondon deixou estações no interior do país', 'As comissões que instalaram linhas no interior ergueram pontos de apoio e estações. Algumas dessas construções ainda ajudam a reconstruir o trajeto da comunicação por fio.', 'Veja a relação das estações tombadas em Rondônia e localize duas delas no mapa. Observe a distância entre os pontos.', 'Entre o fim do século XIX e o começo do XX, expedições chefiadas por Cândido Rondon instalaram redes telegráficas em regiões do interior. As equipes precisavam abrir rotas, erguer postes e manter uma estrutura que sustentasse a operação da linha ao longo de grandes distâncias.
+
+As estações eram pontos físicos dessa rede. Abrigavam equipamentos e pessoal, permitiam transmitir mensagens e faziam parte da manutenção do sistema. O traçado das linhas teve efeitos que foram além da velocidade da comunicação, pois também marcou a presença do Estado em territórios habitados por povos indígenas.
+
+Conjuntos de antigas estações em Rondônia passaram por processos de proteção patrimonial. Considerar os edifícios como partes de uma rede ajuda a entender por que a localização de cada um importava para a tecnologia funcionar.', 'Uma estação preservada parece uma construção isolada no mapa atual, mas sua posição registra uma etapa do antigo trajeto telegráfico.', null, null, 'Conselho Consultivo aprova tombamento de estações telegráficas', 'brasil-em-documentos', 3, 'rascunho', null
+from public.sources s where s.title = 'Conselho Consultivo aprova tombamento de estações telegráficas' and s.author is not distinct from 'Conselho de Arquitetura e Urbanismo do Brasil'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'lin-meat-ja-foi-comida', s.id, 'curiosidade', 'Meat já foi uma palavra mais ampla para “comida”', 'No inglês antigo, mete podia designar comida em geral. Com o tempo, a palavra que deu origem a meat se especializou, e o sentido mais comum de hoje se refere à carne.', 'Compare o significado de meat com o de sweetmeat num dicionário histórico. Veja qual sentido antigo ajuda a entender o composto.', 'Uma palavra pode mudar de sentido sem passar por uma mudança equivalente na escrita ou na pronúncia. Os linguistas chamam de estreitamento semântico o processo em que o uso se concentra numa parte dos casos que a palavra antes cobria.
+
+No inglês antigo, mete era uma palavra para comida. Mais tarde, o uso se tornou especialmente comum para carne usada como alimento. A ampliação do vocabulário de uma língua pode deixar a palavra anterior mais especializada dentro do mesmo campo de significados.
+
+Compostos e expressões sobrevivem em ritmos diferentes. Sweetmeat, por exemplo, designa um doce, e sua forma traz uma lembrança do uso amplo. Esse tipo de evidência ajuda a explicar por que a leitura literal dos sentidos atuais pode enganar.', 'Sweetmeat faz sentido como “comida doce” quando se considera o uso histórico de meat.', null, null, 'Food and Drink in Old English', 'palavras-mudam-com-o-tempo', 1, 'rascunho', null
+from public.sources s where s.title = 'Food and Drink in Old English' and s.author is not distinct from 'University of Glasgow'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'lin-went-veio-de-wend', s.id, 'curiosidade', 'Went entrou no verbo go vindo de outro verbo', 'A forma inglesa went veio de um antigo passado de wend. Ela passou a ocupar o lugar do passado de go e hoje compõe seu conjunto de formas com go, goes, going e gone.', 'Compare go e went com walk e walked. Procure a origem de wend no dicionário e veja por que existe uma diferença tão grande entre as formas do primeiro par.', 'Em muitos verbos ingleses, o passado moderno ainda pode ser relacionado à base por uma regra regular ou por uma mudança de vogal. Went tem outra história. Sua forma se desenvolveu como passado de wend, um verbo usado para movimento e mudança de direção.
+
+Num período em que os sentidos se sobrepunham, went passou a ser usado como passado de go. A gramática resultante reúne formas com origens diferentes. Esse fenômeno, conhecido como supleção, ocorre em vários idiomas.
+
+O próprio wend continuou na língua e hoje usa wended em seu passado regular. Comparar as duas histórias mostra como uma forma pode migrar de um verbo para outro e depois ser aprendida por novas gerações como parte normal do vocabulário.', 'Um falante aprende “I go” e “I went” como formas do mesmo verbo, mesmo que a segunda tenha vindo de outra origem.', null, null, 'How Come the Past of Go Is Went?', 'palavras-mudam-com-o-tempo', 2, 'rascunho', null
+from public.sources s where s.title = 'How Come the Past of Go Is Went?' and s.author is not distinct from 'Anatoly Liberman'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'lin-knight-consoante-sumiu', s.id, 'curiosidade', 'O k de knight registra uma consoante que já foi pronunciada', 'A palavra inglesa knight tinha um som de k antes do n em etapas antigas da língua. A pronúncia mudou, e a grafia preservou letras de uma forma anterior.', 'Compare knight, knee e know. Ouça as formas modernas num dicionário e procure o mesmo padrão de letras no início.', 'Os falantes podem alterar a pronúncia de uma sequência de sons ao longo de muitas gerações. No inglês, várias palavras que começavam com a combinação de k e n perderam o primeiro som. A letra, porém, permaneceu na grafia tradicional.
+
+A história de knight também envolve mudanças no meio da palavra, inclusive num som que já foi representado pela sequência gh. Uma grafia moderna pode concentrar vestígios de mais de uma etapa da pronúncia, cada uma com seu próprio período de mudança.
+
+Esse descompasso é uma pista para a história da língua. Ao comparar palavras semelhantes, linguistas verificam se uma diferença aparece apenas num caso isolado ou se segue um padrão mais amplo no vocabulário.', 'Na pronúncia de hoje, knight e night soam iguais para muitos falantes, apesar das histórias diferentes de suas grafias.', null, null, 'Introducing the History of the English Language', 'palavras-mudam-com-o-tempo', 3, 'rascunho', null
+from public.sources s where s.title = 'Introducing the History of the English Language' and s.author is not distinct from 'Seth Lerer'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arte-xilogravura-relevo', s.id, 'curiosidade', 'Na xilogravura, a madeira que fica de pé imprime a imagem', 'O artista retira as áreas que quer deixar sem tinta. O rolo entinta as superfícies altas da matriz, que transferem o desenho para o papel.', 'Compare uma xilogravura e uma fotografia da matriz. Procure na matriz quais linhas ficaram altas e onde aparecem no papel.', 'Uma xilogravura começa numa prancha de madeira. O artista corta áreas abaixo do plano da superfície, deixando em relevo as partes que deverão receber tinta. A ferramenta pode fazer linhas estreitas ou remover áreas grandes, conforme o efeito desejado.
+
+Ao passar o rolo sobre a matriz, a tinta alcança principalmente o topo. O papel recebe tinta das partes altas quando é pressionado contra elas. Na impressão, a posição da direita e da esquerda se inverte em relação à matriz.
+
+Para trabalhar com várias cores, é possível usar mais de uma matriz. Cada bloco contribui com uma parte da imagem, e o papel precisa voltar à posição correta a cada impressão. Esse alinhamento, chamado registro, deixa as cores encaixadas.', 'Uma assinatura entalhada em relevo precisa estar invertida na madeira para sair legível no papel.', null, null, 'Woodcut', 'matrizes-na-arte', 1, 'rascunho', null
+from public.sources s where s.title = 'Woodcut' and s.author is not distinct from 'The Metropolitan Museum of Art'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arte-gravura-buril', s.id, 'curiosidade', 'No buril, a tinta fica dentro dos sulcos da placa', 'O artista corta linhas numa placa de metal com uma ferramenta chamada buril. Depois de limpar a superfície, a tinta fica nos sulcos e passa ao papel sob pressão.', 'Veja um detalhe ampliado de gravura a buril. Observe como a espessura e a proximidade das linhas constroem as áreas de sombra.', 'A ponta do buril retira uma pequena faixa de metal enquanto abre uma linha. Inclinação, força e direção do corte alteram a largura e a profundidade do traço. Isso dá ao artista meios de variar a quantidade de tinta que a linha pode levar ao papel.
+
+Para imprimir, o gravador espalha tinta pela placa e limpa as áreas lisas. Os sulcos permanecem preenchidos. Uma prensa comprime o papel umedecido contra a placa, permitindo que ele alcance a tinta abaixo do plano da superfície.
+
+Essa família de técnicas se chama gravura em côncavo ou intaglio. A posição e a textura das linhas fazem parte do resultado final. A força da prensa também pode deixar um contorno discreto na folha, onde ela foi apertada na borda da placa.', 'Linhas próximas e cruzadas podem criar a impressão de sombra densa usando uma única cor de tinta.', null, null, 'Engraving', 'matrizes-na-arte', 2, 'rascunho', null
+from public.sources s where s.title = 'Engraving' and s.author is not distinct from 'The Metropolitan Museum of Art'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arte-bronze-cera-perdida', s.id, 'curiosidade', 'A cera pode sair do molde e deixar lugar para o metal', 'Na fundição por cera perdida, um modelo de cera define a forma da peça. O calor retira a cera do molde, e o metal ocupa o espaço deixado por ela.', 'Nas ilustrações do Met, acompanhe o mesmo detalhe da peça em três etapas: no modelo de cera, no molde e no metal final.', 'Uma versão do processo começa com o artista moldando a forma em cera. Em torno dela vai um material que endurece e resiste à temperatura da fundição. São previstos caminhos tanto para o metal entrar quanto para que o ar e a cera possam sair.
+
+Com o aquecimento, a cera deixa a cavidade. O metal líquido, colocado pelos canais, preenche a forma disponível. Depois que esfria e endurece, a peça é liberada do molde, os canais são removidos e a superfície pode receber acabamento.
+
+Há métodos diretos e indiretos. No direto, o modelo de cera trabalhado pelo artista se perde. Em métodos indiretos, um molde intermediário permite produzir novos modelos de cera. Isso explica como uma técnica de molde consumido pode ser usada para fazer várias fundições.', 'Um traço modelado na cera pode reaparecer no bronze como parte da textura da peça fundida.', null, null, 'African Lost-Wax Casting', 'matrizes-na-arte', 3, 'rascunho', null
+from public.sources s where s.title = 'African Lost-Wax Casting' and s.author is not distinct from 'The Metropolitan Museum of Art'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mus-steelpan-notas-no-aco', s.id, 'curiosidade', 'Um steelpan tira notas diferentes da mesma chapa de aço', 'Instrumentistas e afinadores de Trinidad e Tobago desenvolveram tambores de aço com regiões ajustadas para vibrar em notas distintas. Uma única superfície pode ter várias alturas.', 'Veja uma foto da superfície de um steelpan. Procure as áreas de tamanhos diferentes que o músico toca com as baquetas.', 'O steelpan se desenvolveu em Trinidad e Tobago no século XX. Fabricantes moldaram superfícies metálicas e aprenderam a criar regiões capazes de sustentar notas reconhecíveis. Os desenhos foram mudando conforme músicos e afinadores experimentavam novos tamanhos, formatos e arranjos.
+
+Cada zona da chapa tem dimensões, curvatura e propriedades que influenciam suas vibrações. O afinador faz pequenos ajustes e confere a altura e a qualidade sonora. Diferentes instrumentos do conjunto cobrem registros baixos, médios ou agudos.
+
+Nas steelbands, instrumentos de funções distintas podem compartilhar o trabalho que, em outros conjuntos, caberia a famílias diferentes. Alguns fazem a melodia, outros mantêm acordes, ritmos ou linhas de baixo. Assim, a chapa moldada participa de um conjunto completo.', 'Num steelpan melódico, tocar perto do centro de duas zonas marcadas pode produzir duas notas vizinhas numa escala.', null, null, 'Steelband', 'musica-em-varias-tradicoes', 1, 'rascunho', null
+from public.sources s where s.title = 'Steelband' and s.author is not distinct from 'National Library and Information System Authority of Trinidad and Tobago'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mus-mbira-lamelas', s.id, 'curiosidade', 'Na mbira, o polegar faz lâminas de metal vibrarem', 'A mbira ou sansi reúne lâminas afinadas presas a uma base. Ao puxar e soltar a ponta livre de uma lâmina, o músico produz uma nota.', 'Assista ao vídeo da inscrição da UNESCO e procure quando as mãos se alternam para construir o padrão musical.', 'Nas tradições de mbira e sansi reconhecidas no Maláui e no Zimbábue, o instrumento possui lâminas de metal dispostas sobre uma tábua. A ponta de cada lâmina pode vibrar depois de ser pinçada. Seu comprimento livre, formato e material influenciam a altura produzida.
+
+A montagem também determina como o som é ouvido. Uma caixa ou outro ressonador pode reforçar a vibração que passa pela base. Alguns instrumentos acrescentam elementos que vibram junto e produzem um timbre característico.
+
+A UNESCO registra que fabricação e prática musical são transmitidas em famílias e comunidades. Os conhecimentos incluem escolher e trabalhar materiais, afinar o instrumento e aprender repertórios ligados a ocasiões sociais. A aparência das lâminas é apenas uma parte dessa tradição.', 'Em muitos modelos, lâminas com comprimentos livres diferentes oferecem notas diferentes numa mesma fileira.', null, null, 'Art of crafting and playing Mbira/Sansi', 'musica-em-varias-tradicoes', 2, 'rascunho', null
+from public.sources s where s.title = 'Art of crafting and playing Mbira/Sansi' and s.author is not distinct from 'UNESCO'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'mus-gamelan-kotekan-encaixe', s.id, 'curiosidade', 'Dois músicos podem formar uma linha rápida tocando partes que se encaixam', 'Em tradições de gamelão balinês, o kotekan divide um padrão em partes complementares. Os ataques dos músicos se combinam e produzem uma linha que nenhum deles toca inteira sozinho.', 'Com outra pessoa, conte quatro pulsos repetidos. Bata palmas no primeiro e no terceiro enquanto a outra pessoa bate no segundo e no quarto.', 'O gamelão é um conjunto musical com práticas variadas na Indonésia. Em certos repertórios de Bali, pares de instrumentistas executam padrões intercalados chamados kotekan. As partes frequentemente recebem os nomes polos e sangsih.
+
+Uma parte ocupa alguns momentos do padrão, enquanto a outra preenche lacunas e pode compartilhar certos ataques. Juntas, formam uma trama de notas rápida. Cada músico precisa dominar seu próprio padrão e ouvir o encaixe com o parceiro.
+
+Essa divisão permite criar movimentos que exigiriam uma sequência muito mais veloz se fossem feitos por uma só pessoa. O resultado depende da precisão entre os músicos. Um pequeno deslocamento de tempo pode deixar perceptível a costura entre as duas partes.', 'Uma sequência que soa contínua pode ser a combinação de dois músicos alternando os ataques em notas diferentes.', null, null, 'Kotekan Pattern Bars', 'musica-em-varias-tradicoes', 3, 'rascunho', null
+from public.sources s where s.title = 'Kotekan Pattern Bars' and s.author is not distinct from 'Miami University Libraries'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arq-arcobotante-abobada', s.id, 'curiosidade', 'Arcobotantes conduzem para fora o empuxo de uma abóbada', 'Ao lado de algumas catedrais góticas, arcos externos ligam a parede superior a pilares afastados. Eles ajudam a levar o empuxo lateral da abóbada até esses apoios.', 'Em uma imagem de catedral gótica, siga o caminho desde a parede alta, pelo arco externo, até o pilar que chega ao chão.', 'Uma abóbada de alvenaria envia parte da força do seu peso para baixo e parte para os lados. Se as paredes altas fossem deixadas sem apoio adequado, esse empuxo lateral poderia afastá-las. Construtores usaram contrafortes e, em alguns projetos, desenvolveram apoios em arco.
+
+O arcobotante cruza o espaço entre a parede superior e um pilar externo. Seu formato permite conduzir forças de compressão até um suporte afastado da nave. O pilar recebe as forças e as transmite adiante para a fundação.
+
+Distribuir parte do trabalho estrutural pelos apoios externos permitiu abrir janelas maiores em certas paredes. Num edifício real, a posição dos arcos, o peso da alvenaria e outros elementos do conjunto determinam como as cargas circulam.', 'Na vista lateral de uma igreja, um arco por cima da cobertura baixa pode ligar a parede alta da nave ao pilar externo.', null, null, 'Gothic Architecture, an Introduction', 'edificios-e-o-ambiente', 1, 'rascunho', null
+from public.sources s where s.title = 'Gothic Architecture, an Introduction' and s.author is not distinct from 'Smarthistory'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arq-yazd-torres-de-vento', s.id, 'curiosidade', 'Torres de vento ajudam a ventilar edifícios de Yazd', 'As aberturas elevadas de um badgir recebem ou extraem ar conforme a direção do vento e a diferença de pressão. Dutos conduzem a circulação para partes baixas do edifício.', 'Num corte de torre de vento, identifique as aberturas no alto, as divisões do duto e os locais por onde o ar pode sair.', 'Em cidades iranianas de clima quente e seco, como Yazd, torres chamadas badgirs fazem parte de certas casas e reservatórios. Sua altura permite interceptar correntes de ar acima dos telhados. Alguns modelos têm aberturas em vários lados, separadas por divisões internas.
+
+A face voltada ao vento pode ficar sob pressão maior que as aberturas do outro lado. Essa diferença ajuda a levar ar para dentro por um canal enquanto outro oferece caminho de saída. As condições do momento e as aberturas dos cômodos influenciam a circulação.
+
+Alguns projetos combinam essa ventilação com superfícies úmidas ou com espaços mais frescos. O resultado depende da umidade do ar, da direção do vento e da geometria do edifício. A torre é uma parte de um sistema que inclui os ambientes internos.', 'Um duto pode conduzir ar captado acima do telhado até um aposento de verão situado perto do piso.', null, null, 'Bādgīr', 'edificios-e-o-ambiente', 2, 'rascunho', null
+from public.sources s where s.title = 'Bādgīr' and s.author is not distinct from 'Encyclopaedia Iranica'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'arq-islandia-turfa', s.id, 'curiosidade', 'Na Islândia, camadas de turfa já fizeram parte das paredes de moradias', 'Blocos de solo com vegetação foram usados com pedra e madeira em casas tradicionais. Paredes grossas e coberturas de turfa ajudavam a separar os ambientes internos do frio exterior.', 'Observe uma fotografia e um corte de casa de turfa. Diferencie o revestimento vegetal externo da estrutura que sustenta o teto.', 'Na Islândia, comunidades adaptaram tradições de construção a um território com disponibilidade limitada de madeira em muitas regiões. Pedra, madeira e blocos cortados de solos cobertos por vegetação podiam cumprir funções diferentes no mesmo edifício.
+
+As paredes de turfa eram espessas. Sua massa, a matéria vegetal e o ar preso em parte da estrutura ajudavam a moderar as mudanças de temperatura. A cobertura vegetal também exigia cuidados com drenagem e renovação, porque sofria com o clima.
+
+As casas mudaram de forma ao longo dos séculos e podiam reunir vários espaços. Olhar apenas para o exterior verde esconde essas diferenças. As construções preservadas registram como famílias combinaram materiais locais, proteção ao vento e rotinas de manutenção.', 'Numa fachada tradicional, a entrada de madeira pode ficar visível enquanto paredes laterais e telhado aparecem sob camadas de turfa.', null, null, 'The Turf House Tradition', 'edificios-e-o-ambiente', 3, 'rascunho', null
+from public.sources s where s.title = 'The Turf House Tradition' and s.author is not distinct from 'UNESCO World Heritage Centre'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'filo-gettier-acerto-por-sorte', s.id, 'ideia', 'Uma crença verdadeira pode acertar por sorte', 'Edmund Gettier mostrou casos em que alguém tem boas razões para acreditar em algo e acaba acertando por uma coincidência. Os casos desafiam uma definição clássica de conhecimento.', 'Pense numa crença que você considera bem fundamentada. Imagine um jeito de ela ser verdadeira por um motivo diferente daquele que serve de evidência.', 'Uma proposta influente define conhecimento como crença verdadeira justificada. Isso exige que a pessoa acredite na afirmação, que ela seja verdadeira e que haja boas razões para aceitá-la. Gettier perguntou se as três condições juntas seriam suficientes.
+
+Nos casos publicados em 1963, uma pessoa raciocina a partir de evidência que parece boa, mas que a leva por uma rota enganosa. A conclusão acaba verdadeira porque outro fato, que ela desconhecia, tem o efeito de torná-la correta.
+
+O problema é o papel da sorte na ligação entre evidência e verdade. Filósofos propuseram condições adicionais, como exigir uma relação adequada com o fato ou excluir certos tipos de coincidência. A discussão continua porque exemplos diferentes pressionam soluções diferentes.', 'Você vê um relógio parado marcando 8h e pensa que são 8h. Se acertar justamente naquele minuto, o acerto ocorreu por coincidência.', null, null, 'The Analysis of Knowledge', 'o-que-conta-como-saber', 1, 'rascunho', null
+from public.sources s where s.title = 'The Analysis of Knowledge' and s.author is not distinct from 'Stanford Encyclopedia of Philosophy'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'filo-mary-ve-vermelho', s.id, 'pergunta', 'Uma cientista que sabe tudo sobre cor aprende algo ao ver vermelho?', 'No experimento mental de Frank Jackson, Mary conhece todos os fatos físicos sobre a visão das cores, mas sempre viveu em preto e branco. Quando ela vê uma cor, surge a pergunta sobre o que o conhecimento da descrição já incluía.', 'Escreva duas respostas à pergunta sobre Mary. Numa, ela aprende um novo fato. Na outra, ela adquire uma capacidade ou um novo modo de reconhecer a experiência.', 'Mary é uma personagem hipotética. Na situação imaginada, ela estuda a física da luz, o funcionamento dos olhos e todos os processos cerebrais ligados à visão de cores, sem ter uma experiência visual colorida.
+
+Ao sair do quarto e ver vermelho, parece intuitivo que Mary descubra como é ter aquela experiência. O argumento do conhecimento usa essa intuição para questionar se uma descrição física completa inclui todos os aspectos que queremos explicar sobre a experiência consciente.
+
+Uma resposta é dizer que Mary ganha uma habilidade, como reconhecer ou imaginar a cor. Outra defende que ela passa a acessar fatos conhecidos de uma maneira nova. O valor do exercício está em tornar explícitas essas interpretações concorrentes de “aprender”.', 'A diferença proposta pode ser comparada à de conhecer em detalhes como o paladar funciona e provar pela primeira vez um alimento, sem assumir que as situações sejam idênticas.', 'Ao ver vermelho, Mary ganha um fato, uma capacidade ou um novo modo de reconhecer a cor?', null, 'Qualia: The Knowledge Argument', 'o-que-conta-como-saber', 2, 'rascunho', null
+from public.sources s where s.title = 'Qualia: The Knowledge Argument' and s.author is not distinct from 'Stanford Encyclopedia of Philosophy'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'filo-fricker-testemunho', s.id, 'ideia', 'Um preconceito pode diminuir a credibilidade de quem fala', 'Miranda Fricker chama de injustiça testemunhal o caso em que um ouvinte atribui menos credibilidade a uma pessoa por preconceito ligado à identidade dela.', 'Ao avaliar um relato, separe o que conta como evidência sobre o acontecimento das suposições que você fez sobre quem falou.', 'Grande parte do que sabemos veio de relatos. Para decidir quanto confiar neles, observamos coisas como acesso aos fatos, consistência e evidências disponíveis. Esses critérios podem ser distorcidos quando o ouvinte aplica um estereótipo à pessoa que fala.
+
+Na injustiça testemunhal, o preconceito produz um déficit de credibilidade. A pessoa perde a oportunidade de participar como fonte de conhecimento. O grupo também pode perder informação relevante se uma experiência ou observação for descartada antes de examinada.
+
+Fricker trata esse caso como uma injustiça com dimensão ética e epistêmica. O problema aparece tanto no tratamento dado a quem fala quanto na maneira como uma conversa produz crenças. Considerar os critérios usados pode revelar quando a impressão sobre a pessoa tomou o lugar da avaliação do relato.', 'Um integrante jovem relata um defeito que viu. A equipe pode comparar o relato com o equipamento suspeito antes de decidir se a idade dele importa.', null, null, 'Epistemic Injustice: Power and the Ethics of Knowing', 'o-que-conta-como-saber', 3, 'rascunho', null
+from public.sources s where s.title = 'Epistemic Injustice: Power and the Ethics of Knowing' and s.author is not distinct from 'Miranda Fricker'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'med-segundo-cesio', s.id, 'curiosidade', 'O segundo é definido por uma frequência do césio', 'O segundo do SI corresponde a 9.192.631.770 períodos da radiação associada a uma transição específica do átomo de césio-133. Relógios atômicos usam essa frequência como referência.', 'Compare o que dá o ritmo a um relógio de pêndulo com o que dá o ritmo à definição do segundo em um relógio de césio.', 'Um relógio precisa de um ritmo que possa ser reproduzido e contado. O pêndulo de um relógio mecânico é sensível ao seu comprimento e à gravidade local. Uma transição entre dois estados definidos do césio-133 oferece uma referência física muito mais estável.
+
+Num relógio de césio, o instrumento ajusta uma frequência de micro-ondas para que ela coincida com a transição. O sinal ajustado fornece ciclos com que é possível produzir marcas regulares de tempo. O número fixado na definição determina quantos ciclos correspondem a um segundo.
+
+A definição trata de uma transição específica em condições de referência. Os melhores instrumentos estimam e corrigem influências como campos magnéticos. Assim, relógios construídos em laboratórios diferentes conseguem realizar a mesma unidade.', 'Um laboratório pode verificar o ritmo de seu relógio comparando o sinal produzido com referências atômicas independentes.', null, null, 'SI base units', 'unidades-que-podem-ser-recriadas', 1, 'rascunho', null
+from public.sources s where s.title = 'SI base units' and s.author is not distinct from 'Bureau International des Poids et Mesures'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'med-metro-velocidade-luz', s.id, 'curiosidade', 'O metro pode ser obtido medindo quanto a luz percorre em uma fração de segundo', 'O SI fixa a velocidade da luz no vácuo em 299.792.458 metros por segundo. Com o segundo definido, esse número determina o comprimento do metro.', 'Use o valor da velocidade da luz para estimar a distância percorrida no vácuo em um bilionésimo de segundo.', 'Por muito tempo, padrões materiais e medições ligadas à Terra ajudaram a estabelecer o metro. O SI moderno o relaciona à velocidade da luz no vácuo. O valor numérico dessa velocidade foi fixado e, com a unidade de tempo, passou a estabelecer a unidade de comprimento.
+
+Em uma realização simples de imaginar, mede-se o tempo de ida e volta de um pulso luminoso. Com a velocidade conhecida, o tempo permite determinar a distância total percorrida. A distância até o refletor é metade desse total se o caminho de ida e volta for o mesmo.
+
+Os laboratórios também podem usar comprimentos de onda de lasers e interferometria. A realização prática exige controlar condições do meio e do instrumento. A definição no vácuo dá uma referência comum para métodos de medição diferentes.', 'Em um nanossegundo, a luz percorre quase 30 centímetros no vácuo.', null, null, 'SI base units', 'unidades-que-podem-ser-recriadas', 2, 'rascunho', null
+from public.sources s where s.title = 'SI base units' and s.author is not distinct from 'Bureau International des Poids et Mesures'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'med-quilo-constante-planck', s.id, 'curiosidade', 'O quilograma deixou de depender de um único cilindro metálico', 'Em 2019, entrou em vigor a redefinição que fixa o valor numérico da constante de Planck. Laboratórios podem realizar o quilograma relacionando medições mecânicas e elétricas.', 'Compare o antigo padrão do cilindro com um diagrama de balança de Kibble. Localize onde aparece a força do peso.', 'Durante mais de um século, a massa do protótipo internacional de platina e irídio serviu de referência para o quilograma. Cópias físicas precisavam ser comparadas com o padrão. Diferenças pequenas entre cópias já importavam para a metrologia.
+
+A definição moderna fixa um valor exato para a constante de Planck quando expressa em unidades do SI. Isso permite ligar uma unidade de massa a medições baseadas em outras grandezas físicas bem definidas.
+
+Uma balança de Kibble é um modo de realizar a definição. Ela compara efeitos mecânicos e elétricos em etapas distintas, e padrões quânticos relacionam as grandezas elétricas à constante fixada. A mudança preservou o tamanho do quilograma usado no cotidiano.', 'Um peso de cozinha continuou indicando cerca de um quilograma depois da redefinição. O que mudou foi a maneira de verificar o padrão.', null, null, 'Resolution 1 of the 26th CGPM', 'unidades-que-podem-ser-recriadas', 3, 'rascunho', null
+from public.sources s where s.title = 'Resolution 1 of the 26th CGPM' and s.author is not distinct from 'Bureau International des Poids et Mesures'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'psi-mcgurk-boca', s.id, 'curiosidade', 'O movimento da boca pode mudar a sílaba que você ouve', 'No efeito McGurk, uma gravação combina o áudio de uma sílaba com a imagem de outra. Algumas pessoas percebem uma terceira sílaba quando escutam olhando para o rosto.', 'Numa demonstração do efeito, escute uma vez olhando o rosto e outra com os olhos fechados. Compare qual sílaba pareceu chegar em cada condição.', 'Na fala cotidiana, a visão do rosto oferece pistas sobre articulação e ritmo. A audição oferece outras pistas sobre as vibrações sonoras. Quando as duas chegam juntas, o sistema perceptivo pode combiná-las para interpretar uma única fala.
+
+Harry McGurk e John MacDonald mostraram que trocar a faixa sonora de uma apresentação visual pode alterar o que é relatado. Na combinação clássica, o áudio de ba e os movimentos vistos de ga podem produzir a impressão de uma sílaba parecida com da.
+
+A força da ilusão varia entre pessoas e apresentações. Ao remover a imagem, a pista visual deixa de competir com a gravação. Isso torna possível comparar como a mesma onda sonora é interpretada quando o contexto visual muda.', 'Uma pessoa pode ouvir ba com os olhos fechados e relatar da ao assistir ao mesmo áudio sincronizado com outra articulação.', null, null, 'Hearing Lips and Seeing Voices', 'o-que-a-percepcao-completa', 1, 'rascunho', null
+from public.sources s where s.title = 'Hearing Lips and Seeing Voices' and s.author is not distinct from 'Harry McGurk e John MacDonald'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'psi-gorila-passes', s.id, 'curiosidade', 'Contar passes pode fazer alguém deixar de perceber um gorila', 'Num estudo de atenção, pessoas acompanharam uma equipe passando a bola. Parte delas deixou de relatar uma figura de gorila que atravessou a cena.', 'Mostre uma demonstração de atenção seletiva a alguém que ainda não conhece o vídeo. Depois da contagem, pergunte o que mais a pessoa percebeu.', 'Daniel Simons e Christopher Chabris pediram aos participantes que contassem passes de uma equipe num vídeo com grupos identificados pela cor da roupa. Durante a tarefa, uma figura inesperada cruzou o quadro. O desenho do estudo permitia variar a dificuldade e os detalhes da cena.
+
+Uma parcela importante das pessoas se dedicou à contagem sem relatar a passagem. A proporção variou entre as condições. Pesquisadores chamam de cegueira por desatenção a falha em perceber um estímulo visível e inesperado quando a atenção está ocupada com outra tarefa.
+
+O experimento permite separar a presença de um estímulo na imagem do fato de uma pessoa notá-lo. A atenção ajuda a selecionar o que é relevante para a tarefa, mas eventos fora do foco podem escapar mesmo quando estão em uma região bem visível.', 'Quem procura por passes de camisa branca pode dar pouca atenção ao que cruza o quadro sem tocar na bola.', null, null, 'Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events', 'o-que-a-percepcao-completa', 2, 'rascunho', null
+from public.sources s where s.title = 'Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events' and s.author is not distinct from 'Daniel Simons e Christopher Chabris'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'psi-ponto-cego-retina', s.id, 'curiosidade', 'Cada olho tem um ponto cego na retina', 'Fibras do nervo óptico saem do olho por uma região sem fotorreceptores. Em condições específicas, um pequeno objeto cai nessa região e desaparece da imagem percebida.', 'Desenhe uma cruz à esquerda de um ponto. Tape o olho esquerdo, fixe a cruz com o direito e mova o papel até o ponto sumir por um instante.', 'A retina reúne células sensíveis à luz e circuitos que encaminham sinais ao cérebro. Na região chamada disco óptico, as fibras do nervo óptico saem do olho. Não há ali os bastonetes e cones que captam luz no restante da retina.
+
+Com os dois olhos abertos, em geral o outro olho fornece informação para essa parte do campo visual. Com um olho só, o contexto também ajuda a produzir a percepção de uma superfície contínua ao redor da região sem sinal.
+
+Uma demonstração funciona quando a cruz permanece no ponto de fixação e o símbolo lateral cai exatamente no ponto cego. Mudar a distância altera o ângulo entre os dois. O símbolo volta a aparecer quando sua imagem volta a alcançar uma região sensível da retina.', 'Sobre um papel liso, o ponto pode desaparecer sem deixar uma mancha escura visível no lugar.', null, null, 'Vision', 'o-que-a-percepcao-completa', 3, 'rascunho', null
+from public.sources s where s.title = 'Vision' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'hab-exercicios-intercalados', s.id, 'ideia', 'Misturar tipos de exercício treina a escolha do método', 'Repetir exercícios iguais mostra como executar um procedimento. Intercalar tipos numa mesma lista também exige reconhecer qual procedimento cabe a cada problema.', 'Depois de aprender três métodos, monte uma lista curta com questões dos três em ordem misturada e sem título indicando o conteúdo de cada uma.', 'Num bloco de exercícios sobre a mesma fórmula, o aluno pode começar cada questão já sabendo qual procedimento será usado. Isso facilita praticar os passos. Quando a lista reúne tipos diferentes, a semelhança ou diferença entre os problemas passa a fazer parte da tarefa.
+
+Doug Rohrer e Kelli Taylor estudaram a organização de exercícios matemáticos e compararam prática em blocos e misturada. Em certas tarefas, misturar piorou o desempenho durante a prática, mas melhorou o resultado numa avaliação posterior.
+
+O benefício depende da situação. Primeiro é preciso conhecer algo dos métodos disponíveis. Intercalar então pode ajudar a distinguir quando cada estratégia cabe. Para revisar, vale anotar a pista que aponta para a ferramenta escolhida antes de resolver a conta.', 'Se a lista mistura área, perímetro e volume, a primeira decisão em cada questão é identificar qual medida o enunciado pede.', null, null, 'The Shuffling of Mathematics Problems Improves Learning', 'praticas-para-estudar', 1, 'rascunho', null
+from public.sources s where s.title = 'The Shuffling of Mathematics Problems Improves Learning' and s.author is not distinct from 'Doug Rohrer e Kelli Taylor'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'hab-exemplo-resolvido', s.id, 'ideia', 'Estudar um exemplo resolvido ajuda a enxergar decisões entre os passos', 'Ao aprender um procedimento novo, um exemplo completo mostra a ordem das ações e as escolhas intermediárias. Alternar exemplos e tentativas permite usar o que foi observado logo em seguida.', 'Leia uma solução trabalhada, cubra a página e tente resolver uma questão semelhante. Marque o primeiro passo em que você ficou sem saber como seguir.', 'Um exemplo resolvido apresenta o enunciado, os passos e o resultado. Para uma pessoa iniciante, isso libera parte do esforço que seria gasto em tentativas ao acaso e deixa mais atenção disponível para entender o motivo de cada etapa.
+
+Um guia do Institute of Education Sciences recomenda combinar exemplos resolvidos com oportunidades de resolver problemas. Após estudar uma solução, tentar outra questão permite ver se você reconhece as mesmas relações com números ou condições diferentes.
+
+O estudo funciona melhor quando você se pergunta por que um passo foi escolhido. Com mais domínio, pode retirar partes do apoio e avançar para soluções completas. A ideia é transferir a tomada de decisão do exemplo para quem está aprendendo.', 'Após ver como uma equação foi simplificada, tente outra com a mesma estrutura e explique por que aplica a mesma operação aos dois lados.', null, null, 'Organizing Instruction and Study to Improve Student Learning', 'praticas-para-estudar', 2, 'rascunho', null
+from public.sources s where s.title = 'Organizing Instruction and Study to Improve Student Learning' and s.author is not distinct from 'Institute of Education Sciences'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'hab-gerar-resposta-memoria', s.id, 'ideia', 'Produzir uma resposta a partir de uma pista pode favorecer a lembrança', 'Em estudos de memória, participantes lembraram melhor alguns itens que completaram a partir de pistas do que itens que apenas leram prontos. Isso ficou conhecido como efeito de geração.', 'Em cartões de vocabulário já estudados, deixe uma pista curta na frente e tente dizer a palavra antes de virar o cartão.', 'Norman Slamecka e Peter Graf compararam condições em que as pessoas liam palavras e condições em que as geravam seguindo relações propostas. A pista orientava a produção. O que os pesquisadores avaliavam depois era quanto os participantes conseguiam lembrar.
+
+Produzir uma resposta obriga a relacionar a pista ao conhecimento que permite completá-la. Em várias tarefas do estudo, os itens gerados apresentaram vantagem de memória. A vantagem é observada em condições específicas e muda com o tipo de material e de avaliação.
+
+Para aplicar a ideia ao estudo, a pista precisa tornar a busca possível e permitir conferência. Se você produz uma resposta errada, comparar com a solução ajuda a corrigir a associação. O exercício começa com a tentativa e termina com o significado ou a forma que deve ficar registrada.', 'Numa lista de antônimos, ver “claro” e completar “escuro” envolve uma produção que a leitura do par pronto não exige.', null, null, 'The Generation Effect: Delineation of a Phenomenon', 'praticas-para-estudar', 3, 'rascunho', null
+from public.sources s where s.title = 'The Generation Effect: Delineation of a Phenomenon' and s.author is not distinct from 'Norman Slamecka e Peter Graf'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'dad-mediana-extremo', s.id, 'curiosidade', 'Um valor extremo pode puxar a média sem mudar a mediana', 'A média usa todos os valores da lista, por isso responde ao tamanho de um extremo. A mediana usa a posição central depois de ordenar os dados.', 'Calcule média e mediana de 2, 4, 6, 8 e 10. Troque 10 por 100 e compare o que mudou.', 'Para obter a média aritmética, some os valores e divida pelo número de observações. Ao aumentar um valor, a soma aumenta na mesma proporção. Mesmo um único valor muito grande pode levar a média a se afastar de boa parte dos casos.
+
+Para obter a mediana, ordene a lista. Se houver quantidade ímpar de valores, pegue o que fica no centro. Se a quantidade for par, use a média dos dois centrais. A mudança de um extremo pode deixar essas posições intactas.
+
+As duas medidas respondem a perguntas diferentes. A média pode servir para repartir o total igualmente. A mediana indica o ponto que separa a metade de baixo da metade de cima. Relatar as duas ajuda a perceber quando a distribuição tem uma cauda distante.', 'Na lista 2, 4, 6, 8 e 100, a média é 24 e a mediana é 6.', null, null, 'Measures of the Center of the Data', 'perguntas-para-ler-numeros', 1, 'rascunho', null
+from public.sources s where s.title = 'Measures of the Center of the Data' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'dad-margem-amostral', s.id, 'curiosidade', 'A margem de erro de uma pesquisa mede a variação da amostragem', 'Mesmo seguindo o mesmo plano de amostragem, duas pesquisas podem selecionar pessoas diferentes e estimar porcentagens diferentes. A margem de erro quantifica parte dessa incerteza.', 'Ao ler uma pesquisa, confira a margem para a amostra total e o tamanho dos subgrupos antes de comparar os percentuais.', 'Uma pesquisa amostral estima características de uma população a partir de algumas observações. Repetir a seleção de uma amostra segundo o mesmo método geralmente produz outra estimativa. Essa variação é a fonte de incerteza que a margem de erro amostral procura representar.
+
+Em uma amostra aleatória simples, aumentar o tamanho da amostra costuma reduzir essa margem, embora a redução seja mais lenta que o crescimento da amostra. Pesquisas com desenho mais complexo podem calcular a margem de acordo com seus pesos e outras características.
+
+A margem costuma ser maior dentro de um subgrupo com poucas observações. Erros de cobertura, perguntas mal formuladas e diferenças entre quem respondeu e quem ficou de fora também podem afetar o resultado. A margem trata da variabilidade amostral, uma parte do processo.', 'Uma estimativa baseada em mil respostas costuma ter margem menor que uma estimativa de um subgrupo de cem pessoas, em condições semelhantes.', null, null, 'Understanding the Margin of Error in Election Polls', 'perguntas-para-ler-numeros', 2, 'rascunho', null
+from public.sources s where s.title = 'Understanding the Margin of Error in Election Polls' and s.author is not distinct from 'Pew Research Center'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'dad-dois-tipos-sorteio', s.id, 'ideia', 'Sortear participantes e sortear tratamentos respondem a perguntas diferentes', 'A seleção aleatória ajuda a representar a população de interesse. A atribuição aleatória separa pessoas já recrutadas em condições que podem ser comparadas num experimento.', 'Ao ler um estudo, procure se o sorteio ocorreu antes de recrutar os participantes, depois de recrutá-los ou nos dois momentos.', 'Se uma escola sorteia estudantes de sua lista para responder a uma pesquisa, o sorteio ajuda a reduzir escolhas sistemáticas da amostra. O conjunto de onde os nomes saem define para quem a amostra pode oferecer informação, sob as demais condições da coleta.
+
+Se a escola pega voluntários para um teste de dois materiais e sorteia o material para cada um, o sorteio tem outro papel. Ele tende a distribuir diferenças anteriores entre as condições, permitindo atribuir discrepâncias observadas ao material com mais confiança.
+
+Um estudo pode fazer os dois tipos de sorteio, apenas um ou nenhum. O desenho indica que comparação está melhor sustentada. Resultados de voluntários sorteados entre condições podem informar o efeito naquele grupo mesmo quando a generalização para toda a escola exige cuidado.', 'Sortear quem recebe um material entre 60 voluntários não é o mesmo que sortear 60 alunos da lista da escola.', null, null, 'Experimental Design and Ethics', 'perguntas-para-ler-numeros', 3, 'rascunho', null
+from public.sources s where s.title = 'Experimental Design and Ethics' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'dad-pontos-percentuais', s.id, 'ideia', 'De 20% para 30%, a alta é de 10 pontos percentuais', 'Pontos percentuais medem a diferença direta entre porcentagens. A mudança relativa usa a porcentagem inicial como base. De 20% para 30%, o aumento relativo é de 50%.', 'Pegue dois percentuais de uma tabela. Calcule a diferença direta e depois divida essa diferença pelo percentual inicial.', 'Quando uma fração já está expressa em porcentagem, subtrair os valores dá uma distância em pontos percentuais. Por exemplo, a distância entre 30% e 20% é de 10 pontos. A unidade informa que os dois valores foram comparados na escala de zero a cem.
+
+A mudança relativa responde a outra pergunta: quanto o valor final cresceu em relação ao inicial? Para calculá-la, divide-se a diferença pelo valor inicial e multiplica-se por cem. Uma diferença igual em pontos pode ter peso relativo distinto para valores iniciais diferentes.
+
+Na leitura de um gráfico ou de uma manchete, procure qual base foi usada. Isso fica particularmente importante se dois grupos começam com porcentagens diferentes. O mesmo número de pontos pode virar duas mudanças relativas de tamanhos bastante diferentes.', 'Passar de 5% para 10% soma 5 pontos percentuais e dobra a taxa inicial.', null, null, 'Percentage Change and Percentage Points', 'perguntas-para-ler-numeros', 4, 'rascunho', null
+from public.sources s where s.title = 'Percentage Change and Percentage Points' and s.author is not distinct from 'Eurostat'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select 'dad-taxa-base-alertas', s.id, 'ideia', 'Quando o defeito é raro, muitos alertas podem ser falsos', 'A proporção de alertas corretos depende tanto da qualidade do detector quanto de quantos casos reais existem. Mesmo um detector com poucos alarmes falsos pode receber mais falsos alertas que verdadeiros se o defeito for raro.', 'Monte uma tabela com quatro casos: defeito com alerta, defeito sem alerta, peça boa com alerta e peça boa sem alerta.', 'Imagine uma fábrica em que 100 de 10.000 peças têm defeito. Um detector encontra 90% das defeituosas, gerando 90 alertas corretos. Ele também acusa, por engano, 5% das 9.900 boas, gerando 495 falsos alertas.
+
+Quando chega um alerta, a pergunta é quantos dos 585 alertas foram emitidos para defeitos reais. Nesse cenário, só cerca de 15% deles foram. O número de peças boas é tão maior que o de defeituosas que a pequena fração de falsos alertas ainda produz muitos casos.
+
+Esse raciocínio usa a taxa inicial de defeitos, chamada taxa-base. Uma tabela com quantidades ajuda a distinguir a chance de alertar dado um defeito da chance de haver defeito dado um alerta. Trocar a ordem muda a pergunta.', 'Com os mesmos índices do detector, testar um lote que tem bem mais peças defeituosas aumenta a fração de alertas verdadeiros.', null, null, 'Probability Theory', 'perguntas-para-ler-numeros', 5, 'rascunho', null
+from public.sources s where s.title = 'Probability Theory' and s.author is not distinct from 'OpenStax'
+on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
+  practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
+  original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();
+
+delete from public.idea_topics where idea_id in ('filo-vida-examinada', 'filo-caverna', 'filo-virtude-habito', 'esto-dicotomia-controle', 'esto-manha-marco-aurelio', 'esto-brevidade-vida', 'psi-taco-bola', 'psi-2-4-6', 'psi-se-entao', 'hist-gutenberg', 'hist-peste-salarios', 'hist-fusos-ferrovias', 'cien-semmelweis', 'cien-eratostenes', 'cien-penicilina', 'mec-alavanca', 'mec-engrenagens', 'mec-roda-atrito', 'car-quatro-tempos', 'car-cambio', 'car-freio-regenerativo', 'din-juros-compostos', 'din-inflacao', 'din-reserva-emergencia', 'neg-alfinetes', 'neg-vantagem-comparativa', 'neg-janela-quebrada', 'com-ethos-pathos-logos', 'com-rogers-parafrasear', 'com-piramide', 'hab-loop', 'hab-66-dias', 'hab-ambiente', 'fe-agostinho-inquieto', 'fe-pascal-quarto', 'fe-eclesiastes-tempo', 'sau-sono-memoria', 'sau-150-minutos', 'sau-caminhar-refeicao', 'nat-oxigenio-oceano', 'nat-polinizadores', 'nat-cores-outono', 'tec-pacotes', 'tec-gps-relatividade', 'tec-chave-publica', 'arte-perspectiva', 'arte-tubo-tinta', 'arte-van-gogh-voz', 'lin-arabe-portugues', 'lin-curva-esquecimento', 'lin-input-compreensivel', 'dia-gelo-flutua', 'dia-cebola-choro', 'dia-micro-ondas', 'psi-efeito-holofote', 'psi-aversao-perda', 'psi-efeito-ikea', 'hist-lind-escorbuto', 'hist-john-snow-bomba', 'hist-ano-sem-verao', 'cien-ceu-azul', 'cien-por-do-sol', 'cien-mar-salgado', 'din-efeito-diderot', 'din-ancoragem', 'din-experiencias-coisas', 'tec-qr-code-go', 'tec-bateria-litio', 'tec-wifi-micro-ondas', 'com-pico-fim', 'com-mera-exposicao', 'com-efeito-tropeco', 'esto-sofrer-imaginacao', 'esto-opinioes-perturbam', 'esto-obstaculo-caminho', 'fe-frankl-sentido', 'fe-gratidao-estudo', 'fe-ora-et-labora', 'arte-mona-lisa-roubo', 'arte-azul-ultramarino', 'arte-michelangelo-teto', 'lin-tupi-portugues', 'lin-ok-origem', 'lin-efeito-lingua-estrangeira', 'mec-asa-aviao', 'car-freio-abs', 'car-sulcos-pneu', 'sau-cafeina-meia-vida', 'sau-oito-copos', 'sau-respiracao-lenta', 'filo-navio-teseu', 'filo-navalha-ockham', 'filo-galinha-russell', 'neg-lei-parkinson', 'neg-principio-peter', 'neg-lei-goodhart-ratos', 'nat-polvo-tres-coracoes', 'nat-tardigrados-espaco', 'nat-corvos-ferramentas', 'hab-regra-dois-minutos', 'hab-custo-troca-tarefa', 'hab-pomodoro', 'cien-bacterias-corpo', 'cien-poeira-estrelas', 'cien-atomo-vazio', 'dia-pao-geladeira', 'dia-maca-escurece', 'dia-pipoca-estoura', 'hist-tordesilhas', 'hist-revolta-vacina', 'hist-brasilia-constituicao', 'com-efeito-ben-franklin', 'com-mito-mehrabian', 'com-historias-estatisticas', 'cien-luz-passado', 'cien-iss-16-nasceres', 'cien-voyager-disco', 'din-custo-afundado', 'din-efeito-chamariz', 'din-contabilidade-mental', 'sau-luz-manha', 'sau-cochilo-nasa', 'sau-quarto-fresco', 'mec-geladeira-calor', 'mec-panela-pressao', 'mec-ar-inverter', 'psi-marshmallow-revisto', 'psi-placebo-aberto', 'psi-dunning-kruger', 'hist-muralha-espaco', 'hist-vikings-chifres', 'hist-napoleao-altura', 'nat-danca-abelhas', 'nat-golfinhos-nomes', 'nat-elefantes-infrassom', 'tec-teste-turing', 'tec-lei-moore', 'tec-primeiro-bug', 'arte-arrepio-musica', 'arte-musica-chiclete', 'arte-efeito-mozart', 'lin-voce-vossa-merce', 'lin-cair-ficha', 'lin-salario-sal', 'filo-epicuro-prazer', 'filo-diogenes-sol', 'filo-montaigne-morrer', 'cien-jenner-vacina', 'cien-erradicacao-variola', 'cien-insulina-patente', 'neg-kodak-camera-digital', 'neg-toyota-andon', 'neg-velcro-carrapicho', 'nat-zebras-listras', 'nat-flamingos-rosa', 'nat-camaleao-cristais', 'tec-senha-longa', 'tec-dois-fatores', 'tec-engenharia-social', 'hab-recomeco', 'hab-tentacao-agrupada', 'hab-poupar-amanha', 'car-etanol-70', 'car-cidade-consumo', 'car-turbo', 'psi-asch-linhas', 'psi-efeito-espectador', 'psi-pigmaliao', 'nat-rios-voadores', 'nat-encontro-aguas', 'nat-pantanal-pulso', 'arte-machado-defunto', 'arte-quixote-moinhos', 'arte-23-abril', 'din-selic', 'din-plano-real-urv', 'din-rotativo-cartao', 'fe-salmo-lamento', 'fe-shabat-descanso', 'fe-meditacao-evidencia', 'mat-paradoxo-aniversario', 'mat-monty-hall', 'mat-lei-benford', 'avi-gimli-planador', 'avi-janelas-redondas', 'avi-altitude-cruzeiro', 'arte-monet-catarata', 'arte-degas-retina', 'arte-el-greco-astigmatismo', 'sau-passos-dia', 'sau-forca-preensao', 'sau-exercicio-depressao', 'esto-stockdale', 'esto-terapia-cognitiva', 'esto-marco-peste', 'lin-bebes-cidadaos-mundo', 'lin-bebes-tela-vs-pessoa', 'lin-turnos-conversa', 'nat-mimosa-memoria', 'nat-girassol-relogio', 'nat-plantas-ouvem-lagarta', 'bra-santos-dumont-14bis', 'bra-landell-moura', 'bra-urna-eletronica', 'mem-paciente-hm', 'mem-taxistas-londres', 'mem-efeito-teste', 'num-wald-avioes', 'num-paradoxo-simpson', 'num-nightingale-grafico', 'com-porque-langer', 'com-pe-na-porta', 'com-porta-na-cara', 'fe-bom-samaritano-pressa', 'fe-regra-de-ouro', 'fe-gastar-com-outros', 'din-pedras-yap', 'din-papel-moeda-china', 'din-pix-revolucao', 'sono-rem-descoberta', 'sono-limpeza-cerebro', 'sono-acordado-alcool', 'eng-tacoma-narrows', 'eng-torre-pisa', 'eng-dilatacao-eiffel', 'mat-favo-hexagonal', 'mat-fibonacci-girassol', 'mat-litoral-infinito', 'emo-sorriso-duchenne', 'emo-caneta-dentes', 'emo-pose-poder', 'terra-krakatoa-som', 'terra-wegener-deriva', 'terra-lisboa-1755', 'mito-estalar-dedos', 'mito-acucar-hiperatividade', 'mito-10-por-cento', 'fe-francisco-cantico', 'fe-teresa-nada-te-turbe', 'fe-noite-escura', 'cons-paradoxo-escolha', 'cons-preco-nove', 'cons-musica-mercado', 'obj-codigo-barras', 'obj-ziper', 'obj-post-it', 'lin-esperanto', 'lin-libras', 'lin-sinais-nicaragua', 'mar-challenger-deep', 'mar-bioluminescencia', 'mar-baleia-azul-coracao', 'ori-tao-agua', 'ori-zhuangzi-borboleta', 'ori-segunda-flecha', 'pet-caes-apontar', 'pet-olhar-ocitocina', 'pet-gatos-nome', 'ant-piramides-trabalhadores', 'ant-concreto-romano', 'ant-arquimedes-eureka', 'corpo-bocejo-contagioso', 'corpo-soluco-girino', 'corpo-espirro-sol', 'cor-purpura-tiro', 'cor-azul-prussia', 'cor-verde-arsenico', 'med-eter-1846', 'med-raio-x', 'med-estetoscopio', 'fis-arco-iris', 'fis-noite-escura-olbers', 'fis-choque-estatico', 'bra-corte-1808', 'bra-lei-aurea', 'bra-revolta-chibata', 'psi-ilusao-transparencia', 'psi-ponto-cego-vies', 'psi-falso-consenso', 'ceu-eclipse-sobral', 'ceu-plutao-rebaixado', 'ceu-halley-1910', 'din-regra-72', 'din-calculadora-cidadao', 'din-sem-juros-desconto', 'car-cinto-tres-pontos', 'car-airbag', 'car-eletrico-arrancada', 'esto-zenao-naufragio', 'esto-seneca-ira', 'esto-vista-de-cima', 'hab-monitorar-progresso', 'hab-ser-eleitor', 'hab-contrato-compromisso', 'neg-primeira-oferta', 'neg-oferta-precisa', 'neg-batna', 'lin-bilinguismo-demencia', 'lin-piraha-numeros', 'lin-azuis-russos', 'dia-qwerty', 'dia-teclado-telefone', 'dia-horario-verao', 'filo-quarto-chines', 'filo-dilema-bonde', 'filo-maquina-experiencias', 'fe-filho-prodigo', 'fe-parabola-talentos', 'fe-oferta-viuva', 'psi-efeito-halo', 'psi-efeito-forer', 'psi-enquadramento-carne', 'mig-andorinha-artica', 'mig-enguias-sargacos', 'mig-monarca-geracoes', 'net-primeira-mensagem-lo', 'net-email-arroba', 'net-www-vago', 'car-pneu-frio', 'car-curva-velocidade', 'car-distancia-frenagem', 'esp-mao-quente', 'esp-goleiro-pula', 'esp-cor-vermelha', 'coop-tragedia-comuns', 'coop-ostrom', 'coop-olho-por-olho', 'cine-efeito-kuleshov', 'cine-trem-lumiere', 'cine-muybridge-cavalo', 'fel-dinheiro-75-mil', 'fel-comprar-tempo', 'fel-avaliacao-vs-emocao', 'corpo-pressao-12-8', 'corpo-imc-quetelet', 'corpo-37-graus', 'mus-stradivarius-cego', 'mus-la-440', 'mus-cravo-bem-temperado', 'nat-formigas-agricultoras', 'nat-cupinzeiros-caatinga', 'nat-formigas-jangada', 'hab-falacia-planejamento', 'hab-encontrar-eu-futuro', 'hab-sim-agora-droga-depois', 'filo-kant-imperativo', 'filo-hume-ser-dever', 'filo-mill-dano', 'car-diesel-sem-vela', 'car-ford-qualquer-cor', 'car-proalcool', 'arte-maos-rupestres', 'arte-serra-capivara', 'arte-lascaux-respiracao', 'esto-seneca-vindica-te', 'esto-seneca-ensaiar-pobreza', 'esto-seneca-mudar-alma', 'esto-seneca-escravos-homens', 'esto-marco-retiro-interior', 'esto-marco-promontorio', 'lin-bouba-kiki', 'lin-huh-universal', 'lin-nariz-n', 'fe-boecio-roda', 'fe-irmao-lourenco-cozinha', 'fe-juliana-avela', 'neg-efeito-hawthorne', 'neg-preguica-social', 'neg-lei-brooks', 'dia-pimenta-calor', 'dia-passaros-pimenta', 'dia-umami-ikeda', 'mar-onda-energia', 'mar-lua-amplitude-mares', 'mar-ressurgencia', 'map-mercator-groenlandia', 'map-curvas-de-nivel', 'map-landsat-floresta-vermelha', 'arte-arnolfini-infravermelho', 'arte-aneis-da-madeira', 'arte-van-gogh-retrato-sob-grama', 'mat-vidro-temperado', 'mat-nitinol-memoria-de-forma', 'mat-papelao-ondulado', 'som-doppler-sirene', 'som-decibeis-intensidade', 'som-fone-interferencia', 'lin-roseta-tres-escritas', 'lin-linear-b-kober', 'lin-maia-jaguar-glifos', 'nat-estomatos-abertura', 'nat-xilema-tensao', 'nat-mangue-sal', 'cien-radiocarbono-semente', 'cien-gelo-bolhas-idade', 'cien-coral-historico-do-mar', 'luz-canudo-torto', 'luz-reflexao-fibra', 'luz-polarizacao-reflexo', 'liq-pressao-profundidade', 'liq-palanca-hidraulica', 'liq-tensao-inseto', 'cal-metal-parece-frio', 'cal-evaporacao-resfria', 'cal-radiacao-vacuo', 'qui-ferrugem-pelicula', 'qui-bicarbonato-massa', 'qui-sabao-micelas', 'mag-eletroima-corrente', 'mag-transformador-espiras', 'mag-dominios-ima', 'ceu-magnitude-menor', 'ceu-marte-retrogrado', 'ceu-paralaxe-distancia', 'roc-granito-cristais', 'roc-arenito-cimento', 'roc-marmore-recristaliza', 'solo-horizontes-perfil', 'solo-triangulo-textura', 'solo-troca-cations', 'nat-samambaia-soros', 'nat-semente-dupla-fecundacao', 'nat-morango-estolao', 'nat-castor-represa', 'nat-picapau-cavidades', 'nat-besouro-esterco-solo', 'evo-baleia-pelve', 'evo-tubarao-golfinho', 'evo-amostra-fundadora', 'geo-faixas-magneticas', 'geo-havai-rastro-vulcanico', 'geo-falha-transformante', 'bra-codigo-eleitoral-voto-feminino', 'bra-acre-permuta-1903', 'bra-rondon-rede-telegrafica', 'lin-meat-ja-foi-comida', 'lin-went-veio-de-wend', 'lin-knight-consoante-sumiu', 'arte-xilogravura-relevo', 'arte-gravura-buril', 'arte-bronze-cera-perdida', 'mus-steelpan-notas-no-aco', 'mus-mbira-lamelas', 'mus-gamelan-kotekan-encaixe', 'arq-arcobotante-abobada', 'arq-yazd-torres-de-vento', 'arq-islandia-turfa', 'filo-gettier-acerto-por-sorte', 'filo-mary-ve-vermelho', 'filo-fricker-testemunho', 'med-segundo-cesio', 'med-metro-velocidade-luz', 'med-quilo-constante-planck', 'psi-mcgurk-boca', 'psi-gorila-passes', 'psi-ponto-cego-retina', 'hab-exercicios-intercalados', 'hab-exemplo-resolvido', 'hab-gerar-resposta-memoria', 'dad-mediana-extremo', 'dad-margem-amostral', 'dad-dois-tipos-sorteio', 'dad-pontos-percentuais', 'dad-taxa-base-alertas');
 insert into public.idea_topics (idea_id, topic_slug, position) values
   ('filo-vida-examinada', 'filosofia', 0),
   ('filo-vida-examinada', 'psicologia', 1),
@@ -5787,6 +6601,142 @@ insert into public.idea_topics (idea_id, topic_slug, position) values
   ('cien-gelo-bolhas-idade', 'ciencia', 0),
   ('cien-gelo-bolhas-idade', 'natureza', 1),
   ('cien-coral-historico-do-mar', 'natureza', 0),
-  ('cien-coral-historico-do-mar', 'ciencia', 1);
+  ('cien-coral-historico-do-mar', 'ciencia', 1),
+  ('luz-canudo-torto', 'ciencia', 0),
+  ('luz-canudo-torto', 'curiosidades-do-dia-a-dia', 1),
+  ('luz-reflexao-fibra', 'ciencia', 0),
+  ('luz-reflexao-fibra', 'curiosidades-do-dia-a-dia', 1),
+  ('luz-polarizacao-reflexo', 'ciencia', 0),
+  ('luz-polarizacao-reflexo', 'curiosidades-do-dia-a-dia', 1),
+  ('liq-pressao-profundidade', 'ciencia', 0),
+  ('liq-pressao-profundidade', 'mecanica', 1),
+  ('liq-palanca-hidraulica', 'ciencia', 0),
+  ('liq-palanca-hidraulica', 'mecanica', 1),
+  ('liq-tensao-inseto', 'ciencia', 0),
+  ('liq-tensao-inseto', 'mecanica', 1),
+  ('cal-metal-parece-frio', 'ciencia', 0),
+  ('cal-metal-parece-frio', 'curiosidades-do-dia-a-dia', 1),
+  ('cal-evaporacao-resfria', 'ciencia', 0),
+  ('cal-evaporacao-resfria', 'curiosidades-do-dia-a-dia', 1),
+  ('cal-radiacao-vacuo', 'ciencia', 0),
+  ('cal-radiacao-vacuo', 'curiosidades-do-dia-a-dia', 1),
+  ('qui-ferrugem-pelicula', 'ciencia', 0),
+  ('qui-ferrugem-pelicula', 'curiosidades-do-dia-a-dia', 1),
+  ('qui-bicarbonato-massa', 'ciencia', 0),
+  ('qui-bicarbonato-massa', 'curiosidades-do-dia-a-dia', 1),
+  ('qui-sabao-micelas', 'ciencia', 0),
+  ('qui-sabao-micelas', 'curiosidades-do-dia-a-dia', 1),
+  ('mag-eletroima-corrente', 'ciencia', 0),
+  ('mag-eletroima-corrente', 'tecnologia', 1),
+  ('mag-transformador-espiras', 'ciencia', 0),
+  ('mag-transformador-espiras', 'tecnologia', 1),
+  ('mag-dominios-ima', 'ciencia', 0),
+  ('mag-dominios-ima', 'tecnologia', 1),
+  ('ceu-magnitude-menor', 'ciencia', 0),
+  ('ceu-magnitude-menor', 'natureza', 1),
+  ('ceu-marte-retrogrado', 'ciencia', 0),
+  ('ceu-marte-retrogrado', 'natureza', 1),
+  ('ceu-paralaxe-distancia', 'ciencia', 0),
+  ('ceu-paralaxe-distancia', 'natureza', 1),
+  ('roc-granito-cristais', 'natureza', 0),
+  ('roc-granito-cristais', 'ciencia', 1),
+  ('roc-arenito-cimento', 'natureza', 0),
+  ('roc-arenito-cimento', 'ciencia', 1),
+  ('roc-marmore-recristaliza', 'natureza', 0),
+  ('roc-marmore-recristaliza', 'ciencia', 1),
+  ('solo-horizontes-perfil', 'natureza', 0),
+  ('solo-horizontes-perfil', 'ciencia', 1),
+  ('solo-triangulo-textura', 'natureza', 0),
+  ('solo-triangulo-textura', 'ciencia', 1),
+  ('solo-troca-cations', 'natureza', 0),
+  ('solo-troca-cations', 'ciencia', 1),
+  ('nat-samambaia-soros', 'natureza', 0),
+  ('nat-samambaia-soros', 'ciencia', 1),
+  ('nat-semente-dupla-fecundacao', 'natureza', 0),
+  ('nat-semente-dupla-fecundacao', 'ciencia', 1),
+  ('nat-morango-estolao', 'natureza', 0),
+  ('nat-morango-estolao', 'ciencia', 1),
+  ('nat-castor-represa', 'natureza', 0),
+  ('nat-castor-represa', 'ciencia', 1),
+  ('nat-picapau-cavidades', 'natureza', 0),
+  ('nat-picapau-cavidades', 'ciencia', 1),
+  ('nat-besouro-esterco-solo', 'natureza', 0),
+  ('nat-besouro-esterco-solo', 'ciencia', 1),
+  ('evo-baleia-pelve', 'natureza', 0),
+  ('evo-baleia-pelve', 'ciencia', 1),
+  ('evo-tubarao-golfinho', 'natureza', 0),
+  ('evo-tubarao-golfinho', 'ciencia', 1),
+  ('evo-amostra-fundadora', 'natureza', 0),
+  ('evo-amostra-fundadora', 'ciencia', 1),
+  ('geo-faixas-magneticas', 'natureza', 0),
+  ('geo-faixas-magneticas', 'ciencia', 1),
+  ('geo-havai-rastro-vulcanico', 'natureza', 0),
+  ('geo-havai-rastro-vulcanico', 'ciencia', 1),
+  ('geo-falha-transformante', 'natureza', 0),
+  ('geo-falha-transformante', 'ciencia', 1),
+  ('bra-codigo-eleitoral-voto-feminino', 'historia', 0),
+  ('bra-acre-permuta-1903', 'historia', 0),
+  ('bra-rondon-rede-telegrafica', 'historia', 0),
+  ('lin-meat-ja-foi-comida', 'linguas', 0),
+  ('lin-meat-ja-foi-comida', 'historia', 1),
+  ('lin-went-veio-de-wend', 'linguas', 0),
+  ('lin-went-veio-de-wend', 'historia', 1),
+  ('lin-knight-consoante-sumiu', 'linguas', 0),
+  ('lin-knight-consoante-sumiu', 'historia', 1),
+  ('arte-xilogravura-relevo', 'arte', 0),
+  ('arte-xilogravura-relevo', 'historia', 1),
+  ('arte-gravura-buril', 'arte', 0),
+  ('arte-gravura-buril', 'historia', 1),
+  ('arte-bronze-cera-perdida', 'arte', 0),
+  ('arte-bronze-cera-perdida', 'historia', 1),
+  ('mus-steelpan-notas-no-aco', 'arte', 0),
+  ('mus-steelpan-notas-no-aco', 'historia', 1),
+  ('mus-mbira-lamelas', 'arte', 0),
+  ('mus-mbira-lamelas', 'historia', 1),
+  ('mus-gamelan-kotekan-encaixe', 'arte', 0),
+  ('mus-gamelan-kotekan-encaixe', 'historia', 1),
+  ('arq-arcobotante-abobada', 'arte', 0),
+  ('arq-arcobotante-abobada', 'mecanica', 1),
+  ('arq-arcobotante-abobada', 'historia', 2),
+  ('arq-yazd-torres-de-vento', 'arte', 0),
+  ('arq-yazd-torres-de-vento', 'mecanica', 1),
+  ('arq-yazd-torres-de-vento', 'historia', 2),
+  ('arq-islandia-turfa', 'arte', 0),
+  ('arq-islandia-turfa', 'mecanica', 1),
+  ('arq-islandia-turfa', 'historia', 2),
+  ('filo-gettier-acerto-por-sorte', 'filosofia', 0),
+  ('filo-gettier-acerto-por-sorte', 'psicologia', 1),
+  ('filo-mary-ve-vermelho', 'filosofia', 0),
+  ('filo-mary-ve-vermelho', 'psicologia', 1),
+  ('filo-fricker-testemunho', 'filosofia', 0),
+  ('filo-fricker-testemunho', 'psicologia', 1),
+  ('med-segundo-cesio', 'ciencia', 0),
+  ('med-segundo-cesio', 'tecnologia', 1),
+  ('med-metro-velocidade-luz', 'ciencia', 0),
+  ('med-metro-velocidade-luz', 'tecnologia', 1),
+  ('med-quilo-constante-planck', 'ciencia', 0),
+  ('med-quilo-constante-planck', 'tecnologia', 1),
+  ('psi-mcgurk-boca', 'psicologia', 0),
+  ('psi-mcgurk-boca', 'ciencia', 1),
+  ('psi-gorila-passes', 'psicologia', 0),
+  ('psi-gorila-passes', 'ciencia', 1),
+  ('psi-ponto-cego-retina', 'psicologia', 0),
+  ('psi-ponto-cego-retina', 'ciencia', 1),
+  ('hab-exercicios-intercalados', 'habitos', 0),
+  ('hab-exercicios-intercalados', 'psicologia', 1),
+  ('hab-exemplo-resolvido', 'habitos', 0),
+  ('hab-exemplo-resolvido', 'psicologia', 1),
+  ('hab-gerar-resposta-memoria', 'habitos', 0),
+  ('hab-gerar-resposta-memoria', 'psicologia', 1),
+  ('dad-mediana-extremo', 'ciencia', 0),
+  ('dad-mediana-extremo', 'curiosidades-do-dia-a-dia', 1),
+  ('dad-margem-amostral', 'ciencia', 0),
+  ('dad-margem-amostral', 'curiosidades-do-dia-a-dia', 1),
+  ('dad-dois-tipos-sorteio', 'ciencia', 0),
+  ('dad-dois-tipos-sorteio', 'curiosidades-do-dia-a-dia', 1),
+  ('dad-pontos-percentuais', 'ciencia', 0),
+  ('dad-pontos-percentuais', 'curiosidades-do-dia-a-dia', 1),
+  ('dad-taxa-base-alertas', 'ciencia', 0),
+  ('dad-taxa-base-alertas', 'curiosidades-do-dia-a-dia', 1);
 
 commit;
