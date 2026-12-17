@@ -6,12 +6,13 @@ import {
 import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
 import { Icon } from '../../components/Icons'
-import { getThread, ideaById, ideas, shareText, sourceLabel, topicName, type Idea } from '../../lib/data'
+import { getThread, ideaById, ideas, sourceLabel, topicName, type Idea } from '../../lib/data'
 import {
   closeSession, pauseSessionClock, readLocal, readLocalScope, readSession, rememberIdea, startSession, touchSession,
   track, useLocal, type SessionSummary,
 } from '../../lib/local'
 import { recommend, type Recommendation } from '../../lib/recommendations'
+import { sharedIdeaUrl } from '../../lib/share'
 import '../../styles/feed.css'
 
 interface FeedProps {
@@ -240,16 +241,6 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
   )
 }
 
-async function shareIdea(idea: Idea) {
-  const text = shareText(idea)
-  if (navigator.share) {
-    await navigator.share({ title: 'Faísca', text })
-    return 'Compartilhada'
-  }
-  await navigator.clipboard.writeText(text)
-  return 'Copiada para compartilhar'
-}
-
 export default function Feed({ onSessionLimit }: FeedProps) {
   const [deck, setDeck] = useState(currentDeck)
   const [offline, setOffline] = useState(!navigator.onLine)
@@ -399,12 +390,20 @@ export default function Feed({ onSessionLimit }: FeedProps) {
     announce('Guardada')
   }
 
+  function recordShare(idea: Idea) {
+    if (scope.current === readLocalScope()) track(idea, 'share')
+  }
+
   async function share(idea: Idea) {
     touchSession()
+    if (!navigator.share) {
+      setShared(idea)
+      return
+    }
     try {
-      const result = await shareIdea(idea)
-      if (scope.current === readLocalScope()) track(idea, 'share')
-      announce(result, { ideaId: idea.id, label: result === 'Compartilhada' ? 'Enviada' : 'Copiada' })
+      await navigator.share({ url: sharedIdeaUrl(idea.id) })
+      recordShare(idea)
+      announce('Link compartilhado', { ideaId: idea.id, label: 'Enviada' })
     } catch (error) {
       if (!(error instanceof DOMException && error.name === 'AbortError')) setShared(idea)
     }
@@ -457,21 +456,52 @@ export default function Feed({ onSessionLimit }: FeedProps) {
       </div>
       <span className="fa-sr-only" role="status">{message?.text}</span>
       {thread && <Thread initial={thread} onExit={closeThread}/>}
-      {shared && <ShareFallback idea={shared} onExit={() => setShared(null)}/>}
+      {shared && <ShareFallback idea={shared} onExit={() => setShared(null)} onOpenWhatsApp={() => recordShare(shared)}
+        onCopied={() => {
+          recordShare(shared)
+          announce('Link copiado', { ideaId: shared.id, label: 'Copiada' })
+        }}/>}
     </main>
   )
 }
 
-function ShareFallback({ idea, onExit }: { idea: Idea; onExit: () => void }) {
+function ShareFallback({ idea, onExit, onCopied, onOpenWhatsApp }: {
+  idea: Idea
+  onExit: () => void
+  onCopied: () => void
+  onOpenWhatsApp: () => void
+}) {
   const dialog = useRef<HTMLDialogElement>(null)
+  const field = useRef<HTMLInputElement>(null)
+  const [copyHelp, setCopyHelp] = useState(false)
+  const url = sharedIdeaUrl(idea.id)
+
   useLayoutEffect(() => { dialog.current?.showModal() }, [])
+
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(url)
+      onCopied()
+      dialog.current?.close()
+    } catch {
+      field.current?.focus()
+      field.current?.select()
+      setCopyHelp(true)
+    }
+  }
+
   return (
-    <dialog ref={dialog} className="fa-share-fallback" aria-labelledby="fa-share-title" onClose={onExit}>
-      <h2 id="fa-share-title">Passar a faísca</h2>
-      <label htmlFor="fa-share-text">Copie a ideia para compartilhar.</label>
-      <textarea id="fa-share-text" readOnly value={shareText(idea)}
-        onFocus={event => event.currentTarget.select()}/>
-      <button className="fa-btn fa-btn-outline" type="button" onClick={onExit}>Fechar</button>
+    <dialog ref={dialog} className="fa-dialog fa-share-fallback" aria-labelledby="fa-share-title" onClose={onExit}>
+      <h2 id="fa-share-title">Compartilhar ideia</h2>
+      <label htmlFor="fa-share-link">Link público do card</label>
+      <input ref={field} id="fa-share-link" type="url" readOnly value={url} onFocus={event => event.currentTarget.select()}/>
+      {copyHelp && <p className="fa-help" role="status">Link selecionado. Use a opção de copiar do seu aparelho.</p>}
+      <div className="fa-share-links">
+        <a className="fa-btn fa-btn-primary" href={`https://wa.me/?text=${encodeURIComponent(url)}`}
+          target="_blank" rel="noreferrer" onClick={onOpenWhatsApp}>Abrir no WhatsApp</a>
+        <Button variant="outline" onClick={() => void copyLink()}>Copiar link</Button>
+        <Button variant="ghost" onClick={() => dialog.current?.close()}>Fechar</Button>
+      </div>
     </dialog>
   )
 }

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Link, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { Link, Navigate, Route, Routes, matchPath, useLocation, useNavigate } from 'react-router-dom'
 import { Button } from '../components/Button'
 import { PageHeader } from '../components/PageHeader'
 import { SessionSummary, type SessionStats } from '../components/SessionSummary'
@@ -10,11 +10,13 @@ import { Library } from '../features/library/Library'
 import { Onboarding, Ready } from '../features/onboarding/Onboarding'
 import { Personalize } from '../features/onboarding/Personalize'
 import { Profile } from '../features/profile/Profile'
+import { SharedIdea } from '../features/share/SharedIdea'
 import { Streak } from '../features/streak/Streak'
 import { closeSession, finishOnboarding, getSaved, resetLocal, setPersonalization, useLocal } from '../lib/local'
 import { retryAccount, useAccount } from '../lib/account'
 import { questionnaireVersion, type Personalization } from '../lib/personality'
 import { signOut } from '../lib/supabase'
+import { sharedIdeaRoute } from '../lib/share'
 import { PwaUpdate } from './PwaUpdate'
 
 function Information({ privacy }: { privacy: boolean }) {
@@ -46,6 +48,7 @@ export function App() {
   const lastPath = useRef(location.pathname)
   const path = location.pathname
   const inFeed = path === '/feed'
+  const inSharedIdea = Boolean(matchPath(sharedIdeaRoute, path))
   const hasAccess = Boolean(session || preview)
   const personalized = (state.personalization?.version ?? 0) >= questionnaireVersion
   const nextPath = !hasAccess ? '/entrar' : !personalized ? '/personalizar' : !state.onboardingDone ? '/interesses' : '/feed'
@@ -71,7 +74,7 @@ export function App() {
     window.scrollTo(0, 0)
   }, [path, inFeed])
 
-  if (booting || status === 'loading') return <Splash/>
+  if (!inSharedIdea && (booting || status === 'loading')) return <Splash/>
 
   function setPreviewAccess(enabled: boolean) {
     setPreview(enabled)
@@ -99,7 +102,7 @@ export function App() {
     }
   }
 
-  if (status === 'unavailable' && path !== '/privacidade' && path !== '/termos') return <main className="fa-page fa-information">
+  if (status === 'unavailable' && !inSharedIdea && path !== '/privacidade' && path !== '/termos') return <main className="fa-page fa-information">
     <PageHeader title="Sua conta"/>
     <p>Não foi possível carregar suas preferências. Confira sua conexão e tente novamente.</p>
     {exitError && <p className="fa-error" role="alert">{exitError}</p>}
@@ -122,6 +125,7 @@ export function App() {
         ? <Onboarding onAnswer={finishOnboarding}/> : <Navigate to={ready ? '/pronto' : nextPath} replace/>}/>
       <Route path="/pronto" element={authenticated(<Ready interests={state.interests} onStart={() => navigate('/feed', { replace: true })}/>)}/>
       <Route path="/feed" element={authenticated(<Feed onSessionLimit={setSummary}/>)}/>
+      <Route path={sharedIdeaRoute} element={<SharedIdea/>}/>
       <Route path="/biblioteca" element={authenticated(<Library saved={getSaved(state)}/>)}/>
       <Route path="/ofensiva" element={authenticated(<Streak state={state}/>)}/>
       <Route path="/perfil" element={authenticated(<Profile state={state} syncError={syncError} exitError={exitError}

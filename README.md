@@ -42,6 +42,12 @@ Temas, preferências e resultados do questionário são sincronizados com a cont
 
 O catálogo local tem 354 ideias em português com referências para revisão editorial. No último card, abra **Mais** e escolha **Voltar ao início** para percorrê-las novamente.
 
+## Compartilhar uma ideia
+
+Cada card do catálogo tem um identificador fixo. **Mais → Compartilhar ideia** envia o link público do card. A pessoa pode abrir a leitura no site antes de entrar na conta. No navegador sem compartilhamento nativo, use **Abrir no WhatsApp** ou **Copiar link**.
+
+O build gera um JPEG e uma página com metadados Open Graph para cada card de [ideas.seed.json](supabase/seed/ideas.seed.json). Publique a pasta `dist` completa para disponibilizar as páginas e as imagens. Em outro domínio de produção, defina `VITE_PUBLIC_SITE_URL` antes do build. Ideias adicionadas diretamente ao Supabase abrem pelo link quando estão no catálogo público e recebem a prévia individual após serem incluídas no catálogo versionado e publicadas. [Prévia de links no WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/).
+
 ## Como o feed aprende
 
 As afirmações usam uma adaptação editorial em português do Mini-IPIP. A pontuação inverte os itens conforme a chave e resume as respostas em cinco dimensões, cada uma de 0 a 16. O app guarda as pontuações agregadas. Imaginação e organização servem como sinais leves para preferir formatos reflexivos ou práticos. [Estudo do Mini-IPIP](https://pubmed.ncbi.nlm.nih.gov/16768595/) · [Chave de pontuação do IPIP](https://www.ipip.ori.org/MiniIPIPKey.htm).

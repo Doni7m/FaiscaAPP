@@ -283,9 +283,9 @@
   margin-block: 0 var(--space-3);
 }
 
-.fa-share-fallback textarea {
+.fa-share-fallback input {
   width: 100%;
-  min-height: 120px;
+  min-height: 44px;
   margin-block: var(--space-3);
   color: var(--ink);
   background: var(--bg);
@@ -294,6 +294,8 @@
   font: inherit;
   padding: var(--space-3);
 }
+
+.fa-share-links { display: grid; gap: var(--space-2); }
 
 @media (max-width: 360px) {
   .fa-feed-card.fa-card {

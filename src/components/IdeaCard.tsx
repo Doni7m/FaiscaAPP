@@ -54,12 +54,12 @@ export function IdeaCard({ idea, variant, compact, onOpenDetail, discoveryLabel,
 }
 
 /** The full lesson: explanation, example, original text, practice and a question. */
-export function IdeaReading({ idea }: { idea: Idea }) {
+export function IdeaReading({ idea, heading: Heading = 'h2' }: { idea: Idea; heading?: 'h1' | 'h2' }) {
   const paragraphs = (idea.explanation ?? '').split(/\n{2,}/).filter(Boolean)
   return (
     <div className="fa-reading">
       <p className="fa-meta">{cardTypeLabel(idea)} · {idea.topics.map(topicName).join(' · ')}</p>
-      <h2 className="fa-reading-title">{idea.title}</h2>
+      <Heading className="fa-reading-title">{idea.title}</Heading>
       <p className="fa-reading-lede">{idea.body}</p>
       {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
       {idea.original_excerpt && (

@@ -111,12 +111,6 @@ export function cardTypeLabel(idea: Idea) {
   return idea.card_type === 'curiosidade' ? 'Curiosidade' : idea.card_type === 'pergunta' ? 'Pergunta' : 'Ideia'
 }
 
-export function shareText(idea: Idea) {
-  return [idea.title, idea.body, idea.practice && `Na prática: ${idea.practice}`, `— ${sourceLabel(idea)}`]
-    .filter(Boolean)
-    .join('\n\n')
-}
-
 export function getThread(idea: Idea) {
   if (!idea.thread_key) return []
   const thread = ideas
