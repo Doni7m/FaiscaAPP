@@ -63,6 +63,7 @@ export interface Idea {
   thread_order: number | null
   status: string
   image?: IdeaImage | null
+  audio?: { arquivo: string } | null
 }
 
 const cacheKey = 'faisca:ideas:v2'

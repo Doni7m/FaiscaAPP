@@ -6,6 +6,7 @@ import {
 import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
 import { Icon } from '../../components/Icons'
+import { cacheCardAudio, cardAudioUrl, stopCardAudio } from '../../lib/cardAudio'
 import { getThread, ideaById, ideas, sourceLabel, topicName, type Idea } from '../../lib/data'
 import {
   closeSession, pauseSessionClock, readLocal, readLocalScope, readSession, rememberIdea, startSession, touchSession,
@@ -163,7 +164,10 @@ function FeedSlide({ idea, discoveryLabel, active, shareFeedback, onLike, onSave
             </button>
             {speechSupported && <button type="button" className="fa-feed-action" aria-pressed={speaking}
               aria-label={speaking ? 'Parar narração' : 'Ouvir a ideia'}
-              onClick={() => toggleSpeaking(speechKey, cardNarration(idea))}>
+              onClick={() => {
+                stopCardAudio()
+                toggleSpeaking(speechKey, cardNarration(idea))
+              }}>
               <Icon name="ouvir" size={19}/>{speaking ? 'Parar' : 'Ouvir'}
             </button>}
             <button type="button" className="fa-feed-action" aria-label="Mais opções" aria-haspopup="dialog" onClick={() => options.current?.showModal()}>
@@ -401,6 +405,8 @@ export default function Feed({ onSessionLimit }: FeedProps) {
       return
     }
     track(idea, 'save')
+    const audio = cardAudioUrl(idea)
+    if (audio) void cacheCardAudio(audio)
     announce('Guardada')
   }
 

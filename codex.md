@@ -66,10 +66,9 @@ A porta 5174 costuma estar ocupada por outro Vite do dono do projeto. Não pare 
   - Migração `20261217190000_idea_images.sql`: coluna `ideas.image` (jsonb) e `ideas_feed` com `image` no fim. Já aplicada em produção.
   - No feed, a imagem aparece como faixa no topo do card e some em telas com menos de 720 px de altura. Na leitura completa, aparece inteira, com legenda, crédito, licença e link para o Commons.
   - As imagens ficam fora do pré-cache do PWA; o service worker guarda as já vistas (`faisca-card-images`).
-- **Narração "Ouvir"** (`src/lib/speech.ts`): usa a voz do próprio aparelho (`speechSynthesis`), sem servidor e sem cookies, e funciona offline se o sistema tiver uma voz em português.
-  - No feed, o botão Ouvir lê o tipo, o título, o resumo e a prática. A narração para quando o card sai da tela.
-  - Na leitura completa, o botão "Ouvir a leitura" lê a lição inteira. Fechar a leitura para a narração.
-  - O botão só aparece se o navegador tiver `speechSynthesis`. O texto é lido em trechos de até cerca de 220 caracteres, porque alguns navegadores cortam falas longas.
+- **Narração "Ouvir"**: o feed usa a voz do aparelho (`src/lib/speech.ts`) para ler o tipo, o título, o resumo e a prática. A voz para quando o card sai da tela.
+  - Na leitura completa, o botão aparece para cards com MP3 registrado em `card_audio`. O áudio para ao fechar a leitura.
+  - Tocar ou guardar o card carrega o MP3 inteiro para o cache offline `faisca-audio`, que guarda até 30 arquivos e atende aos pedidos parciais do player.
 - O seed local, o `supabase/seed.sql` e o banco de produção estão iguais (commit `63aab5a`).
 
 ## Como criar novos cards
@@ -144,6 +143,22 @@ Os campos vêm exatamente nesta ordem:
 
    Para gerar só o SQL, use `npm run db:seed-sql`. O SQL faz upsert, então pode ser reaplicado sem problema.
 3. Rode `npm run build` e, se o dono pedir, faça o commit e o push. O push publica o site.
+4. Com a voz aprovada configurada em `GOOGLE_TTS_VOICE`, gere e publique só os cards do lote. Substitua os exemplos pelos IDs novos.
+
+   ```sh
+   node scripts/build-audio.mjs --simular id-do-card outro-id
+   node scripts/build-audio.mjs --gerar --enviar id-do-card outro-id
+   ```
+
+   Os MP3 locais ficam em `audio-out/` e os publicados no bucket público `audio`. O nome contém um hash do texto e da voz. O script reaproveita um áudio já gerado e registra cada publicação em `card_audio`. Use `--enviar` sozinho para publicar MP3 já gerados. O envio usa `SUPABASE_SECRET_KEY` no terminal. Use `--todos --confirmo-custo` somente para um lote completo autorizado.
+4. Com a voz aprovada configurada em `GOOGLE_TTS_VOICE`, gere e publique só os cards do lote. Substitua os exemplos pelos IDs novos.
+
+   ```sh
+   node scripts/build-audio.mjs --simular id-do-card outro-id
+   node scripts/build-audio.mjs --gerar --enviar id-do-card outro-id
+   ```
+
+   Os MP3 locais ficam em `audio-out/` e os publicados no bucket público `audio`. O nome contém um hash do texto e da voz. O script reaproveita um áudio já gerado e registra cada publicação em `card_audio`. Use `--enviar` sozinho para publicar MP3 já gerados. O envio usa `SUPABASE_SECRET_KEY` no terminal. Use `--todos --confirmo-custo` somente para um lote completo autorizado.
 
 ## Assuntos já pesquisados (usados no lote 18)
 

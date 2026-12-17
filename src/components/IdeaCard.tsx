@@ -1,7 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState, type HTMLAttributes, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
+import { cacheCardAudio, cardAudioUrl, playCardAudio, setCardPlaybackState, stopCardAudio } from '../lib/cardAudio'
 import { cardTypeLabel, type Idea, type IdeaImage, sourceLabel, topicName } from '../lib/data'
-import { isSpeaking, readingNarration, speechSupported, stopSpeaking, toggleSpeaking, useSpeaking } from '../lib/speech'
+import { stopSpeaking } from '../lib/speech'
 import { Icon } from './Icons'
 
 type IdeaCardProps = HTMLAttributes<HTMLElement> & {
@@ -68,20 +69,12 @@ function imageCredit(image: IdeaImage) {
 /** The full lesson: explanation, example, original text, practice and a question. */
 export function IdeaReading({ idea, heading: Heading = 'h2' }: { idea: Idea; heading?: 'h1' | 'h2' }) {
   const paragraphs = (idea.explanation ?? '').split(/\n{2,}/).filter(Boolean)
-  const speechKey = `leitura:${idea.id}`
-  const speaking = useSpeaking() === speechKey
-  // Closing the reading (or moving to another idea) silences it.
-  useEffect(() => () => { if (isSpeaking(speechKey)) stopSpeaking() }, [speechKey])
+  const url = cardAudioUrl(idea)
   return (
     <div className="fa-reading">
       <p className="fa-meta">{cardTypeLabel(idea)} · {idea.topics.map(topicName).join(' · ')}</p>
       <Heading className="fa-reading-title">{idea.title}</Heading>
-      {speechSupported && (
-        <button type="button" className={`fa-btn fa-btn-sm fa-reading-listen ${speaking ? 'is-brasa' : 'fa-btn-outline'}`}
-          aria-pressed={speaking} onClick={() => toggleSpeaking(speechKey, readingNarration(idea))}>
-          <Icon name="ouvir" size={18}/>{speaking ? 'Parar narração' : 'Ouvir a leitura'}
-        </button>
-      )}
+      {url && <ReadingAudio key={url} url={url} title={idea.title}/>}
       {idea.image && (
         <figure className="fa-reading-image">
           <img src={idea.image.url} alt={idea.image.alt} width={idea.image.width} height={idea.image.height}
@@ -130,6 +123,53 @@ export function IdeaReading({ idea, heading: Heading = 'h2' }: { idea: Idea; hea
       </footer>
     </div>
   )
+}
+
+function ReadingAudio({ url, title }: { url: string; title: string }) {
+  const ref = useRef<HTMLAudioElement>(null)
+  const [playing, setPlaying] = useState(false)
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    const player = ref.current
+    return () => { if (player) stopCardAudio(player) }
+  }, [])
+
+  function updatePlayback(player: HTMLAudioElement, active: boolean) {
+    setPlaying(active)
+    setCardPlaybackState(player, active)
+  }
+
+  function toggle() {
+    const player = ref.current
+    if (!player) return
+    if (!player.paused) {
+      player.pause()
+      return
+    }
+    setFailed(false)
+    stopSpeaking()
+    // Start playback inside the click so Safari can use the user gesture.
+    void playCardAudio(player, url, title).catch(error => {
+      if (error?.name !== 'AbortError') setFailed(true)
+    })
+    void cacheCardAudio(url)
+  }
+
+  return <>
+    <audio ref={ref} crossOrigin="anonymous" preload="none"
+      onPlay={event => updatePlayback(event.currentTarget, true)}
+      onPause={event => updatePlayback(event.currentTarget, false)}
+      onEnded={event => {
+        updatePlayback(event.currentTarget, false)
+        stopCardAudio(event.currentTarget)
+      }}/>
+    <button type="button" className={`fa-btn fa-btn-sm fa-reading-listen ${playing ? 'is-brasa' : 'fa-btn-outline'}`}
+      aria-label={playing ? 'Pausar' : 'Ouvir'} aria-pressed={playing} onClick={toggle}>
+      <Icon name="ouvir" size={18}/>{playing ? 'Pausar' : 'Ouvir'}
+    </button>
+    {failed && <p role="status">Áudio indisponível neste momento.</p>}
+  </>
 }
 
 function IdeaDetail({ idea, onExit }: { idea: Idea; onExit: () => void }) {

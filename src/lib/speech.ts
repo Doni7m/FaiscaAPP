@@ -93,17 +93,6 @@ export function cardNarration(idea: Idea) {
     .filter(Boolean).join(' ')
 }
 
-/** The whole lesson, in the order of the reading view. */
-export function readingNarration(idea: Idea) {
-  return [
-    end(idea.title), idea.body, idea.explanation,
-    idea.original_excerpt && `No texto original: ${idea.original_excerpt}`,
-    idea.example && `Exemplo: ${idea.example}`,
-    idea.practice && `Na prática: ${idea.practice}`,
-    idea.question && `Para pensar: ${idea.question}`,
-  ].filter(Boolean).join(' ')
-}
-
 function end(text: string) {
   return /[.!?…]$/.test(text.trim()) ? text : `${text}.`
 }
