@@ -1,4 +1,4 @@
-create table public.card_audio (
+create table if not exists public.card_audio (
   card_id text primary key references public.ideas(id) on delete cascade,
   arquivo text not null unique,
   hash text not null check (hash ~ '^[0-9a-f]{10}$'),
@@ -10,14 +10,15 @@ create table public.card_audio (
 );
 
 alter table public.card_audio enable row level security;
-revoke all on table public.card_audio from anon, authenticated;
+revoke all on table public.card_audio from public, anon, authenticated;
 grant select on table public.card_audio to anon, authenticated;
 grant select, insert, update, delete on table public.card_audio to service_role;
 
+drop policy if exists "leitura pública dos áudios" on public.card_audio;
 create policy "leitura pública dos áudios" on public.card_audio
   for select to anon, authenticated using (true);
 
-create function public.card_audio_uso_mes()
+create or replace function public.card_audio_uso_mes()
 returns bigint
 language sql
 stable
