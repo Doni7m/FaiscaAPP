@@ -1,12 +1,16 @@
 import { useSyncExternalStore } from 'react'
 import { ideaById, topics, type Idea } from './data'
+import type { Personalization } from './personality'
 
-const storageKey = 'faisca:local:v1'
+const guestKey = 'faisca:local:v1'
+let storageKey = guestKey
 const listeners = new Set<() => void>()
 
 type Goal = 3 | 5 | 10
 type Theme = 'dark' | 'light'
-type Interaction = 'view' | 'like' | 'unlike' | 'save' | 'unsave' | 'share' | 'thread_open'
+type Interaction = 'view' | 'like' | 'unlike' | 'save' | 'unsave' | 'share' | 'deepen'
+type PreferenceGroup = 'settings' | 'topics' | 'personalization'
+type PendingChanges = Partial<Record<PreferenceGroup, string>>
 
 interface View {
   ideaId: string
@@ -19,11 +23,14 @@ export interface LocalState {
   theme: Theme
   dailyGoal: Goal
   interests: string[]
-  weights: Record<string, number>
+  personalization: Personalization | null
+  accountLoaded: boolean
+  pending: PendingChanges
   saved: string[]
   liked: string[]
   recent: string[]
   views: View[]
+  engagements: { ideaId: string; date: string; type: 'share' | 'deepen' }[]
 }
 
 function initialState(): LocalState {
@@ -32,11 +39,14 @@ function initialState(): LocalState {
     theme: 'dark',
     dailyGoal: 5,
     interests: [],
-    weights: {},
+    personalization: null,
+    accountLoaded: false,
+    pending: {},
     saved: [],
     liked: [],
     recent: [],
     views: [],
+    engagements: [],
   }
 }
 
@@ -66,6 +76,19 @@ export function readLocal() {
   return local
 }
 
+export function readLocalScope() {
+  return storageKey
+}
+
+export function activateLocalAccount(userId: string | null) {
+  const key = userId ? `${guestKey}:account:${userId}` : guestKey
+  if (key === storageKey) return
+  closeSession()
+  storageKey = key
+  local = loadLocal()
+  notifyLocal()
+}
+
 export function subscribeLocal(listener: () => void) {
   listeners.add(listener)
   return () => { listeners.delete(listener) }
@@ -85,45 +108,55 @@ function writeLocal(next: LocalState) {
   notifyLocal()
 }
 
-export function resetLocal() {
+export function resetLocal(userId?: string) {
+  const key = userId ? `${guestKey}:account:${userId}` : guestKey
+  if (key !== storageKey) {
+    localStorage.removeItem(key)
+    return
+  }
   closeSession()
   writeLocal(initialState())
 }
 
 export function finishOnboarding(choices: Record<string, boolean>) {
-  const weights = Object.fromEntries(Object.entries(choices).map(([slug, choice]) => [slug, choice ? 3 : -3]))
-  writeLocal({
-    ...local,
+  changePreferences({
     onboardingDone: true,
     interests: topics.map(topic => topic.slug).filter(slug => choices[slug]),
-    weights,
+  }, 'topics')
+}
+
+export function setPersonalization(personalization: Personalization) {
+  changePreferences({ personalization }, 'personalization')
+}
+
+export function restoreAccount(saved: Pick<LocalState, 'theme' | 'dailyGoal' | 'interests' | 'onboardingDone' | 'personalization'>) {
+  const { settings, topics, personalization } = local.pending
+  writeLocal({
+    ...local,
+    ...(settings ? {} : { theme: saved.theme, dailyGoal: saved.dailyGoal }),
+    ...(topics ? {} : { interests: saved.interests, onboardingDone: saved.onboardingDone }),
+    ...(personalization ? {} : { personalization: saved.personalization }),
+    accountLoaded: true,
   })
 }
 
-/** Brings back the choices saved in the account (sign-in on a new device). */
-export function restoreAccount(saved: Pick<LocalState, 'theme' | 'dailyGoal' | 'interests' | 'weights'>) {
-  writeLocal({ ...local, ...saved, weights: { ...local.weights, ...saved.weights }, onboardingDone: true })
-}
-
-export function setPreferences(preferences: Partial<Pick<LocalState, 'theme' | 'dailyGoal' | 'interests'>>) {
-  const weights = { ...local.weights }
-  if (preferences.interests) {
-    for (const { slug } of topics) {
-      const wasSelected = local.interests.includes(slug)
-      const isSelected = preferences.interests.includes(slug)
-      if (isSelected !== wasSelected) weights[slug] = isSelected ? 3 : -3
-    }
+export function acknowledgePreferences(sent: PendingChanges) {
+  const pending = { ...local.pending }
+  for (const group of Object.keys(sent) as PreferenceGroup[]) {
+    if (sent[group] === pending[group]) delete pending[group]
   }
-  writeLocal({ ...local, ...preferences, weights })
+  writeLocal({ ...local, pending })
 }
 
-const points: Partial<Record<Interaction, number>> = {
-  like: 3,
-  unlike: -3,
-  save: 4,
-  unsave: -4,
-  share: 4,
-  thread_open: 2,
+function changePreferences(update: Partial<LocalState>, group: PreferenceGroup) {
+  const pending = storageKey === guestKey
+    ? local.pending
+    : { ...local.pending, [group]: crypto.getRandomValues(new Uint32Array(4)).join('-') }
+  writeLocal({ ...local, ...update, pending })
+}
+
+export function setPreferences(preferences: { interests: string[] } | Partial<Pick<LocalState, 'theme' | 'dailyGoal'>>) {
+  changePreferences(preferences, 'interests' in preferences ? 'topics' : 'settings')
 }
 
 export function track(idea: Idea, type: Interaction, dwellMs = 0) {
@@ -152,18 +185,11 @@ export function track(idea: Idea, type: Interaction, dwellMs = 0) {
     session?.saved.delete(idea.id)
   }
 
-  const score = type === 'view' ? readScore(dwellMs) : points[type] ?? 0
-  if (score) {
-    next.weights = { ...local.weights }
-    for (const slug of idea.topics) next.weights[slug] = (local.weights[slug] ?? 0) + score
+  if (type === 'share' || type === 'deepen') {
+    const previous = local.engagements.filter(item => item.ideaId !== idea.id || item.type !== type)
+    next.engagements = [...previous.slice(-99), { ideaId: idea.id, type, date: dayKey(new Date()) }]
   }
   writeLocal(next)
-}
-
-function readScore(dwellMs: number) {
-  if (dwellMs >= 6000) return 1
-  if (dwellMs <= 1500) return -1
-  return 0
 }
 
 export function getSaved(state: LocalState) {

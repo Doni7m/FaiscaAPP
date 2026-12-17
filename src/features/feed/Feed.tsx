@@ -3,65 +3,44 @@ import {
   useEffect, useLayoutEffect, useRef, useState,
   type KeyboardEvent, type PointerEvent,
 } from 'react'
+import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
-import { Brand, Icon, type IconName } from '../../components/Icons'
-import { getThread, ideaById, ideas, shareText, sourceLabel, type Idea } from '../../lib/data'
+import { Icon } from '../../components/Icons'
+import { getThread, ideaById, ideas, shareText, sourceLabel, topicName, type Idea } from '../../lib/data'
 import {
-  closeSession, pauseSessionClock, readLocal, readSession, rememberIdea, startSession, touchSession,
+  closeSession, pauseSessionClock, readLocal, readLocalScope, readSession, rememberIdea, startSession, touchSession,
   track, useLocal, type SessionSummary,
 } from '../../lib/local'
+import { recommend, type Recommendation } from '../../lib/recommendations'
 import '../../styles/feed.css'
 
 interface FeedProps {
-  navVisible: boolean
-  onToggleNav: () => void
-  onHideNav?: () => void
   onSessionLimit?: (summary: SessionSummary) => void
 }
 
 let lastFeedId: string | undefined
-let lastOrder: Idea[] | undefined
-let lastInterests: string[] | undefined
-const batchSize = 10
+let lastOrder: Recommendation[] | undefined
+let lastScope: string | undefined
+let lastPreferences = ''
 
-function orderFeed(prefix: Idea[] = []) {
-  const { weights } = readLocal()
-  const score = (idea: Idea) => {
-    return idea.topics.reduce((total, slug) => total + (weights[slug] ?? 0), 0) / Math.max(1, idea.topics.length)
-  }
-  const present = new Set(prefix.map(idea => idea.id))
-  const pending = ideas.filter(idea => !present.has(idea.id)).sort((a, b) => score(b) - score(a))
-  const ordered = [...prefix]
-  let lastQuestion = prefix.map(idea => idea.card_type).lastIndexOf('pergunta')
-  if (lastQuestion < 0) lastQuestion = -10
-  while (pending.length && ordered.length < prefix.length + batchSize) {
-    const allowed = (idea: Idea) => idea.card_type !== 'pergunta' || ordered.length - lastQuestion >= 10
-    const previous = ordered.at(-1)
-    const distinct = pending.findIndex(idea => allowed(idea) && (!previous || sourceLabel(idea) !== sourceLabel(previous)))
-    const index = distinct === -1 ? pending.findIndex(allowed) : distinct
-    if (index === -1) break
-    const [idea] = pending.splice(index, 1)
-    if (idea.card_type === 'pergunta') lastQuestion = ordered.length
-    ordered.push(idea)
-  }
-  return ordered.length === prefix.length ? prefix : ordered
-}
-
-function currentDeck() {
-  const { interests, recent } = readLocal()
-  if (lastInterests !== interests) {
-    lastInterests = interests
-    lastFeedId = recent[0]
+function currentDeck(): Recommendation[] {
+  const state = readLocal()
+  const scope = readLocalScope()
+  const preferences = JSON.stringify([state.interests, state.personalization?.version, state.personalization?.scores])
+  const resume = lastScope !== scope
+  if (resume || lastPreferences !== preferences) {
+    lastScope = scope
+    lastPreferences = preferences
+    lastFeedId = resume ? state.recent[0] : undefined
     lastOrder = undefined
   }
-  if (!navigator.onLine) return recent.flatMap(id => ideaById.get(id) ?? [])
+  if (!navigator.onLine) return state.recent.flatMap(id => {
+    const idea = ideaById.get(id)
+    return idea ? [{ idea }] : []
+  })
   if (!lastOrder) {
-    lastOrder = orderFeed()
-    while (lastFeedId && !lastOrder.some(idea => idea.id === lastFeedId)) {
-      const next = orderFeed(lastOrder)
-      if (next === lastOrder) break
-      lastOrder = next
-    }
+    const previous = lastFeedId ? ideaById.get(lastFeedId) : undefined
+    lastOrder = recommend(ideas, state, previous ? [{ idea: previous }] : [])
   }
   return lastOrder
 }
@@ -70,53 +49,44 @@ function motionBehavior(): ScrollBehavior {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
 }
 
-interface ActionProps {
-  icon: IconName
-  label: string
-  pressed?: boolean
-  disabled?: boolean
-  onClick?: () => void
-}
-
-function Action({ icon, label, pressed, disabled, onClick }: ActionProps) {
-  return (
-    <button
-      type="button" className={`fa-btn fa-btn-icon ${pressed ? 'is-brasa' : ''}`}
-      aria-label={label} aria-pressed={pressed} title={label} disabled={disabled} onClick={onClick}
-    >
-      <Icon name={icon} size={21}/>
-    </button>
-  )
-}
-
 interface FeedSlideProps {
   idea: Idea
+  discoveryLabel?: string
   active: boolean
-  onTap: () => void
+  shareFeedback?: string
   onLike: (toggle: boolean) => void
   onSave: (toggle: boolean) => void
   onShare: () => void
   onThread: () => void
+  onRestart?: () => void
 }
 
-function FeedSlide({ idea, active, onTap, onLike, onSave, onShare, onThread }: FeedSlideProps) {
+function FeedSlide({ idea, discoveryLabel, active, shareFeedback, onLike, onSave, onShare, onThread, onRestart }: FeedSlideProps) {
   const { liked, saved } = useLocal()
+  const slide = useRef<HTMLElement>(null)
   const cardGesture = useRef<HTMLDivElement>(null)
+  const options = useRef<HTMLDialogElement>(null)
   const contact = useRef<{ x: number; y: number; timer: number; held: boolean } | null>(null)
   const tap = useRef<{ x: number; y: number; time: number } | null>(null)
-  const tapTimer = useRef<number | undefined>(undefined)
   const [pulse, setPulse] = useState(0)
   const threaded = getThread(idea).length > 0
+  const isLiked = liked.includes(idea.id)
+  const isSaved = saved.includes(idea.id)
+  const optionsTitle = `fa-options-${idea.id}`
 
   function endContact() {
     if (contact.current) window.clearTimeout(contact.current.timer)
     contact.current = null
   }
 
-  useEffect(() => () => {
-    endContact()
-    window.clearTimeout(tapTimer.current)
-  }, [])
+  useEffect(() => endContact, [])
+
+  useLayoutEffect(() => {
+    const element = slide.current
+    if (!element) return
+    if (!active && element.contains(document.activeElement)) element.parentElement?.focus({ preventScroll: true })
+    element.inert = !active
+  }, [active])
 
   useDrag(({ last, swipe: [swipeX], movement: [x], canceled }) => {
     if (!canceled && last && (swipeX === -1 || x < -45) && threaded && active) onThread()
@@ -151,40 +121,58 @@ function FeedSlide({ idea, active, onTap, onLike, onSave, onShare, onThread }: F
     const now = performance.now()
     const previous = tap.current
     if (previous && now - previous.time < 300 && Math.hypot(event.clientX - previous.x, event.clientY - previous.y) < 30) {
-      window.clearTimeout(tapTimer.current)
       tap.current = null
       onLike(false)
       setPulse(value => value + 1)
       return
     }
-    window.clearTimeout(tapTimer.current)
     tap.current = { time: now, x: event.clientX, y: event.clientY }
-    tapTimer.current = window.setTimeout(() => {
-      tap.current = null
-      onTap()
-    }, 300)
+  }
+
+  function chooseOption(action: () => void) {
+    options.current?.close()
+    action()
   }
 
   return (
-    <section className="fa-feed-slide" data-idea-id={idea.id} aria-hidden={!active}>
+    <section ref={slide} className="fa-feed-slide" data-idea-id={idea.id} data-active={active}>
       <div className="fa-feed-card-gesture" ref={cardGesture}>
-        <IdeaCard idea={idea} className="fa-feed-card" onPointerDown={begin} onPointerMove={move}
+        <IdeaCard idea={idea} discoveryLabel={discoveryLabel} className="fa-feed-card"
+          onOpenDetail={() => track(idea, 'deepen')} onPointerDown={begin} onPointerMove={move}
           onPointerUp={release} onPointerCancel={endContact} onPointerLeave={endContact}
-          onContextMenu={event => event.preventDefault()} />
+          onContextMenu={event => event.preventDefault()}
+          actions={<div className="fa-feed-actions" role="group" aria-label="Ações da ideia">
+            <button type="button" className="fa-feed-action" aria-pressed={isLiked} onClick={() => {
+              onLike(true)
+              if (!isLiked) setPulse(value => value + 1)
+            }}>
+              <Icon name="curtir" size={19}/>Acender
+            </button>
+            <button type="button" className="fa-feed-action" aria-pressed={isSaved} onClick={() => onSave(true)}>
+              <Icon name="biblioteca" size={19}/>Guardar
+            </button>
+            <button type="button" className="fa-feed-action" aria-label="Mais opções" aria-haspopup="dialog" onClick={() => options.current?.showModal()}>
+              <Icon name={shareFeedback ? 'check' : 'mais'} size={19}/><span>{shareFeedback ?? 'Mais'}</span>
+            </button>
+          </div>}/>
         {pulse > 0 && <span key={pulse} className="fa-feed-spark" aria-hidden="true"><Icon name="curtir" size={48}/></span>}
       </div>
-      {active && (
-        <div className="fa-feed-actions" role="group" aria-label="Ações da ideia">
-          <Action icon="curtir" label="Acender" pressed={liked.includes(idea.id)} onClick={() => {
-            onLike(true)
-            if (!liked.includes(idea.id)) setPulse(value => value + 1)
-          }}/>
-          <Action icon="biblioteca" label="Guardar" pressed={saved.includes(idea.id)} onClick={() => onSave(true)}/>
-          <Action icon="compartilhar" label="Passar a faísca" onClick={onShare}/>
-          <Action icon="aprofundar" label="Aprofundar" disabled={!threaded} onClick={onThread}/>
-          <Action icon="ouvir" label="Ouvir" disabled/>
+      {active && <dialog ref={options} className="fa-dialog fa-feed-options" aria-labelledby={optionsTitle}
+        onClick={event => { if (event.target === options.current) options.current?.close() }}>
+        <h2 id={optionsTitle}>Mais opções</h2>
+        <div className="fa-feed-options-list">
+          <button type="button" className="fa-btn fa-btn-ghost" onClick={() => chooseOption(onShare)}>
+            <Icon name="compartilhar" size={21}/>Compartilhar ideia
+          </button>
+          {threaded && <button type="button" className="fa-btn fa-btn-ghost" onClick={() => chooseOption(onThread)}>
+            <Icon name="aprofundar" size={21}/>Abrir sequência de ideias
+          </button>}
+          {onRestart && <button type="button" className="fa-btn fa-btn-ghost" onClick={() => chooseOption(onRestart)}>
+            <Icon name="voltar" size={21}/>Voltar ao início
+          </button>}
         </div>
-      )}
+        <button type="button" className="fa-btn fa-btn-outline fa-btn-block" onClick={() => options.current?.close()}>Fechar</button>
+      </dialog>}
     </section>
   )
 }
@@ -225,7 +213,7 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
       onCancel={event => { event.preventDefault(); onExit() }}>
       <div className="fa-thread-shell fa-grain">
         <header className="fa-thread-header">
-          <Action icon="fechar" label="Fechar fio" onClick={onExit}/>
+          <Button variant="icon" aria-label="Fechar fio" onClick={onExit}><Icon name="fechar" size={21}/></Button>
           <div>
             <h2 id="faisca-thread-title">Fio</h2>
             <p>{sourceLabel(initial)}</p>
@@ -242,9 +230,9 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
           </div>
         </div>
         <div className="fa-thread-controls">
-          <Action icon="voltar" label={index ? 'Ideia anterior' : 'Voltar ao feed'} onClick={previous}/>
+          <Button variant="icon" aria-label={index ? 'Ideia anterior' : 'Voltar ao feed'} onClick={previous}><Icon name="voltar" size={21}/></Button>
           <button className="fa-btn fa-btn-outline" type="button" onClick={next}>
-            {index + 1 === cards.length ? 'Voltar ao feed' : 'Próxima ideia'} <Icon name="avancar" size={17}/>
+            {index + 1 === cards.length ? 'Voltar ao feed' : 'Continuar sequência'} <Icon name="avancar" size={17}/>
           </button>
         </div>
       </div>
@@ -262,30 +250,28 @@ async function shareIdea(idea: Idea) {
   return 'Copiada para compartilhar'
 }
 
-export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimit }: FeedProps) {
+export default function Feed({ onSessionLimit }: FeedProps) {
   const [deck, setDeck] = useState(currentDeck)
   const [offline, setOffline] = useState(!navigator.onLine)
-  const [activeId, setActiveId] = useState(() => deck.find(idea => idea.id === lastFeedId)?.id ?? deck[0]?.id)
+  const [activeId, setActiveId] = useState(() => deck.find(({ idea }) => idea.id === lastFeedId)?.idea.id ?? deck[0]?.idea.id)
   const [thread, setThread] = useState<Idea | null>(null)
-  const [message, setMessage] = useState('')
+  const [message, setMessage] = useState<{ text: string; shared?: { ideaId: string; label: string } } | null>(null)
   const [shared, setShared] = useState<Idea | null>(null)
   const toastTimer = useRef<number | undefined>(undefined)
   const viewport = useRef<HTMLDivElement>(null)
   const openedFrom = useRef<HTMLElement | null>(null)
   const active = useRef<string | undefined>(activeId)
+  const scope = useRef(readLocalScope())
   const reading = useRef<{ idea: Idea; started: number } | null>(null)
   const pauseReading = useRef(false)
-  const initialScroll = useRef(false)
-  const onHide = useRef(onHideNav)
   const onLimit = useRef(onSessionLimit)
-  onHide.current = onHideNav
   onLimit.current = onSessionLimit
 
   function endReading() {
     if (!reading.current) return
     const { idea, started } = reading.current
     reading.current = null
-    track(idea, 'view', Math.round(performance.now() - started))
+    if (scope.current === readLocalScope()) track(idea, 'view', Math.round(performance.now() - started))
   }
 
   function beginReading(id: string | undefined) {
@@ -304,7 +290,7 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
   }
 
   useLayoutEffect(() => {
-    const index = deck.findIndex(idea => idea.id === lastFeedId)
+    const index = deck.findIndex(({ idea }) => idea.id === lastFeedId)
     slideTo(Math.max(0, index), 'auto')
   }, [offline])
 
@@ -325,24 +311,21 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
   useEffect(() => {
     const lane = viewport.current
     if (!lane) return
-    const io = new IntersectionObserver(entries => {
-      const visible = entries.find(entry => entry.intersectionRatio >= 0.6)
+    let observer: IntersectionObserver | undefined
+
+    function detectCard(entries: IntersectionObserverEntry[]) {
+      const visible = entries.find(entry => entry.isIntersecting && entry.intersectionRect.height > 0)
       if (visible) {
         const id = (visible.target as HTMLElement).dataset.ideaId
         if (!id) return
-        const changed = Boolean(active.current) && active.current !== id
-        if (changed && initialScroll.current) {
-          touchSession()
-          onHide.current?.()
-        }
-        initialScroll.current = true
+        if (active.current && active.current !== id) touchSession()
         active.current = id
         lastFeedId = id
         setActiveId(id)
         beginReading(id)
-        const index = deck.findIndex(idea => idea.id === id)
-        if (navigator.onLine && index >= deck.length - 4 && index >= 0) {
-          const next = orderFeed(deck)
+        const index = deck.findIndex(({ idea }) => idea.id === id)
+        if (navigator.onLine && index >= deck.length - 2 && index >= 0) {
+          const next = recommend(ideas, readLocal(), deck, 4)
           if (next !== deck) {
             lastOrder = next
             setDeck(next)
@@ -351,10 +334,20 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
       } else if (entries.some(entry => (entry.target as HTMLElement).dataset.ideaId === reading.current?.idea.id)) {
         endReading()
       }
-    }, { root: lane, threshold: 0.6 })
+    }
 
-    for (const slide of Array.from(lane.querySelectorAll('[data-idea-id]'))) io.observe(slide)
-    return () => io.disconnect()
+    const resize = new ResizeObserver(() => {
+      observer?.disconnect()
+      // A detecção acompanha o centro do feed, inclusive quando um card é mais alto que a tela.
+      const inset = Math.max(0, Math.floor(lane.clientHeight / 2) - 1)
+      observer = new IntersectionObserver(detectCard, { root: lane, rootMargin: `-${inset}px 0px` })
+      for (const slide of lane.querySelectorAll('[data-idea-id]')) observer.observe(slide)
+    })
+    resize.observe(lane)
+    return () => {
+      resize.disconnect()
+      observer?.disconnect()
+    }
   }, [deck])
 
   useEffect(() => {
@@ -383,10 +376,10 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
     }
   }, [])
 
-  function toast(text: string) {
-    setMessage(text)
+  function announce(text: string, shared?: { ideaId: string; label: string }) {
+    setMessage({ text, shared })
     window.clearTimeout(toastTimer.current)
-    toastTimer.current = window.setTimeout(() => setMessage(''), 1800)
+    toastTimer.current = window.setTimeout(() => setMessage(null), 1800)
   }
 
   function like(idea: Idea, toggle: boolean) {
@@ -399,19 +392,19 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
     const saved = readLocal().saved.includes(idea.id)
     if (saved && toggle) {
       track(idea, 'unsave')
-      toast('Removida da biblioteca')
+      announce('Removida da biblioteca')
       return
     }
     track(idea, 'save')
-    toast('Guardada')
+    announce('Guardada')
   }
 
   async function share(idea: Idea) {
     touchSession()
     try {
       const result = await shareIdea(idea)
-      track(idea, 'share')
-      toast(result)
+      if (scope.current === readLocalScope()) track(idea, 'share')
+      announce(result, { ideaId: idea.id, label: result === 'Compartilhada' ? 'Enviada' : 'Copiada' })
     } catch (error) {
       if (!(error instanceof DOMException && error.name === 'AbortError')) setShared(idea)
     }
@@ -422,7 +415,7 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
     openedFrom.current = document.activeElement instanceof HTMLElement ? document.activeElement : null
     pauseReading.current = true
     endReading()
-    track(idea, 'thread_open')
+    track(idea, 'deepen')
     setThread(idea)
   }
 
@@ -434,49 +427,35 @@ export default function Feed({ navVisible, onToggleNav, onHideNav, onSessionLimi
     window.requestAnimationFrame(() => openedFrom.current?.focus({ preventScroll: true }))
   }
 
-  const index = deck.findIndex(idea => idea.id === activeId)
+  const index = deck.findIndex(({ idea }) => idea.id === activeId)
+  const atEnd = deck.length > 1 && (offline || deck.length === ideas.length)
 
   function onFeedKeyDown(event: KeyboardEvent) {
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault()
-      slideTo(index + (event.key === 'ArrowDown' ? 1 : -1))
-    }
+    if ((event.target as Element).closest('dialog')) return
+    const step = event.key === 'ArrowDown' || event.key === 'PageDown' ? 1
+      : event.key === 'ArrowUp' || event.key === 'PageUp' ? -1 : 0
+    if (!step && event.key !== 'Home') return
+    event.preventDefault()
+    slideTo(event.key === 'Home' ? 0 : index + step)
   }
 
   return (
     <main className="fa-feed">
-      <header className="fa-feed-header">
-        <div className="fa-feed-header-row">
-          <Brand/>
-          <button type="button" className="fa-btn fa-btn-icon fa-feed-menu" aria-pressed={navVisible}
-            aria-label={navVisible ? 'Ocultar navegação' : 'Mostrar navegação'} onClick={onToggleNav}>
-            <Icon name="menu" size={21}/>
-          </button>
-        </div>
-        {offline && <p className="fa-feed-offline" role="status">Sem conexão: mostrando ideias recentes.</p>}
-      </header>
+      {offline && <p className="fa-feed-offline" role="status">Sem conexão. Mostrando ideias recentes.</p>}
       <div ref={viewport} className="fa-feed-viewport" aria-label="Feed de ideias" tabIndex={0} onKeyDown={onFeedKeyDown}>
-        {deck.map(idea => (
+        {deck.map(({ idea, discovery }, position) => (
           <FeedSlide key={idea.id} idea={idea} active={idea.id === activeId}
-            onTap={() => { if (!navVisible) onToggleNav() }} onLike={toggle => like(idea, toggle)}
-            onSave={toggle => save(idea, toggle)} onShare={() => void share(idea)} onThread={() => openThread(idea)}/>
+            discoveryLabel={discovery && (discovery.relatedTopic ? `Descoberta · a partir de ${topicName(discovery.relatedTopic)}` : 'Descoberta')}
+            shareFeedback={message?.shared?.ideaId === idea.id ? message.shared.label : undefined}
+            onLike={toggle => like(idea, toggle)} onSave={toggle => save(idea, toggle)}
+            onShare={() => void share(idea)} onThread={() => openThread(idea)}
+            onRestart={atEnd && position === deck.length - 1 ? () => slideTo(0, 'auto') : undefined}/>
         ))}
-        {!deck.length && <p className="fa-feed-empty">As ideias que você abrir ficam disponíveis aqui quando estiver sem conexão.</p>}
+        {!deck.length && <p className="fa-feed-empty">{offline
+          ? 'As ideias que você abrir ficam disponíveis aqui quando estiver sem conexão.'
+          : 'As ideias estão indisponíveis agora. Atualize o feed para tentar novamente.'}</p>}
       </div>
-      {deck.length > 1 && (
-        <div className="fa-feed-foot">
-          {index < deck.length - 1 ? (
-            <button className="fa-btn fa-btn-ghost" type="button" onClick={() => slideTo(index + 1)}>
-              Próxima ideia <Icon name="seta-baixo" size={17}/>
-            </button>
-          ) : (
-            <button className="fa-btn fa-btn-ghost" type="button" onClick={() => slideTo(0, 'auto')}>Voltar ao início</button>
-          )}
-        </div>
-      )}
-      <div className="fa-feed-toast-region" role="status">
-        {message && <span className="fa-feed-toast"><Icon name="check" size={18}/>{message}</span>}
-      </div>
+      <span className="fa-sr-only" role="status">{message?.text}</span>
       {thread && <Thread initial={thread} onExit={closeThread}/>}
       {shared && <ShareFallback idea={shared} onExit={() => setShared(null)}/>}
     </main>

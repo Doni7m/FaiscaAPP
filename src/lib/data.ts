@@ -1,4 +1,4 @@
-import seed from '../../supabase/seed/ideas.seed.json'
+import seedUrl from '../../supabase/seed/ideas.seed.json?url&no-inline'
 import { supabase } from './supabase'
 
 export const topics = [
@@ -53,7 +53,7 @@ export interface Idea {
 const cacheKey = 'faisca:ideas:v2'
 
 /** Live catalog. Filled once by loadIdeas() before the app renders. */
-export let ideas: Idea[] = seed as Idea[]
+export let ideas: Idea[] = []
 export let ideaById = new Map(ideas.map(idea => [idea.id, idea]))
 export let catalogSource: 'supabase' | 'cache' | 'local' = 'local'
 
@@ -75,23 +75,24 @@ function readCache(): Idea[] | null {
 
 /** Loads ideas from Supabase; falls back to the last copy fetched, then to the bundled seed. */
 export async function loadIdeas(timeoutMs = 4000) {
-  if (!supabase || !navigator.onLine) {
-    const cached = readCache()
-    if (cached) setCatalog(cached, 'cache')
-    return catalogSource
+  if (supabase && navigator.onLine) {
+    try {
+      const { data, error } = await supabase.from('ideas_feed').select('*')
+        .order('thread_key').order('thread_order').abortSignal(AbortSignal.timeout(timeoutMs))
+      if (!error && data?.length) {
+        setCatalog(data as Idea[], 'supabase')
+        try { localStorage.setItem(cacheKey, JSON.stringify(data)) } catch { /* storage full: keep in memory */ }
+        return catalogSource
+      }
+    } catch { /* Try the device's copy before the bundled catalog. */ }
   }
-  try {
-    const query = supabase.from('ideas_feed').select('*').order('thread_key').order('thread_order')
-    const timeout = new Promise<never>((_, reject) => window.setTimeout(() => reject(new Error('timeout')), timeoutMs))
-    const { data, error } = await Promise.race([query, timeout])
-    if (error) throw error
-    if (!data?.length) throw new Error('empty catalog')
-    setCatalog(data as Idea[], 'supabase')
-    try { localStorage.setItem(cacheKey, JSON.stringify(data)) } catch { /* storage full: keep in memory */ }
-  } catch (error) {
-    console.warn('[faisca] catálogo do Supabase indisponível, usando cópia local', error)
-    const cached = readCache()
-    if (cached) setCatalog(cached, 'cache')
+  const cached = readCache()
+  if (cached) {
+    setCatalog(cached, 'cache')
+  } else {
+    const response = await fetch(seedUrl, { signal: AbortSignal.timeout(timeoutMs) })
+    if (!response.ok) throw new Error('Catálogo local indisponível')
+    setCatalog(await response.json() as Idea[], 'local')
   }
   return catalogSource
 }

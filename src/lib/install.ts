@@ -61,9 +61,14 @@ export async function promptInstall() {
   if (!deferred) return false
   const event = deferred
   deferred = null
-  await event.prompt()
-  const { outcome } = await event.userChoice
-  if (outcome === 'accepted') installed = true
-  notify()
-  return true
+  try {
+    await event.prompt()
+    const { outcome } = await event.userChoice
+    if (outcome === 'accepted') installed = true
+    return true
+  } catch {
+    return false
+  } finally {
+    notify()
+  }
 }

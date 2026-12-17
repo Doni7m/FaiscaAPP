@@ -9,15 +9,15 @@ export const supabase = url && key
   : null
 
 export async function signInWithGoogle() {
-  if (!supabase) return false
+  if (!supabase) throw new Error('Login indisponível')
   const { error } = await supabase.auth.signInWithOAuth({
     provider: 'google',
     options: { redirectTo: `${window.location.origin}/entrar` },
   })
   if (error) throw error
-  return true
 }
 
 export async function signOut() {
-  await supabase?.auth.signOut()
+  const result = await supabase?.auth.signOut({ scope: 'local' })
+  if (result?.error) throw result.error
 }

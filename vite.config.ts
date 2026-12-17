@@ -23,6 +23,10 @@ export default defineConfig({
         start_url: '/',
         scope: '/',
         lang: 'pt-BR',
+        shortcuts: [
+          { name: 'Abrir o feed', url: '/feed', icons: [{ src: '/icons/faisca-192.png', sizes: '192x192' }] },
+          { name: 'Abrir a biblioteca', url: '/biblioteca', icons: [{ src: '/icons/faisca-192.png', sizes: '192x192' }] },
+        ],
         icons: [
           { src: '/icons/faisca-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
           { src: '/icons/faisca-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -30,7 +34,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,woff2}', 'icons/faisca-180.png'],
+        globPatterns: ['**/*.{js,css,html,svg,woff2,json}', 'icons/*.png'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         // The app registers the worker itself and prompts after activation.

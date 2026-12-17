@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Brand, Icon, Mark, Wordmark } from '../../components/Icons'
+import { Link, useLocation } from 'react-router-dom'
+import { Brand, Mark, Wordmark } from '../../components/Icons'
 import { Button } from '../../components/Button'
 import { IdeaCard } from '../../components/IdeaCard'
 import { InstallButton } from '../../components/InstallButton'
@@ -20,14 +20,18 @@ export function Splash() {
 }
 
 export function Entry({ onEnter }: { onEnter: () => void }) {
-  const [error, setError] = useState('')
+  const { hash, search } = useLocation()
+  const callbackError = new URLSearchParams(hash.slice(1) || search).has('error')
+  const [error, setError] = useState(callbackError ? 'Não foi possível concluir o login do Google. Tente novamente.' : '')
+  const [connecting, setConnecting] = useState(false)
   async function google() {
     setError('')
+    setConnecting(true)
     try {
-      if (!(await signInWithGoogle())) onEnter()
-    } catch (reason) {
-      console.warn('[faisca] login com Google falhou', reason)
-      setError('Não foi possível abrir o login do Google. Use o acesso de teste por enquanto.')
+      await signInWithGoogle()
+    } catch {
+      setError('Não foi possível abrir o login do Google. Tente novamente.')
+      setConnecting(false)
     }
   }
   const first = ideas.find((idea) => idea.id === 'esto-brevidade-vida') ?? ideas.find((idea) => idea.card_type === 'ideia') ?? ideas[0]
@@ -39,27 +43,28 @@ export function Entry({ onEnter }: { onEnter: () => void }) {
         <InstallButton variant="outline" compact/>
       </header>
       <div className="fa-entry-main">
-        <div className="fa-entry-deck" aria-label="Exemplos do feed">
+        {first && <div className="fa-entry-deck" aria-label="Exemplos do feed">
           <div className="fa-entry-motif" aria-hidden="true"><Mark size={340}/></div>
-          <article className="fa-card fa-entry-rear" aria-label={`${mechanics.source.author} · ${mechanics.source.title}`}>
+          {mechanics && <article className="fa-card fa-entry-rear" aria-label={mechanics.title}>
             <span className="fa-meta">Curiosidade · Mecânica</span>
             <p className="fa-idea">{mechanics.title}</p>
-          </article>
+          </article>}
           <IdeaCard idea={first} compact className="fa-entry-front"/>
-        </div>
+        </div>}
         <div className="fa-entry-copy">
           <h1>Role o feed.<br/>Saia com <em>repertório.</em></h1>
           <p>Ideias de livros, pensadores e curiosidades do dia a dia. Uma por tela, sem anúncios.</p>
           <div className="fa-entry-actions">
-            <Button variant="papel" onClick={() => void google()}><span className="fa-g" aria-hidden="true">G</span>Continuar com Google</Button>
-            <Button variant="outline" onClick={onEnter}><Icon name="email"/>Receber link de acesso por e-mail</Button>
+            {supabase && <Button variant="papel" disabled={connecting} onClick={() => void google()}>
+              <span className="fa-g" aria-hidden="true">G</span>{connecting ? 'Abrindo o Google…' : 'Continuar com Google'}
+            </Button>}
+            <Button variant={supabase ? 'outline' : 'papel'} onClick={onEnter}>Experimentar sem conta</Button>
           </div>
-          {error ? <p className="fa-error" role="alert">{error}</p>
-            : <p className="fa-help">{supabase ? 'O link por e-mail ainda abre o acesso de teste.' : 'Os dois botões abrem o acesso de teste.'}</p>}
+          {error && <p className="fa-error" role="alert">{error}</p>}
         </div>
       </div>
       <footer className="fa-entry-footer">
-        <p>Sem senha guardada. Com o Google, seus temas e preferências ficam salvos na sua conta.</p>
+        <p>{supabase ? 'Com o Google, seus temas e preferências ficam salvos na sua conta.' : 'Suas preferências ficam neste aparelho.'}</p>
         <nav aria-label="Informações"><Link to="/termos">Termos</Link><Link to="/privacidade">Privacidade</Link></nav>
       </footer>
     </main>

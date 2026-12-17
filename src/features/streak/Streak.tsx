@@ -1,5 +1,4 @@
 import { Icon } from '../../components/Icons'
-import { PageHeader } from '../../components/PageHeader'
 import { getWeek, type LocalState } from '../../lib/local'
 
 const dayLabels = { done: 'meta cumprida', today: 'em andamento', past: 'sem meta cumprida', future: 'ainda não começou' }
@@ -8,7 +7,7 @@ export function Streak({ state }: { state: LocalState }) {
   const { days, streak, todayCount } = getWeek(state)
   const goal = state.dailyGoal
   return <main className="fa-page">
-    <PageHeader title="Ofensiva"/>
+    <h1 className="fa-page-title">Ofensiva</h1>
     <div className="fa-progress-panel">
       <div className="fa-streak"><Icon name="ofensiva" size={20}/>{streak} {streak === 1 ? 'dia' : 'dias'} de ofensiva</div>
       <h2>Esta semana</h2>

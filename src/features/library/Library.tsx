@@ -3,7 +3,6 @@ import { Button } from '../../components/Button'
 import { Chip } from '../../components/Chip'
 import { Icon } from '../../components/Icons'
 import { IdeaReading } from '../../components/IdeaCard'
-import { PageHeader } from '../../components/PageHeader'
 import { topics, type Idea } from '../../lib/data'
 
 export function Library({ saved }: { saved: Idea[] }) {
@@ -20,10 +19,10 @@ export function Library({ saved }: { saved: Idea[] }) {
   }
 
   return <main className="fa-page">
-    <PageHeader title="Biblioteca"/>
+    <h1 className="fa-page-title">Biblioteca</h1>
     {saved.length === 0 ? <div className="fa-empty">
       <Icon name="biblioteca" size={36}/>
-      <p>Segure uma ideia no feed para guardá-la aqui.</p>
+      <p>Toque em Guardar no feed para adicionar uma ideia à biblioteca.</p>
     </div> : <>
       <div className="fa-chips" aria-label="Filtrar por tema">
         <Chip pressed={!filter} onClick={() => setFilter(null)}>Todas</Chip>

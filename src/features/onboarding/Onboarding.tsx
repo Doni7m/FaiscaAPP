@@ -1,7 +1,9 @@
 import { useRef, useState } from 'react'
 import { useDrag } from '@use-gesture/react'
+import { Link } from 'react-router-dom'
 import { Brand, Icon, Mark } from '../../components/Icons'
 import { Button } from '../../components/Button'
+import { InstallButton } from '../../components/InstallButton'
 import { topics } from '../../lib/data'
 
 const prompts: Record<string, string> = {
@@ -52,7 +54,7 @@ export function Onboarding({ onAnswer }: { onAnswer: (answers: Record<string, bo
 
   return (
     <main className="fa-setup fa-grain">
-      <header className="fa-entry-header"><Brand/><span className="fa-meta">Seus interesses</span></header>
+      <header className="fa-entry-header"><Brand/><span className="fa-meta">2 de 2 · Seus temas</span></header>
       <section className="fa-onboarding">
         <h1>O que acende sua curiosidade?</h1>
         <div className="fa-onboard-stack">
@@ -96,12 +98,16 @@ export function Ready({ interests, onStart }: { interests: string[]; onStart: ()
         <Mark size={76}/>
         <h1>Seu perfil está pronto.</h1>
         {interests.length > 0 ? <>
-          <p>Você puxa para</p>
+          <p>Seu feed começa pelos temas que você escolheu e traz descobertas ao longo da leitura.</p>
           <ul className="fa-pill-list">{interests.slice(0, 3).map((interest) =>
             <li key={interest} className="fa-tag"><span className="fa-dot"/>{topics.find((topic) => topic.slug === interest)?.name}</li>)}
           </ul>
         </> : <p>Seu feed começa com ideias de vários temas.</p>}
-        <Button onClick={onStart}>Começar a rolar<Icon name="seta-baixo"/></Button>
+        <div className="fa-ready-actions">
+          <Button onClick={onStart}>Abrir meu feed<Icon name="seta-baixo"/></Button>
+          <InstallButton/>
+          <Link to="/perfil" className="fa-btn fa-btn-ghost">Ver meu perfil</Link>
+        </div>
       </section>
     </main>
   )

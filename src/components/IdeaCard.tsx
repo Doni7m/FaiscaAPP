@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type HTMLAttributes } from 'react'
+import { useLayoutEffect, useRef, useState, type HTMLAttributes, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { cardTypeLabel, type Idea, sourceLabel, topicName } from '../lib/data'
 import { Icon } from './Icons'
@@ -9,20 +9,23 @@ type IdeaCardProps = HTMLAttributes<HTMLElement> & {
   /** Only the headline, for decorative previews. */
   compact?: boolean
   onOpenDetail?: () => void
+  discoveryLabel?: string
+  actions?: ReactNode
 }
 
 export function cardTone(idea: Idea) {
   return idea.card_type === 'curiosidade' ? 'dark' : idea.card_type === 'pergunta' ? 'brasa' : 'papel'
 }
 
-export function IdeaCard({ idea, variant, compact, onOpenDetail, className = '', ...props }: IdeaCardProps) {
+export function IdeaCard({ idea, variant, compact, onOpenDetail, discoveryLabel, actions, className = '', ...props }: IdeaCardProps) {
   const [detail, setDetail] = useState(false)
   const tone = variant ?? cardTone(idea)
   const source = sourceLabel(idea)
-  const hasDetail = !compact && Boolean(idea.explanation || idea.example || idea.original_excerpt)
+  const hasDetail = !compact && Boolean(idea.explanation || idea.example || idea.original_excerpt || idea.practice)
   return (
     <article {...props} aria-label={idea.title} className={`fa-card ${tone === 'dark' ? '' : 'fa-card-' + tone} ${className}`}>
       <header className="fa-card-source">
+        {discoveryLabel && <span className="fa-card-discovery"><Icon name="curtir" size={14}/>{discoveryLabel}</span>}
         <span className="fa-meta">{cardTypeLabel(idea)} · {source}</span>
         {idea.reference && !compact && <span className="fa-card-reference">{idea.reference}</span>}
       </header>
@@ -44,6 +47,7 @@ export function IdeaCard({ idea, variant, compact, onOpenDetail, className = '',
           </button>
         )}
       </footer>
+      {actions}
       {detail && <IdeaDetail idea={idea} onExit={() => setDetail(false)}/>}
     </article>
   )

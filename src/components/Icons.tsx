@@ -13,7 +13,7 @@ const drawings = {
   perfil: <><circle cx="11" cy="9" r="4"/><path d="M3.5 21c1.5-4 4.3-6 7.5-6s6 2 7.5 6"/><circle className="ac" cx="19" cy="4.5" r="1.8"/></>,
   voltar: <path d="m14 6-6 6 6 6"/>,
   avancar: <path d="m10 6 6 6-6 6"/>,
-  menu: <path d="M4 6h16M4 12h16M4 18h16"/>,
+  mais: <path d="M5 12h.01m6.99 0h.01m6.99 0h.01" strokeWidth="3"/>,
   check: <path d="m5 12 4 4L19 6"/>,
   'seta-baixo': <path d="M12 4v16m-6-6 6 6 6-6"/>,
 } satisfies Record<string, ReactNode>
