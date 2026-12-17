@@ -59,7 +59,8 @@
 }
 
 .fa-feed-card.fa-card {
-  padding: clamp(var(--space-4), 4vw, var(--space-6));
+  --card-pad: clamp(var(--space-4), 4vw, var(--space-6));
+  padding: var(--card-pad);
   gap: var(--space-4);
 }
 
@@ -92,7 +93,8 @@
 
 .fa-feed-actions {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   gap: var(--space-1);
   padding-top: var(--space-2);
   border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
@@ -351,3 +353,8 @@
 
 .fa-card-papel .fa-card-discovery { color: #a4350d; }
 .fa-card-brasa .fa-card-discovery { color: var(--on-brasa); }
+
+/* Em telas baixas a imagem sai do card para o texto caber; ela continua na leitura completa. */
+@media (max-height: 720px) {
+  .fa-feed-card .fa-card-image { display: none; }
+}

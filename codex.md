@@ -60,10 +60,21 @@ A porta 5174 costuma estar ocupada por outro Vite do dono do projeto. Não pare 
 
 ### Conteúdo
 
-- São **354 cards em 118 fios**, com 3 cards por fio, 18 temas e 327 fontes.
+- São **372 cards em 124 fios**, com 3 cards por fio, 18 temas e 343 fontes.
+- **191 cards têm imagem.** As imagens são arquivos livres do Wikimedia Commons (domínio público ou CC), reduzidos para no máximo 800 px em WebP e servidos pelo próprio app em `public/cards/<id>.webp`. O Wikimedia limita o uso direto dos arquivos por outros sites (erro 429), por isso as imagens ficam no Faísca.
+  - O campo opcional `image` do card fica entre `source` e `status`: `{url, alt, credit, license, page, width, height}`. O `alt` também é a legenda; `page` aponta para o arquivo no Commons.
+  - Migração `20261217190000_idea_images.sql`: coluna `ideas.image` (jsonb) e `ideas_feed` com `image` no fim. Já aplicada em produção.
+  - No feed, a imagem aparece como faixa no topo do card e some em telas com menos de 720 px de altura. Na leitura completa, aparece inteira, com legenda, crédito, licença e link para o Commons.
+  - As imagens ficam fora do pré-cache do PWA; o service worker guarda as já vistas (`faisca-card-images`).
+- **Narração "Ouvir"** (`src/lib/speech.ts`): usa a voz do próprio aparelho (`speechSynthesis`), sem servidor e sem cookies, e funciona offline se o sistema tiver uma voz em português.
+  - No feed, o botão Ouvir lê o tipo, o título, o resumo e a prática. A narração para quando o card sai da tela.
+  - Na leitura completa, o botão "Ouvir a leitura" lê a lição inteira. Fechar a leitura para a narração.
+  - O botão só aparece se o navegador tiver `speechSynthesis`. O texto é lido em trechos de até cerca de 220 caracteres, porque alguns navegadores cortam falas longas.
 - O seed local, o `supabase/seed.sql` e o banco de produção estão iguais (commit `63aab5a`).
 
 ## Como criar novos cards
+
+> **Pausa:** o dono do projeto pediu para parar de criar cards depois do lote 18. Só crie novos cards se ele pedir de novo.
 
 O dono do projeto quer cards que ensinem de verdade e deem ideias úteis: inteligentes, bonitos, chamativos e completos. Ele gostou do padrão atual. Mantenha ou supere esse padrão; quantidade não substitui qualidade.
 
@@ -134,7 +145,7 @@ Os campos vêm exatamente nesta ordem:
    Para gerar só o SQL, use `npm run db:seed-sql`. O SQL faz upsert, então pode ser reaplicado sem problema.
 3. Rode `npm run build` e, se o dono pedir, faça o commit e o push. O push publica o site.
 
-## Assuntos já pesquisados para o próximo lote
+## Assuntos já pesquisados (usados no lote 18)
 
 As fontes abaixo foram conferidas, mas os cards ainda não foram escritos.
 

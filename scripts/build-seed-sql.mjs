@@ -14,6 +14,7 @@ const topics = [
 const ideas = JSON.parse(readFileSync(new URL('../supabase/seed/ideas.seed.json', import.meta.url), 'utf8'))
 const q = value => value === null || value === undefined ? 'null'
   : typeof value === 'number' || typeof value === 'boolean' ? String(value)
+  : typeof value === 'object' ? `'${JSON.stringify(value).replaceAll("'", "''")}'::jsonb`
   : `'${String(value).replaceAll("'", "''")}'`
 
 const out = ['-- Gerado por scripts/build-seed-sql.mjs. Não edite à mão.', 'begin;', '']
@@ -30,13 +31,13 @@ out.push('on conflict (title, author) do update set kind = excluded.kind, url = 
 
 for (const idea of ideas) {
   const s = idea.source
-  out.push(`insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status)
-select ${[idea.id, null, idea.card_type, idea.title, idea.body, idea.practice, idea.explanation, idea.example, idea.question, idea.original_excerpt, idea.reference, idea.thread_key, idea.thread_order, idea.status].map((v, i) => i === 1 ? 's.id' : q(v)).join(', ')}
+  out.push(`insert into public.ideas (id, source_id, card_type, title, body, practice, explanation, example, question, original_excerpt, reference, thread_key, thread_order, status, image)
+select ${[idea.id, null, idea.card_type, idea.title, idea.body, idea.practice, idea.explanation, idea.example, idea.question, idea.original_excerpt, idea.reference, idea.thread_key, idea.thread_order, idea.status, idea.image ?? null].map((v, i) => i === 1 ? 's.id' : q(v)).join(', ')}
 from public.sources s where s.title = ${q(s.title)} and s.author is not distinct from ${q(s.author)}
 on conflict (id) do update set source_id = excluded.source_id, card_type = excluded.card_type, title = excluded.title, body = excluded.body,
   practice = excluded.practice, explanation = excluded.explanation, example = excluded.example, question = excluded.question,
   original_excerpt = excluded.original_excerpt, reference = excluded.reference, thread_key = excluded.thread_key,
-  thread_order = excluded.thread_order, status = excluded.status, updated_at = now();`)
+  thread_order = excluded.thread_order, status = excluded.status, image = excluded.image, updated_at = now();`)
 }
 out.push('')
 

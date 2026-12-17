@@ -16,6 +16,9 @@ KEYS = ["id", "card_type", "title", "body", "practice", "explanation", "example"
 TOPICS = {"filosofia", "estoicismo", "psicologia", "historia", "ciencia", "mecanica", "carros-e-motores",
           "dinheiro", "negocios", "comunicacao", "habitos", "fe-e-espiritualidade", "saude-do-corpo",
           "natureza", "tecnologia", "arte", "linguas", "curiosidades-do-dia-a-dia"}
+KEYS_WITH_IMAGE = KEYS[:-1] + ["image", "status"]
+IMAGE_PREFIX = "/cards/"
+FREE_LICENSES = ("Domínio público", "CC0", "CC BY")
 KINDS = {"artigo", "livro", "guia", "documento", "relatorio", "enciclopedia", "carta", "dicionario", "ensaio", "poema"}
 
 batch = json.load(open(sys.argv[1], encoding="utf8"))
@@ -24,7 +27,15 @@ ids = {i["id"] for i in seed}
 threads = {i["thread_key"] for i in seed}
 problems = []
 for i in batch:
-    if list(i) != KEYS: problems.append((i.get("id"), "campos fora da ordem ou faltando", list(i)))
+    if list(i) not in (KEYS, KEYS_WITH_IMAGE): problems.append((i.get("id"), "campos fora da ordem ou faltando", list(i)))
+    img = i.get("image")
+    if img is not None:
+        if set(img) - {"url", "alt", "credit", "license", "page", "width", "height"}: problems.append((i["id"], "imagem com campos extras"))
+        if img.get("url") != f"{IMAGE_PREFIX}{i['id']}.webp": problems.append((i["id"], "imagem deve ser /cards/<id>.webp"))
+        elif not os.path.exists(os.path.join(ROOT, "public", "cards", f"{i['id']}.webp")): problems.append((i["id"], "arquivo da imagem não existe em public/cards"))
+        if not str(img.get("page", "")).startswith("https://commons.wikimedia.org/wiki/File:"): problems.append((i["id"], "imagem sem página no Commons"))
+        if not str(img.get("license", "")).startswith(FREE_LICENSES): problems.append((i["id"], "licença da imagem", img.get("license")))
+        if not img.get("alt") or not img.get("credit"): problems.append((i["id"], "imagem sem descrição ou crédito"))
     if i["id"] in ids: problems.append((i["id"], "id repetido"))
     if i["thread_key"] in threads: problems.append((i["id"], "fio já existe", i["thread_key"]))
     if i["card_type"] not in ("ideia", "curiosidade", "pergunta"): problems.append((i["id"], "tipo"))

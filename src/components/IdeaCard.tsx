@@ -1,6 +1,7 @@
-import { useLayoutEffect, useRef, useState, type HTMLAttributes, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type HTMLAttributes, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
-import { cardTypeLabel, type Idea, sourceLabel, topicName } from '../lib/data'
+import { cardTypeLabel, type Idea, type IdeaImage, sourceLabel, topicName } from '../lib/data'
+import { isSpeaking, readingNarration, speechSupported, stopSpeaking, toggleSpeaking, useSpeaking } from '../lib/speech'
 import { Icon } from './Icons'
 
 type IdeaCardProps = HTMLAttributes<HTMLElement> & {
@@ -24,6 +25,13 @@ export function IdeaCard({ idea, variant, compact, onOpenDetail, discoveryLabel,
   const hasDetail = !compact && Boolean(idea.explanation || idea.example || idea.original_excerpt || idea.practice)
   return (
     <article {...props} aria-label={idea.title} className={`fa-card ${tone === 'dark' ? '' : 'fa-card-' + tone} ${className}`}>
+      {idea.image && !compact && (
+        <figure className="fa-card-image">
+          <img src={idea.image.url} alt="" width={idea.image.width} height={idea.image.height}
+            loading="lazy" decoding="async" draggable={false}/>
+          <figcaption>{imageCredit(idea.image)}</figcaption>
+        </figure>
+      )}
       <header className="fa-card-source">
         {discoveryLabel && <span className="fa-card-discovery"><Icon name="curtir" size={14}/>{discoveryLabel}</span>}
         <span className="fa-meta">{cardTypeLabel(idea)} · {source}</span>
@@ -53,13 +61,39 @@ export function IdeaCard({ idea, variant, compact, onOpenDetail, discoveryLabel,
   )
 }
 
+function imageCredit(image: IdeaImage) {
+  return `${image.credit} · ${image.license}`
+}
+
 /** The full lesson: explanation, example, original text, practice and a question. */
 export function IdeaReading({ idea, heading: Heading = 'h2' }: { idea: Idea; heading?: 'h1' | 'h2' }) {
   const paragraphs = (idea.explanation ?? '').split(/\n{2,}/).filter(Boolean)
+  const speechKey = `leitura:${idea.id}`
+  const speaking = useSpeaking() === speechKey
+  // Closing the reading (or moving to another idea) silences it.
+  useEffect(() => () => { if (isSpeaking(speechKey)) stopSpeaking() }, [speechKey])
   return (
     <div className="fa-reading">
       <p className="fa-meta">{cardTypeLabel(idea)} · {idea.topics.map(topicName).join(' · ')}</p>
       <Heading className="fa-reading-title">{idea.title}</Heading>
+      {speechSupported && (
+        <button type="button" className={`fa-btn fa-btn-sm fa-reading-listen ${speaking ? 'is-brasa' : 'fa-btn-outline'}`}
+          aria-pressed={speaking} onClick={() => toggleSpeaking(speechKey, readingNarration(idea))}>
+          <Icon name="ouvir" size={18}/>{speaking ? 'Parar narração' : 'Ouvir a leitura'}
+        </button>
+      )}
+      {idea.image && (
+        <figure className="fa-reading-image">
+          <img src={idea.image.url} alt={idea.image.alt} width={idea.image.width} height={idea.image.height}
+            loading="lazy" decoding="async"/>
+          <figcaption>
+            <span>{idea.image.alt}</span>
+            <a className="fa-meta" href={idea.image.page} target="_blank" rel="noreferrer">
+              Imagem: {imageCredit(idea.image)} · Wikimedia Commons
+            </a>
+          </figcaption>
+        </figure>
+      )}
       <p className="fa-reading-lede">{idea.body}</p>
       {paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
       {idea.original_excerpt && (

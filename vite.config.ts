@@ -37,6 +37,16 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,woff2,json}', 'icons/*.png'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
+        // Card images (public/cards) stay out of the precache; keep the ones already seen for offline reading.
+        runtimeCaching: [{
+          urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/cards/'),
+          handler: 'CacheFirst',
+          options: {
+            cacheName: 'faisca-card-images',
+            expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 60 },
+            cacheableResponse: { statuses: [0, 200] },
+          },
+        }],
         // The app registers the worker itself and prompts after activation.
         clientsClaim: true,
         skipWaiting: true,

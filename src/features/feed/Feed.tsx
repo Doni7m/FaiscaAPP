@@ -13,6 +13,7 @@ import {
 } from '../../lib/local'
 import { recommend, type Recommendation } from '../../lib/recommendations'
 import { sharedIdeaUrl } from '../../lib/share'
+import { cardNarration, isSpeaking, speechSupported, stopSpeaking, toggleSpeaking, useSpeaking } from '../../lib/speech'
 import '../../styles/feed.css'
 
 interface FeedProps {
@@ -89,6 +90,14 @@ function FeedSlide({ idea, discoveryLabel, active, shareFeedback, onLike, onSave
     element.inert = !active
   }, [active])
 
+  // The voice follows the card on screen: leaving the card stops it.
+  const speechKey = `card:${idea.id}`
+  const speaking = useSpeaking() === speechKey
+  useEffect(() => {
+    if (!active && isSpeaking(speechKey)) stopSpeaking()
+  }, [active, speechKey])
+  useEffect(() => () => { if (isSpeaking(speechKey)) stopSpeaking() }, [speechKey])
+
   useDrag(({ last, swipe: [swipeX], movement: [x], canceled }) => {
     if (!canceled && last && (swipeX === -1 || x < -45) && threaded && active) onThread()
   }, { target: cardGesture, axis: 'x', filterTaps: true, pointer: { capture: false } })
@@ -152,6 +161,11 @@ function FeedSlide({ idea, discoveryLabel, active, shareFeedback, onLike, onSave
             <button type="button" className="fa-feed-action" aria-pressed={isSaved} onClick={() => onSave(true)}>
               <Icon name="biblioteca" size={19}/>Guardar
             </button>
+            {speechSupported && <button type="button" className="fa-feed-action" aria-pressed={speaking}
+              aria-label={speaking ? 'Parar narração' : 'Ouvir a ideia'}
+              onClick={() => toggleSpeaking(speechKey, cardNarration(idea))}>
+              <Icon name="ouvir" size={19}/>{speaking ? 'Parar' : 'Ouvir'}
+            </button>}
             <button type="button" className="fa-feed-action" aria-label="Mais opções" aria-haspopup="dialog" onClick={() => options.current?.showModal()}>
               <Icon name={shareFeedback ? 'check' : 'mais'} size={19}/><span>{shareFeedback ?? 'Mais'}</span>
             </button>

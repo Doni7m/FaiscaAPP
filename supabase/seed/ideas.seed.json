@@ -23,6 +23,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/1656"
     },
+    "image": {
+      "url": "/cards/filo-vida-examinada.webp",
+      "alt": "Busto de Sócrates, cópia romana de uma escultura grega, no Museu do Louvre.",
+      "credit": "Cópia romana de Lisipo",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+      "width": 800,
+      "height": 1067
+    },
     "status": "rascunho"
   },
   {
@@ -47,6 +56,15 @@
       "author": "Platão",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/1497"
+    },
+    "image": {
+      "url": "/cards/filo-caverna.webp",
+      "alt": "Gravura de 1604 de Jan Saenredam que ilustra a alegoria da caverna de Platão.",
+      "credit": "Jan Saenredam, segundo Cornelis van Haarlem",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+      "width": 800,
+      "height": 583
     },
     "status": "rascunho"
   },
@@ -73,6 +91,15 @@
       "author": "Aristóteles",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/8438"
+    },
+    "image": {
+      "url": "/cards/filo-virtude-habito.webp",
+      "alt": "Busto de Aristóteles, cópia romana de um original grego atribuído a Lisipo.",
+      "credit": "Segundo Lisipo",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+      "width": 800,
+      "height": 1071
     },
     "status": "rascunho"
   },
@@ -101,6 +128,15 @@
       "public_domain": true,
       "url": "https://classics.mit.edu/Epictetus/epicench.html"
     },
+    "image": {
+      "url": "/cards/esto-dicotomia-controle.webp",
+      "alt": "Frontispício de uma edição de Oxford do Manual de Epicteto.",
+      "credit": "William Sonmans / Michael Burghers",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg",
+      "width": 800,
+      "height": 1174
+    },
     "status": "rascunho"
   },
   {
@@ -128,6 +164,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/2680"
     },
+    "image": {
+      "url": "/cards/esto-manha-marco-aurelio.webp",
+      "alt": "Busto em mármore do imperador Marco Aurélio.",
+      "credit": "Daniel Martin",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg",
+      "width": 800,
+      "height": 1067
+    },
     "status": "rascunho"
   },
   {
@@ -154,6 +199,15 @@
       "author": "Sêneca",
       "public_domain": true,
       "url": "https://www.thelatinlibrary.com/sen/sen.brevita.shtml"
+    },
+    "image": {
+      "url": "/cards/esto-brevidade-vida.webp",
+      "alt": "Herma dupla com Sócrates e Sêneca, nas Coleções de Antiguidades de Berlim.",
+      "credit": "Calidius",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg",
+      "width": 800,
+      "height": 987
     },
     "status": "rascunho"
   },
@@ -259,6 +313,15 @@
       "public_domain": false,
       "url": "https://www.britannica.com/biography/Johannes-Gutenberg"
     },
+    "image": {
+      "url": "/cards/hist-gutenberg.webp",
+      "alt": "Réplica de uma prensa de tipos móveis no estilo de Gutenberg.",
+      "credit": "International Printing Museum",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
+      "width": 800,
+      "height": 1067
+    },
     "status": "rascunho"
   },
   {
@@ -285,6 +348,15 @@
       "author": null,
       "public_domain": false,
       "url": "https://www.britannica.com/event/Black-Death"
+    },
+    "image": {
+      "url": "/cards/hist-peste-salarios.webp",
+      "alt": "Mapa da propagação da peste negra pela Europa entre 1346 e 1353.",
+      "credit": "Flappiefh",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:1346-1353_spread_of_the_Black_Death_in_Europe_map.svg",
+      "width": 800,
+      "height": 698
     },
     "status": "rascunho"
   },
@@ -313,6 +385,15 @@
       "public_domain": true,
       "url": "https://www.loc.gov/item/today-in-history/november-18/"
     },
+    "image": {
+      "url": "/cards/hist-fusos-ferrovias.webp",
+      "alt": "O relógio da Corn Exchange de Bristol, com dois ponteiros de minutos: a hora local e a hora de Londres.",
+      "credit": "Rodw",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Exchangeclock.JPG",
+      "width": 800,
+      "height": 597
+    },
     "status": "rascunho"
   },
   {
@@ -340,6 +421,15 @@
       "public_domain": false,
       "url": "https://qualitysafety.bmj.com/content/13/3/233"
     },
+    "image": {
+      "url": "/cards/cien-semmelweis.webp",
+      "alt": "Ignaz Semmelweis, em gravura de 1860.",
+      "credit": "József Borsos / Albert Doctor",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg",
+      "width": 800,
+      "height": 831
+    },
     "status": "rascunho"
   },
   {
@@ -365,6 +455,15 @@
       "author": "American Physical Society",
       "public_domain": false,
       "url": "https://www.aps.org/archives/publications/apsnews/200606/history.cfm"
+    },
+    "image": {
+      "url": "/cards/cien-eratostenes.webp",
+      "alt": "Retrato imaginário de Eratóstenes.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Eratosthenes.png",
+      "width": 278,
+      "height": 275
     },
     "status": "rascunho"
   },
@@ -393,6 +492,15 @@
       "public_domain": false,
       "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/"
     },
+    "image": {
+      "url": "/cards/cien-penicilina.webp",
+      "alt": "Alexander Fleming em seu laboratório, em 1943.",
+      "credit": "Ministério da Informação do Reino Unido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg",
+      "width": 800,
+      "height": 1136
+    },
     "status": "rascunho"
   },
   {
@@ -419,6 +527,15 @@
       "author": "OpenStax",
       "public_domain": false,
       "url": "https://openstax.org/books/college-physics-2e/pages/9-introduction-to-statics-and-torque"
+    },
+    "image": {
+      "url": "/cards/mec-alavanca.webp",
+      "alt": "Exemplo de alavanca: uma barra apoiada num ponto levanta um peso grande com pouca força.",
+      "credit": "CR",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Palanca-ejemplo.jpg",
+      "width": 800,
+      "height": 359
     },
     "status": "rascunho"
   },
@@ -498,6 +615,15 @@
       "author": "Departamento de Energia dos EUA",
       "public_domain": true,
       "url": "https://afdc.energy.gov/vehicles/how-do-gasoline-cars-work"
+    },
+    "image": {
+      "url": "/cards/car-quatro-tempos.webp",
+      "alt": "Animação de um motor de quatro tempos: admissão, compressão, explosão e escape.",
+      "credit": "Zephyris",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:4StrokeEngine_Ortho_3D_Small.gif",
+      "width": 225,
+      "height": 300
     },
     "status": "rascunho"
   },
@@ -656,6 +782,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/3300"
     },
+    "image": {
+      "url": "/cards/neg-alfinetes.webp",
+      "alt": "Adam Smith, no chamado retrato Muir.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg",
+      "width": 800,
+      "height": 975
+    },
     "status": "rascunho"
   },
   {
@@ -681,6 +816,15 @@
       "author": "David Ricardo",
       "public_domain": true,
       "url": "https://www.econlib.org/library/Ricardo/ricP.html"
+    },
+    "image": {
+      "url": "/cards/neg-vantagem-comparativa.webp",
+      "alt": "David Ricardo, retratado por Thomas Phillips.",
+      "credit": "Thomas Phillips",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg",
+      "width": 620,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -709,6 +853,15 @@
       "public_domain": true,
       "url": "https://www.econlib.org/library/Bastiat/basEss.html"
     },
+    "image": {
+      "url": "/cards/neg-janela-quebrada.webp",
+      "alt": "Frédéric Bastiat, em litografia do século XIX.",
+      "credit": "Émile Desmaisons e Auguste-Hilaire Léveillé",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Bastiat.jpg",
+      "width": 786,
+      "height": 983
+    },
     "status": "rascunho"
   },
   {
@@ -736,6 +889,15 @@
       "public_domain": true,
       "url": "https://classics.mit.edu/Aristotle/rhetoric.html"
     },
+    "image": {
+      "url": "/cards/com-ethos-pathos-logos.webp",
+      "alt": "Cícero denuncia Catilina no Senado romano, afresco de Cesare Maccari.",
+      "credit": "Cesare Maccari",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "width": 800,
+      "height": 521
+    },
     "status": "rascunho"
   },
   {
@@ -761,6 +923,15 @@
       "author": "Carl Rogers e F. J. Roethlisberger",
       "public_domain": false,
       "url": "https://hbr.org/1991/11/barriers-and-gateways-to-communication"
+    },
+    "image": {
+      "url": "/cards/com-rogers-parafrasear.webp",
+      "alt": "O psicólogo Carl Rogers.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Carl_R._Rogers_(Becoming_partners_marriage_and_its_alternatives,_1972).jpg",
+      "width": 800,
+      "height": 1125
     },
     "status": "rascunho"
   },
@@ -894,6 +1065,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/3296"
     },
+    "image": {
+      "url": "/cards/fe-agostinho-inquieto.webp",
+      "alt": "Santo Agostinho, pintado por Philippe de Champaigne no século XVII.",
+      "credit": "Philippe de Champaigne",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+      "width": 800,
+      "height": 1021
+    },
     "status": "rascunho"
   },
   {
@@ -920,6 +1100,15 @@
       "author": "Blaise Pascal",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/18269"
+    },
+    "image": {
+      "url": "/cards/fe-pascal-quarto.webp",
+      "alt": "Blaise Pascal, em retrato de cerca de 1690.",
+      "credit": "Autor desconhecido, segundo François Quesnel",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles,_circa_1690.JPG",
+      "width": 800,
+      "height": 953
     },
     "status": "rascunho"
   },
@@ -1054,6 +1243,15 @@
       "public_domain": true,
       "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
     },
+    "image": {
+      "url": "/cards/nat-oxigenio-oceano.webp",
+      "alt": "Fitoplâncton visto ao microscópio: algas minúsculas que produzem boa parte do oxigênio do planeta.",
+      "credit": "Universidade de Rhode Island",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Mixed_phytoplankton_community_2.png",
+      "width": 800,
+      "height": 600
+    },
     "status": "rascunho"
   },
   {
@@ -1079,6 +1277,15 @@
       "author": "IPBES",
       "public_domain": false,
       "url": "https://www.ipbes.net/assessment-reports/pollinators"
+    },
+    "image": {
+      "url": "/cards/nat-polinizadores.webp",
+      "alt": "Esquema da polinização: o pólen passa da antera de uma flor para o estigma de outra.",
+      "credit": "YJaredY",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pollination_Diagram.svg",
+      "width": 800,
+      "height": 391
     },
     "status": "rascunho"
   },
@@ -1106,6 +1313,15 @@
       "author": "Departamento de Agricultura dos EUA",
       "public_domain": true,
       "url": "https://www.fs.usda.gov/visit/fall-colors/science-of-fall-colors"
+    },
+    "image": {
+      "url": "/cards/nat-cores-outono.webp",
+      "alt": "Folhas de bordo japonês mudando de cor no outono.",
+      "credit": "松岡明芳",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Momiji_%E7%B4%85%E8%91%89%E3%81%99%E3%82%8B%E3%83%A4%E3%83%9E%E3%83%A2%E3%83%9F%E3%82%B8_B221212.JPG",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -1159,6 +1375,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.12942/lrr-2003-1"
     },
+    "image": {
+      "url": "/cards/tec-gps-relatividade.webp",
+      "alt": "Ilustração de um satélite GPS da geração Block III em órbita.",
+      "credit": "Força Aérea dos EUA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+      "width": 800,
+      "height": 800
+    },
     "status": "rascunho"
   },
   {
@@ -1184,6 +1409,15 @@
       "author": "Whitfield Diffie e Martin Hellman",
       "public_domain": false,
       "url": "https://doi.org/10.1109/TIT.1976.1055638"
+    },
+    "image": {
+      "url": "/cards/tec-chave-publica.webp",
+      "alt": "Esquema da criptografia de chave pública: uma chave fecha, só a outra abre.",
+      "credit": "KohanX",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Public-key-crypto-1.svg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -1212,6 +1446,15 @@
       "public_domain": false,
       "url": "https://www.metmuseum.org/toah/hd/lipe/hd_lipe.htm"
     },
+    "image": {
+      "url": "/cards/arte-perspectiva.webp",
+      "alt": "A Trindade, de Masaccio (c. 1425): uma das primeiras pinturas com perspectiva geométrica.",
+      "credit": "Masaccio",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Masaccio,_trinit%C3%A0.jpg",
+      "width": 800,
+      "height": 1613
+    },
     "status": "rascunho"
   },
   {
@@ -1239,6 +1482,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US2252A/en"
     },
+    "image": {
+      "url": "/cards/arte-tubo-tinta.webp",
+      "alt": "Impressão, nascer do sol, de Claude Monet (1872), o quadro que deu nome ao impressionismo.",
+      "credit": "Claude Monet",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+      "width": 800,
+      "height": 621
+    },
     "status": "rascunho"
   },
   {
@@ -1265,6 +1517,15 @@
       "author": "Vincent van Gogh",
       "public_domain": true,
       "url": "https://vangoghletters.org/"
+    },
+    "image": {
+      "url": "/cards/arte-van-gogh-voz.webp",
+      "alt": "Autorretrato de Vincent van Gogh (1887).",
+      "credit": "Vincent van Gogh",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+      "width": 800,
+      "height": 1011
     },
     "status": "rascunho"
   },
@@ -1319,6 +1580,15 @@
       "public_domain": true,
       "url": "https://psychclassics.yorku.ca/Ebbinghaus/index.htm"
     },
+    "image": {
+      "url": "/cards/lin-curva-esquecimento.webp",
+      "alt": "O psicólogo Hermann Ebbinghaus.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg",
+      "width": 775,
+      "height": 1024
+    },
     "status": "rascunho"
   },
   {
@@ -1372,6 +1642,15 @@
       "public_domain": true,
       "url": "https://www.usgs.gov/special-topics/water-science-school/science/ice-snow-and-glaciers-and-water-cycle"
     },
+    "image": {
+      "url": "/cards/dia-gelo-flutua.webp",
+      "alt": "Iceberg no Ártico com a parte submersa exposta: a maior parte do gelo fica abaixo da água.",
+      "credit": "AWeith",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg",
+      "width": 800,
+      "height": 450
+    },
     "status": "rascunho"
   },
   {
@@ -1397,6 +1676,15 @@
       "author": "Biblioteca do Congresso dos EUA",
       "public_domain": true,
       "url": "https://www.loc.gov/everyday-mysteries/chemistry/item/why-does-chopping-an-onion-make-you-cry/"
+    },
+    "image": {
+      "url": "/cards/dia-cebola-choro.webp",
+      "alt": "Cebolas de vários tipos.",
+      "credit": "Colin",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -1424,6 +1712,15 @@
       "author": "FDA",
       "public_domain": true,
       "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation"
+    },
+    "image": {
+      "url": "/cards/dia-micro-ondas.webp",
+      "alt": "Um forno de micro-ondas doméstico.",
+      "credit": "Mrbeastmodeallday",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -1531,6 +1828,15 @@
       "public_domain": false,
       "url": "https://www.jameslindlibrary.org/lind-j-1753/"
     },
+    "image": {
+      "url": "/cards/hist-lind-escorbuto.webp",
+      "alt": "O médico escocês James Lind, retratado por George Chalmers.",
+      "credit": "George Chalmers",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:James_Lind_by_Chalmers.jpg",
+      "width": 468,
+      "height": 551
+    },
     "status": "rascunho"
   },
   {
@@ -1557,6 +1863,15 @@
       "author": "John Snow",
       "public_domain": true,
       "url": "https://archive.org/details/b28985266"
+    },
+    "image": {
+      "url": "/cards/hist-john-snow-bomba.webp",
+      "alt": "O médico John Snow.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Snow.jpg",
+      "width": 800,
+      "height": 1176
     },
     "status": "rascunho"
   },
@@ -1585,6 +1900,15 @@
       "public_domain": false,
       "url": "https://volcano.si.edu/volcano.cfm?vn=264040"
     },
+    "image": {
+      "url": "/cards/hist-ano-sem-verao.webp",
+      "alt": "Mapa da anomalia de temperatura do verão de 1816 na Europa, o “ano sem verão”.",
+      "credit": "Giorgiogp2",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:1816_summer.png",
+      "width": 800,
+      "height": 636
+    },
     "status": "rascunho"
   },
   {
@@ -1612,6 +1936,15 @@
       "public_domain": true,
       "url": "https://spaceplace.nasa.gov/blue-sky/"
     },
+    "image": {
+      "url": "/cards/cien-ceu-azul.webp",
+      "alt": "Nuvens douradas contra o céu azul.",
+      "credit": "Goose Green Photography",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_clouds_against_a_blue_sky.jpg",
+      "width": 800,
+      "height": 530
+    },
     "status": "rascunho"
   },
   {
@@ -1637,6 +1970,15 @@
       "author": "NASA",
       "public_domain": true,
       "url": "https://spaceplace.nasa.gov/blue-sky/"
+    },
+    "image": {
+      "url": "/cards/cien-por-do-sol.webp",
+      "alt": "Sequência de um pôr do sol no deserto de Mojave, nos Estados Unidos.",
+      "credit": "Jessie Eastland",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg",
+      "width": 800,
+      "height": 478
     },
     "status": "rascunho"
   },
@@ -1691,6 +2033,15 @@
       "author": "Denis Diderot",
       "public_domain": true,
       "url": "https://fr.wikisource.org/wiki/Regrets_sur_ma_vieille_robe_de_chambre"
+    },
+    "image": {
+      "url": "/cards/din-efeito-diderot.webp",
+      "alt": "Denis Diderot, retratado por Louis-Michel van Loo em 1767, vestindo um roupão.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Denis_Diderot_by_Louis-Michel_van_Loo.jpg",
+      "width": 800,
+      "height": 998
     },
     "status": "rascunho"
   },
@@ -1771,6 +2122,15 @@
       "author": "Denso Wave",
       "public_domain": false,
       "url": "https://www.qrcode.com/en/history/"
+    },
+    "image": {
+      "url": "/cards/tec-qr-code-go.webp",
+      "alt": "Um QR Code, cujos quadrados de canto ajudam a câmera a se orientar.",
+      "credit": "Brdall",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:QR_code_for_mobile_English_Wikipedia.svg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -2013,6 +2373,15 @@
       "public_domain": false,
       "url": "https://www.viktorfrankl.org/"
     },
+    "image": {
+      "url": "/cards/fe-frankl-sentido.webp",
+      "alt": "O psiquiatra Viktor Frankl.",
+      "credit": "Prof. Dr. Franz Vesely",
+      "license": "CC BY-SA 3.0 de",
+      "page": "https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg",
+      "width": 800,
+      "height": 880
+    },
     "status": "rascunho"
   },
   {
@@ -2067,6 +2436,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/50040"
     },
+    "image": {
+      "url": "/cards/fe-ora-et-labora.webp",
+      "alt": "São Bento, em painel de Hans Memling.",
+      "credit": "Hans Memling",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Memling,_Trittico_di_Benedetto_Portinari,_San_Benedetto.jpg",
+      "width": 725,
+      "height": 1013
+    },
     "status": "rascunho"
   },
   {
@@ -2092,6 +2470,15 @@
       "author": "Museu do Louvre",
       "public_domain": false,
       "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370"
+    },
+    "image": {
+      "url": "/cards/arte-mona-lisa-roubo.webp",
+      "alt": "A Mona Lisa, de Leonardo da Vinci.",
+      "credit": "Leonardo da Vinci",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "width": 800,
+      "height": 1193
     },
     "status": "rascunho"
   },
@@ -2120,6 +2507,15 @@
       "public_domain": false,
       "url": "https://www.webexhibits.org/pigments/indiv/overview/ultramarine.html"
     },
+    "image": {
+      "url": "/cards/arte-azul-ultramarino.webp",
+      "alt": "Pigmento azul ultramarino em pó.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Ultramarinepigment.jpg",
+      "width": 640,
+      "height": 480
+    },
     "status": "rascunho"
   },
   {
@@ -2145,6 +2541,15 @@
       "author": "Michelangelo Buonarroti",
       "public_domain": true,
       "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"
+    },
+    "image": {
+      "url": "/cards/arte-michelangelo-teto.webp",
+      "alt": "O teto da Capela Sistina, pintado por Michelangelo entre 1508 e 1512.",
+      "credit": "Antoine Taveneaux",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling_02_(brightened).jpg",
+      "width": 800,
+      "height": 1208
     },
     "status": "rascunho"
   },
@@ -2252,6 +2657,15 @@
       "public_domain": true,
       "url": "https://www.grc.nasa.gov/www/k-12/airplane/wrong1.html"
     },
+    "image": {
+      "url": "/cards/mec-asa-aviao.webp",
+      "alt": "Exemplos de perfis de asa (aerofólios).",
+      "credit": "Olivier Cleynen",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Examples_of_Airfoils.svg",
+      "width": 800,
+      "height": 906
+    },
     "status": "rascunho"
   },
   {
@@ -2305,6 +2719,15 @@
       "public_domain": false,
       "url": "https://www.gov.br/inmetro/pt-br"
     },
+    "image": {
+      "url": "/cards/car-sulcos-pneu.webp",
+      "alt": "Esquema da aquaplanagem: uma camada de água separa o pneu do asfalto.",
+      "credit": "Victovoi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hydroplaning.svg",
+      "width": 800,
+      "height": 693
+    },
     "status": "rascunho"
   },
   {
@@ -2331,6 +2754,15 @@
       "author": "FDA",
       "public_domain": true,
       "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    },
+    "image": {
+      "url": "/cards/sau-cafeina-meia-vida.webp",
+      "alt": "Fórmula estrutural da molécula de cafeína.",
+      "credit": "Vaccinationist",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg",
+      "width": 800,
+      "height": 778
     },
     "status": "rascunho"
   },
@@ -2410,6 +2842,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/674"
     },
+    "image": {
+      "url": "/cards/filo-navio-teseu.webp",
+      "alt": "Ilustração do paradoxo do navio de Teseu: as tábuas trocadas uma a uma.",
+      "credit": "Yosemite e Belbury",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ship_of_Theseus.svg",
+      "width": 800,
+      "height": 574
+    },
     "status": "rascunho"
   },
   {
@@ -2435,6 +2876,15 @@
       "author": null,
       "public_domain": false,
       "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    "image": {
+      "url": "/cards/filo-navalha-ockham.webp",
+      "alt": "Desenho de Guilherme de Ockham.",
+      "credit": "Moscarlop",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:William_of_Ockham.png",
+      "width": 271,
+      "height": 361
     },
     "status": "rascunho"
   },
@@ -2463,6 +2913,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/5827"
     },
+    "image": {
+      "url": "/cards/filo-galinha-russell.webp",
+      "alt": "Bertrand Russell em 1936.",
+      "credit": "Bassano Ltd",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_in_1936.jpg",
+      "width": 640,
+      "height": 800
+    },
     "status": "rascunho"
   },
   {
@@ -2488,6 +2947,15 @@
       "author": "Cyril Northcote Parkinson",
       "public_domain": false,
       "url": "https://www.economist.com/news/1955/11/19/parkinsons-law"
+    },
+    "image": {
+      "url": "/cards/neg-lei-parkinson.webp",
+      "alt": "C. Northcote Parkinson, autor da Lei de Parkinson, em 1961.",
+      "credit": "Wim van Rossem for Anefo",
+      "license": "CC BY-SA 3.0 nl",
+      "page": "https://commons.wikimedia.org/wiki/File:Cyril_Northcote_Parkinson_1961.jpg",
+      "width": 800,
+      "height": 949
     },
     "status": "rascunho"
   },
@@ -2568,6 +3036,15 @@
       "public_domain": false,
       "url": "https://ocean.si.edu/ocean-life/invertebrates/octopus"
     },
+    "image": {
+      "url": "/cards/nat-polvo-tres-coracoes.webp",
+      "alt": "Um polvo-comum no fundo do mar.",
+      "credit": "albert kok",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg",
+      "width": 800,
+      "height": 609
+    },
     "status": "rascunho"
   },
   {
@@ -2594,6 +3071,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1016/j.cub.2008.06.048"
     },
+    "image": {
+      "url": "/cards/nat-tardigrados-espaco.webp",
+      "alt": "Tardígrado visto ao microscópio eletrônico.",
+      "credit": "Schokraie E. e outros (2012)",
+      "license": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2_(white_background).png",
+      "width": 800,
+      "height": 699
+    },
     "status": "rascunho"
   },
   {
@@ -2619,6 +3105,15 @@
       "author": "Alex Weir, Jackie Chappell e Alex Kacelnik",
       "public_domain": false,
       "url": "https://doi.org/10.1126/science.1073433"
+    },
+    "image": {
+      "url": "/cards/nat-corvos-ferramentas.webp",
+      "alt": "Um corvo-da-nova-caledônia.",
+      "credit": "Donald Davesne",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Corvus_moneduloides_718440887.jpg",
+      "width": 800,
+      "height": 570
     },
     "status": "rascunho"
   },
@@ -2698,6 +3193,15 @@
       "public_domain": false,
       "url": "https://www.pomodorotechnique.com/"
     },
+    "image": {
+      "url": "/cards/hab-pomodoro.webp",
+      "alt": "O timer de cozinha em forma de tomate que deu nome à técnica Pomodoro.",
+      "credit": "Erato (Wikinews em italiano)",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg",
+      "width": 591,
+      "height": 591
+    },
     "status": "rascunho"
   },
   {
@@ -2750,6 +3254,15 @@
       "public_domain": true,
       "url": "https://science.nasa.gov/universe/stars/"
     },
+    "image": {
+      "url": "/cards/cien-poeira-estrelas.webp",
+      "alt": "A Nebulosa do Caranguejo, restos de uma estrela que explodiu em 1054, fotografada pelo Hubble.",
+      "credit": "NASA, ESA, J. Hester e A. Loll",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+      "width": 800,
+      "height": 800
+    },
     "status": "rascunho"
   },
   {
@@ -2800,6 +3313,15 @@
       "author": "Harold McGee",
       "public_domain": false,
       "url": "https://www.simonandschuster.com/books/On-Food-and-Cooking/Harold-McGee/9780684800011"
+    },
+    "image": {
+      "url": "/cards/dia-pao-geladeira.webp",
+      "alt": "Cesta com pães frescos.",
+      "credit": "3268zauber",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -2854,6 +3376,15 @@
       "public_domain": true,
       "url": "https://www.loc.gov/everyday-mysteries/agriculture/item/what-makes-popcorn-pop/"
     },
+    "image": {
+      "url": "/cards/dia-pipoca-estoura.webp",
+      "alt": "Pipoca estourada.",
+      "credit": "Bill Ebbesen",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg",
+      "width": 800,
+      "height": 533
+    },
     "status": "rascunho"
   },
   {
@@ -2878,6 +3409,15 @@
       "author": "Wikisource",
       "public_domain": true,
       "url": "https://pt.wikisource.org/wiki/Tratado_de_Tordesilhas"
+    },
+    "image": {
+      "url": "/cards/hist-tordesilhas.webp",
+      "alt": "Uma página do Tratado de Tordesilhas (1494).",
+      "credit": "Biblioteca Nacional de Lisboa",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_Tordesillas.jpg",
+      "width": 536,
+      "height": 736
     },
     "status": "rascunho"
   },
@@ -2906,6 +3446,15 @@
       "public_domain": false,
       "url": null
     },
+    "image": {
+      "url": "/cards/hist-revolta-vacina.webp",
+      "alt": "Bonde virado no Rio de Janeiro durante a Revolta da Vacina, em 1904.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Bonde_virado_(Revolta_da_Vacina).jpg",
+      "width": 620,
+      "height": 349
+    },
     "status": "rascunho"
   },
   {
@@ -2932,6 +3481,15 @@
       "public_domain": true,
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"
     },
+    "image": {
+      "url": "/cards/hist-brasilia-constituicao.webp",
+      "alt": "Vista do Planalto Central, onde fica Brasília.",
+      "credit": "Arturdiasr",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
+      "width": 800,
+      "height": 383
+    },
     "status": "rascunho"
   },
   {
@@ -2957,6 +3515,15 @@
       "author": "Benjamin Franklin",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/20203"
+    },
+    "image": {
+      "url": "/cards/com-efeito-ben-franklin.webp",
+      "alt": "Benjamin Franklin, retratado por Joseph-Siffred Duplessis.",
+      "credit": "Joseph-Siffred Duplessis",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "width": 800,
+      "height": 985
     },
     "status": "rascunho"
   },
@@ -3062,6 +3629,15 @@
       "public_domain": true,
       "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
     },
+    "image": {
+      "url": "/cards/cien-iss-16-nasceres.webp",
+      "alt": "A Estação Espacial Internacional fotografada de uma cápsula Crew Dragon.",
+      "credit": "NASA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+      "width": 800,
+      "height": 532
+    },
     "status": "rascunho"
   },
   {
@@ -3088,6 +3664,15 @@
       "author": "NASA Jet Propulsion Laboratory",
       "public_domain": true,
       "url": "https://science.nasa.gov/mission/voyager/"
+    },
+    "image": {
+      "url": "/cards/cien-voyager-disco.webp",
+      "alt": "O Disco de Ouro, “Os Sons da Terra”, levado pelas sondas Voyager.",
+      "credit": "NASA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -3276,6 +3861,15 @@
       "public_domain": false,
       "url": "https://openstax.org/books/college-physics-2e/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators"
     },
+    "image": {
+      "url": "/cards/mec-geladeira-calor.webp",
+      "alt": "Uma geladeira aberta, com alimentos.",
+      "credit": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg",
+      "width": 800,
+      "height": 1062
+    },
     "status": "rascunho"
   },
   {
@@ -3302,6 +3896,15 @@
       "author": "OpenStax",
       "public_domain": false,
       "url": "https://openstax.org/books/college-physics-2e/pages/13-5-phase-changes"
+    },
+    "image": {
+      "url": "/cards/mec-panela-pressao.webp",
+      "alt": "Uma panela de pressão.",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg",
+      "width": 800,
+      "height": 522
     },
     "status": "rascunho"
   },
@@ -3436,6 +4039,15 @@
       "public_domain": true,
       "url": "https://earthobservatory.nasa.gov/images/5045/great-wall-of-china"
     },
+    "image": {
+      "url": "/cards/hist-muralha-espaco.webp",
+      "alt": "A Grande Muralha da China em Jinshanling.",
+      "credit": "Severin.stalder",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "width": 800,
+      "height": 532
+    },
     "status": "rascunho"
   },
   {
@@ -3488,6 +4100,15 @@
       "public_domain": false,
       "url": "https://www.britannica.com/story/was-napoleon-short"
     },
+    "image": {
+      "url": "/cards/hist-napoleao-altura.webp",
+      "alt": "Napoleão em seu gabinete, pintado por Jacques-Louis David (1812).",
+      "credit": "Jacques-Louis David",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+      "width": 800,
+      "height": 1334
+    },
     "status": "rascunho"
   },
   {
@@ -3514,6 +4135,15 @@
       "author": "Nobel Prize",
       "public_domain": false,
       "url": "https://www.nobelprize.org/prizes/medicine/1973/frisch/lecture/"
+    },
+    "image": {
+      "url": "/cards/nat-danca-abelhas.webp",
+      "alt": "Esquema da dança do requebrado: o ângulo da dança indica a direção da comida em relação ao Sol.",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Bee_dance.svg",
+      "width": 800,
+      "height": 748
     },
     "status": "rascunho"
   },
@@ -3542,6 +4172,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.1304459110"
     },
+    "image": {
+      "url": "/cards/nat-golfinhos-nomes.webp",
+      "alt": "Golfinho-nariz-de-garrafa saltando.",
+      "credit": "NASA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+      "width": 800,
+      "height": 591
+    },
     "status": "rascunho"
   },
   {
@@ -3568,6 +4207,15 @@
       "author": "Katharine Payne, William Langbauer e Elizabeth Thomas",
       "public_domain": false,
       "url": "https://doi.org/10.1007/BF00300007"
+    },
+    "image": {
+      "url": "/cards/nat-elefantes-infrassom.webp",
+      "alt": "Elefante-africano macho no Parque Nacional de Etosha, na Namíbia.",
+      "credit": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 800,
+      "height": 533
     },
     "status": "rascunho"
   },
@@ -3596,6 +4244,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1093/mind/LIX.236.433"
     },
+    "image": {
+      "url": "/cards/tec-teste-turing.webp",
+      "alt": "Alan Turing.",
+      "credit": "Elliott & Fry",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+      "width": 752,
+      "height": 1002
+    },
     "status": "rascunho"
   },
   {
@@ -3623,6 +4280,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1109/JPROC.1998.658762"
     },
+    "image": {
+      "url": "/cards/tec-lei-moore.webp",
+      "alt": "Gráfico da Lei de Moore: o número de transistores por chip de 1970 a 2020.",
+      "credit": "Max Roser, Hannah Ritchie",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Moore%27s_Law_Transistor_Count_1970-2020.png",
+      "width": 800,
+      "height": 592
+    },
     "status": "rascunho"
   },
   {
@@ -3649,6 +4315,15 @@
       "author": "Smithsonian National Museum of American History",
       "public_domain": false,
       "url": "https://americanhistory.si.edu/collections/object/nmah_334663"
+    },
+    "image": {
+      "url": "/cards/tec-primeiro-bug.webp",
+      "alt": "A mariposa encontrada no computador Mark II em 1947, colada no caderno de registros.",
+      "credit": "Naval Surface Warfare Center, Dahlgren",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+      "width": 800,
+      "height": 633
     },
     "status": "rascunho"
   },
@@ -3729,6 +4404,15 @@
       "author": "Jakob Pietschnig, Martin Voracek e Anton Formann",
       "public_domain": false,
       "url": "https://doi.org/10.1016/j.intell.2010.03.001"
+    },
+    "image": {
+      "url": "/cards/arte-efeito-mozart.webp",
+      "alt": "Wolfgang Amadeus Mozart, em detalhe do retrato da família Mozart.",
+      "credit": "Johann Nepomuk della Croce",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+      "width": 800,
+      "height": 1066
     },
     "status": "rascunho"
   },
@@ -3837,6 +4521,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/57342"
     },
+    "image": {
+      "url": "/cards/filo-epicuro-prazer.webp",
+      "alt": "Busto de Epicuro, no Museu Britânico.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg",
+      "width": 800,
+      "height": 1200
+    },
     "status": "rascunho"
   },
   {
@@ -3863,6 +4556,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/674"
     },
+    "image": {
+      "url": "/cards/filo-diogenes-sol.webp",
+      "alt": "Mosaico romano de Diógenes, no Museu Romano-Germânico de Colônia.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Diogenes_Mosaic_R%C3%B6misch-Germanisches_Museum.jpg",
+      "width": 800,
+      "height": 860
+    },
     "status": "rascunho"
   },
   {
@@ -3888,6 +4590,15 @@
       "author": "Michel de Montaigne",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/3600"
+    },
+    "image": {
+      "url": "/cards/filo-montaigne-morrer.webp",
+      "alt": "Retrato de Michel de Montaigne.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Michel_de_Montaigne,_circa_unknown.jpg",
+      "width": 800,
+      "height": 1092
     },
     "status": "rascunho"
   },
@@ -3916,6 +4627,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/29414"
     },
+    "image": {
+      "url": "/cards/cien-jenner-vacina.webp",
+      "alt": "Edward Jenner, retratado por James Northcote.",
+      "credit": "James Northcote",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg",
+      "width": 640,
+      "height": 800
+    },
     "status": "rascunho"
   },
   {
@@ -3942,6 +4662,15 @@
       "author": "Organização Mundial da Saúde",
       "public_domain": false,
       "url": "https://www.who.int/health-topics/smallpox"
+    },
+    "image": {
+      "url": "/cards/cien-erradicacao-variola.webp",
+      "alt": "Kit de vacinação contra a varíola, com a agulha bifurcada usada na campanha de erradicação.",
+      "credit": "James Gathany, CDC",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg",
+      "width": 800,
+      "height": 530
     },
     "status": "rascunho"
   },
@@ -3970,6 +4699,15 @@
       "public_domain": false,
       "url": "https://insulin.library.utoronto.ca/"
     },
+    "image": {
+      "url": "/cards/cien-insulina-patente.webp",
+      "alt": "Frederick Banting em 1923.",
+      "credit": "Louis Schmidt",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:F._G._Banting_1923.jpg",
+      "width": 586,
+      "height": 876
+    },
     "status": "rascunho"
   },
   {
@@ -3996,6 +4734,15 @@
       "author": "The New York Times (Lens)",
       "public_domain": false,
       "url": "https://archive.nytimes.com/lens.blogs.nytimes.com/2015/08/12/kodaks-first-digital-moment/"
+    },
+    "image": {
+      "url": "/cards/neg-kodak-camera-digital.webp",
+      "alt": "Steven Sasson, o engenheiro da Kodak que criou a câmera digital.",
+      "credit": "Aljawad",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Steve_sasson.jpg",
+      "width": 800,
+      "height": 1068
     },
     "status": "rascunho"
   },
@@ -4024,6 +4771,15 @@
       "public_domain": false,
       "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
     },
+    "image": {
+      "url": "/cards/neg-toyota-andon.webp",
+      "alt": "Painel andon numa fábrica: luzes mostram onde a linha precisa de ajuda.",
+      "credit": "Mustafasari",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Andon_Otomasyon_Panosu2.jpg",
+      "width": 399,
+      "height": 220
+    },
     "status": "rascunho"
   },
   {
@@ -4051,6 +4807,15 @@
       "public_domain": false,
       "url": "https://www.velcro.com/original-thinking/"
     },
+    "image": {
+      "url": "/cards/neg-velcro-carrapicho.webp",
+      "alt": "Os ganchos do velcro vistos de perto.",
+      "credit": "Alexander Klink",
+      "license": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg",
+      "width": 800,
+      "height": 533
+    },
     "status": "rascunho"
   },
   {
@@ -4076,6 +4841,15 @@
       "author": "Tim Caro et al.",
       "public_domain": false,
       "url": "https://doi.org/10.1371/journal.pone.0210831"
+    },
+    "image": {
+      "url": "/cards/nat-zebras-listras.webp",
+      "alt": "Zebras-da-planície no Parque Nacional de Etosha, na Namíbia.",
+      "credit": "Yathin S Krishnappa",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg",
+      "width": 800,
+      "height": 533
     },
     "status": "rascunho"
   },
@@ -4104,6 +4878,15 @@
       "public_domain": false,
       "url": "https://animals.sandiegozoo.org/animals/flamingo"
     },
+    "image": {
+      "url": "/cards/nat-flamingos-rosa.webp",
+      "alt": "Flamingos na Laguna Colorada, na Bolívia.",
+      "credit": "Valdiney Pimenta",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg",
+      "width": 800,
+      "height": 539
+    },
     "status": "rascunho"
   },
   {
@@ -4129,6 +4912,15 @@
       "author": "Jérémie Teyssier et al.",
       "public_domain": false,
       "url": "https://doi.org/10.1038/ncomms7368"
+    },
+    "image": {
+      "url": "/cards/nat-camaleao-cristais.webp",
+      "alt": "Camaleão-pantera macho em Madagascar.",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg",
+      "width": 800,
+      "height": 533
     },
     "status": "rascunho"
   },
@@ -4368,6 +5160,15 @@
       "public_domain": true,
       "url": "https://www.fueleconomy.gov/feg/tech_engine_more.shtml"
     },
+    "image": {
+      "url": "/cards/car-turbo.webp",
+      "alt": "Animação de um turbocompressor: o escapamento gira uma turbina que comprime o ar de entrada.",
+      "credit": "PatriciaWrites",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Turbocharger_Animation_by_Tyroola.gif",
+      "width": 796,
+      "height": 750
+    },
     "status": "rascunho"
   },
   {
@@ -4448,6 +5249,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1007/BF02322211"
     },
+    "image": {
+      "url": "/cards/psi-pigmaliao.webp",
+      "alt": "Pigmalião e Galateia, de Jean Raoux.",
+      "credit": "Jean Raoux",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Pygmalion_(Raoux).jpg",
+      "width": 800,
+      "height": 1058
+    },
     "status": "rascunho"
   },
   {
@@ -4473,6 +5283,15 @@
       "author": "Antonio Donato Nobre",
       "public_domain": false,
       "url": null
+    },
+    "image": {
+      "url": "/cards/nat-rios-voadores.webp",
+      "alt": "Floresta amazônica vista de cima.",
+      "credit": "CIAT",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Amazon17_(5641020319).jpg",
+      "width": 800,
+      "height": 532
     },
     "status": "rascunho"
   },
@@ -4500,6 +5319,15 @@
       "public_domain": false,
       "url": "https://www.gov.br/iphan/pt-br"
     },
+    "image": {
+      "url": "/cards/nat-encontro-aguas.webp",
+      "alt": "O encontro das águas dos rios Negro e Solimões, perto de Manaus.",
+      "credit": "Portal da Copa",
+      "license": "CC BY 3.0 br",
+      "page": "https://commons.wikimedia.org/wiki/File:Encontro_das_%C3%81guas_-_Manaus.jpg",
+      "width": 800,
+      "height": 533
+    },
     "status": "rascunho"
   },
   {
@@ -4524,6 +5352,15 @@
       "author": "Unesco World Heritage Centre",
       "public_domain": false,
       "url": "https://whc.unesco.org/en/list/999/"
+    },
+    "image": {
+      "url": "/cards/nat-pantanal-pulso.webp",
+      "alt": "Paisagem alagada do Pantanal.",
+      "credit": "Alicia Yo",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantanal,_south-central_South_America_5170.jpg",
+      "width": 800,
+      "height": 581
     },
     "status": "rascunho"
   },
@@ -4552,6 +5389,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/54829"
     },
+    "image": {
+      "url": "/cards/arte-machado-defunto.webp",
+      "alt": "Machado de Assis fotografado por Marc Ferrez.",
+      "credit": "Marc Ferrez / Adam Cuerden",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_by_Marc_Ferrez.jpg",
+      "width": 800,
+      "height": 1078
+    },
     "status": "rascunho"
   },
   {
@@ -4579,6 +5425,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/996"
     },
+    "image": {
+      "url": "/cards/arte-quixote-moinhos.webp",
+      "alt": "Folha de rosto da primeira edição de Dom Quixote (1605).",
+      "credit": "Juan de la Cuesta",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg",
+      "width": 800,
+      "height": 1283
+    },
     "status": "rascunho"
   },
   {
@@ -4605,6 +5460,15 @@
       "author": "Unesco",
       "public_domain": false,
       "url": "https://www.unesco.org/en/days/world-book-and-copyright"
+    },
+    "image": {
+      "url": "/cards/arte-23-abril.webp",
+      "alt": "Retrato atribuído a Juan de Jáuregui, tradicionalmente identificado como Miguel de Cervantes.",
+      "credit": "Juan de Jáuregui (atribuído)",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+      "width": 800,
+      "height": 1049
     },
     "status": "rascunho"
   },
@@ -4872,6 +5736,15 @@
       "public_domain": false,
       "url": null
     },
+    "image": {
+      "url": "/cards/avi-gimli-planador.webp",
+      "alt": "O Boeing 767 da Air Canada depois do pouso de emergência em Gimli, em 1983.",
+      "credit": "FAA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Air_Canada_Flight_143_after_emergency_landing_2.jpg",
+      "width": 612,
+      "height": 501
+    },
     "status": "rascunho"
   },
   {
@@ -4953,6 +5826,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1001/archopht.124.12.1764"
     },
+    "image": {
+      "url": "/cards/arte-monet-catarata.webp",
+      "alt": "Claude Monet fotografado por Nadar em 1899.",
+      "credit": "Nadar",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+      "width": 800,
+      "height": 1067
+    },
     "status": "rascunho"
   },
   {
@@ -4978,6 +5860,15 @@
       "author": "Michael Marmor",
       "public_domain": false,
       "url": "https://doi.org/10.1001/archopht.124.12.1764"
+    },
+    "image": {
+      "url": "/cards/arte-degas-retina.webp",
+      "alt": "Autorretrato de Edgar Degas.",
+      "credit": "Edgar Degas",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Self-portrait_by_Edgar_Degas.jpg",
+      "width": 800,
+      "height": 1068
     },
     "status": "rascunho"
   },
@@ -5005,6 +5896,15 @@
       "author": "Stuart Anstis",
       "public_domain": false,
       "url": "https://doi.org/10.1162/00240940252940612"
+    },
+    "image": {
+      "url": "/cards/arte-el-greco-astigmatismo.webp",
+      "alt": "Retrato de um homem, de El Greco.",
+      "credit": "El Greco",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg",
+      "width": 800,
+      "height": 886
     },
     "status": "rascunho"
   },
@@ -5112,6 +6012,15 @@
       "public_domain": false,
       "url": null
     },
+    "image": {
+      "url": "/cards/esto-stockdale.webp",
+      "alt": "Retrato oficial de James Stockdale.",
+      "credit": "U.S. Navy File Photo",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:James_Stockdale_Formal_Portrait.jpg",
+      "width": 800,
+      "height": 1141
+    },
     "status": "rascunho"
   },
   {
@@ -5165,6 +6074,15 @@
       "author": "Marco Aurélio",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/2680"
+    },
+    "image": {
+      "url": "/cards/esto-marco-peste.webp",
+      "alt": "Estátua equestre de Marco Aurélio, em Roma.",
+      "credit": "Merulana",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Marcus_Aurelius_(Rome).jpg",
+      "width": 800,
+      "height": 1453
     },
     "status": "rascunho"
   },
@@ -5273,6 +6191,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1007/s00442-013-2873-7"
     },
+    "image": {
+      "url": "/cards/nat-mimosa-memoria.webp",
+      "alt": "Mimosa pudica, a planta que fecha as folhas ao toque.",
+      "credit": "Suyash.dwivedi",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_in_September_month.jpg",
+      "width": 800,
+      "height": 600
+    },
     "status": "rascunho"
   },
   {
@@ -5352,6 +6279,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/42344"
     },
+    "image": {
+      "url": "/cards/bra-santos-dumont-14bis.webp",
+      "alt": "O 14-bis de Santos-Dumont, em 1906.",
+      "credit": "Jules Beau",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:14-bis_de_Alberto_Santos_Dumont.jpg",
+      "width": 800,
+      "height": 552
+    },
     "status": "rascunho"
   },
   {
@@ -5379,6 +6315,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US775337A/en"
     },
+    "image": {
+      "url": "/cards/bra-landell-moura.webp",
+      "alt": "O padre e inventor Roberto Landell de Moura.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Roberto_Landell_de_Moura.jpg",
+      "width": 480,
+      "height": 597
+    },
     "status": "rascunho"
   },
   {
@@ -5404,6 +6349,15 @@
       "author": "Tribunal Superior Eleitoral",
       "public_domain": false,
       "url": "https://www.tse.jus.br/"
+    },
+    "image": {
+      "url": "/cards/bra-urna-eletronica.webp",
+      "alt": "Urna eletrônica brasileira.",
+      "credit": "Senado Federal",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Elei%C3%A7%C3%B5es_(15263106629)_(cropped).jpg",
+      "width": 800,
+      "height": 628
     },
     "status": "rascunho"
   },
@@ -5459,6 +6413,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.070039597"
     },
+    "image": {
+      "url": "/cards/mem-taxistas-londres.webp",
+      "alt": "Um táxi preto típico de Londres.",
+      "credit": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2005_LTI_TXII_Silver_Automatic_2.4_Front.jpg",
+      "width": 800,
+      "height": 416
+    },
     "status": "rascunho"
   },
   {
@@ -5513,6 +6476,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1080/01621459.1984.10478038"
     },
+    "image": {
+      "url": "/cards/num-wald-avioes.webp",
+      "alt": "Ilustração do viés de sobrevivência: os furos de bala nos aviões que voltaram.",
+      "credit": "Martin Grandjean, McGeddon e Força Aérea dos EUA",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Survivorship-bias.svg",
+      "width": 800,
+      "height": 597
+    },
     "status": "rascunho"
   },
   {
@@ -5566,6 +6538,15 @@
       "author": "Florence Nightingale",
       "public_domain": true,
       "url": null
+    },
+    "image": {
+      "url": "/cards/num-nightingale-grafico.webp",
+      "alt": "Florence Nightingale.",
+      "credit": "Henry Hering",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+      "width": 800,
+      "height": 1112
     },
     "status": "rascunho"
   },
@@ -5674,6 +6655,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1037/h0034449"
     },
+    "image": {
+      "url": "/cards/fe-bom-samaritano-pressa.webp",
+      "alt": "O Bom Samaritano, de Jacob Jordaens.",
+      "credit": "Jacob Jordaens",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_The_Good_Samaritan_(Podhorce).jpg",
+      "width": 800,
+      "height": 863
+    },
     "status": "rascunho"
   },
   {
@@ -5700,6 +6690,15 @@
       "author": "Confúcio",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/3330"
+    },
+    "image": {
+      "url": "/cards/fe-regra-de-ouro.webp",
+      "alt": "Confúcio, em afresco de uma tumba da dinastia Han.",
+      "credit": "Anonymous Chinese painter of the Western Han period",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
+      "width": 345,
+      "height": 322
     },
     "status": "rascunho"
   },
@@ -5755,6 +6754,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/72830"
     },
+    "image": {
+      "url": "/cards/din-pedras-yap.webp",
+      "alt": "Pedra-moeda rai na ilha de Yap, na Micronésia.",
+      "credit": "Eric Guinther",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg",
+      "width": 800,
+      "height": 653
+    },
     "status": "rascunho"
   },
   {
@@ -5780,6 +6788,15 @@
       "author": "Marco Polo (trad. Henry Yule)",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/10636"
+    },
+    "image": {
+      "url": "/cards/din-papel-moeda-china.webp",
+      "alt": "Nota de papel-moeda chinesa da dinastia Song.",
+      "credit": "John E. Sandrock",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Hue-tzu_(Song_Dynasty_government_issue),_1023_-_John_E._Sandrock.jpg",
+      "width": 318,
+      "height": 512
     },
     "status": "rascunho"
   },
@@ -5833,6 +6850,15 @@
       "author": "Eugene Aserinsky e Nathaniel Kleitman",
       "public_domain": false,
       "url": "https://doi.org/10.1126/science.118.3062.273"
+    },
+    "image": {
+      "url": "/cards/sono-rem-descoberta.webp",
+      "alt": "Hipnograma: as fases do sono ao longo de uma noite, com os períodos de sono REM.",
+      "credit": "RazerM",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg",
+      "width": 800,
+      "height": 403
     },
     "status": "rascunho"
   },
@@ -5914,6 +6940,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1119/1.16590"
     },
+    "image": {
+      "url": "/cards/eng-tacoma-narrows.webp",
+      "alt": "A ponte de Tacoma Narrows no dia da inauguração, em 1940.",
+      "credit": "Bibliotecas da Universidade de Washington",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg",
+      "width": 768,
+      "height": 606
+    },
     "status": "rascunho"
   },
   {
@@ -5940,6 +6975,15 @@
       "author": "John Burland, Michele Jamiolkowski e Carlo Viggiani",
       "public_domain": false,
       "url": "https://doi.org/10.3208/sandf.43.5_63"
+    },
+    "image": {
+      "url": "/cards/eng-torre-pisa.webp",
+      "alt": "A Torre de Pisa.",
+      "credit": "Arne Müseler",
+      "license": "CC BY-SA 3.0 de",
+      "page": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg",
+      "width": 800,
+      "height": 1116
     },
     "status": "rascunho"
   },
@@ -5968,6 +7012,15 @@
       "public_domain": false,
       "url": "https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids"
     },
+    "image": {
+      "url": "/cards/eng-dilatacao-eiffel.webp",
+      "alt": "A Torre Eiffel, em Paris.",
+      "credit": "Benh LIEU SONG",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "width": 800,
+      "height": 1333
+    },
     "status": "rascunho"
   },
   {
@@ -5993,6 +7046,15 @@
       "author": "Thomas Hales",
       "public_domain": false,
       "url": "https://doi.org/10.1007/s004540010071"
+    },
+    "image": {
+      "url": "/cards/mat-favo-hexagonal.webp",
+      "alt": "Favo de mel com seus alvéolos hexagonais.",
+      "credit": "Merdal",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Honey_comb.jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -6047,6 +7109,15 @@
       "author": "Benoit Mandelbrot",
       "public_domain": false,
       "url": "https://doi.org/10.1126/science.156.3775.636"
+    },
+    "image": {
+      "url": "/cards/mat-litoral-infinito.webp",
+      "alt": "O litoral da Grã-Bretanha medido com réguas de 100 km: quanto menor a régua, maior a medida.",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Britain-fractal-coastline-100km.png",
+      "width": 311,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -6155,6 +7226,15 @@
       "public_domain": true,
       "url": null
     },
+    "image": {
+      "url": "/cards/terra-krakatoa-som.webp",
+      "alt": "Litografia da erupção do Krakatoa em 1883.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:De_uitbarsting_van_de_Krakatau,_KITLV_5888.tiff",
+      "width": 800,
+      "height": 1082
+    },
     "status": "rascunho"
   },
   {
@@ -6182,6 +7262,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/45460"
     },
+    "image": {
+      "url": "/cards/terra-wegener-deriva.webp",
+      "alt": "Alfred Wegener, por volta de 1925.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Alfred_Wegener_ca.1924-30.jpg",
+      "width": 800,
+      "height": 968
+    },
     "status": "rascunho"
   },
   {
@@ -6208,6 +7297,15 @@
       "author": "Voltaire",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/19942"
+    },
+    "image": {
+      "url": "/cards/terra-lisboa-1755.webp",
+      "alt": "Mapa da localização do epicentro do terremoto de Lisboa de 1755.",
+      "credit": "USGS",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:1755_Lisbon_Earthquake_Location.png",
+      "width": 331,
+      "height": 420
     },
     "status": "rascunho"
   },
@@ -6316,6 +7414,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/18787"
     },
+    "image": {
+      "url": "/cards/fe-francisco-cantico.webp",
+      "alt": "São Francisco de Assis, em detalhe de pintura medieval.",
+      "credit": "Parzi",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg",
+      "width": 735,
+      "height": 1024
+    },
     "status": "rascunho"
   },
   {
@@ -6343,6 +7450,15 @@
       "public_domain": true,
       "url": null
     },
+    "image": {
+      "url": "/cards/fe-teresa-nada-te-turbe.webp",
+      "alt": "Santa Teresa de Jesus, pintada por Eduardo Balaca.",
+      "credit": "Eduardo Balaca",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg",
+      "width": 800,
+      "height": 1072
+    },
     "status": "rascunho"
   },
   {
@@ -6369,6 +7485,15 @@
       "author": "João da Cruz",
       "public_domain": true,
       "url": null
+    },
+    "image": {
+      "url": "/cards/fe-noite-escura.webp",
+      "alt": "São João da Cruz, em retrato atribuído a Zurbarán (1656).",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_(atribuido)-John_of_the_Cross-1656.jpg",
+      "width": 631,
+      "height": 804
     },
     "status": "rascunho"
   },
@@ -6478,6 +7603,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US2612994A/en"
     },
+    "image": {
+      "url": "/cards/obj-codigo-barras.webp",
+      "alt": "Um código de barras UPC.",
+      "credit": "toguro",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg",
+      "width": 800,
+      "height": 689
+    },
     "status": "rascunho"
   },
   {
@@ -6504,6 +7638,15 @@
       "author": "Gideon Sundback",
       "public_domain": true,
       "url": "https://patents.google.com/patent/US1219881A/en"
+    },
+    "image": {
+      "url": "/cards/obj-ziper.webp",
+      "alt": "Zíperes de plástico e de metal.",
+      "credit": "Woodbine9",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -6558,6 +7701,15 @@
       "author": "Ludwik Zamenhof",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/20006"
+    },
+    "image": {
+      "url": "/cards/lin-esperanto.webp",
+      "alt": "L. L. Zamenhof, criador do esperanto.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Zamenhof_portreto.jpg",
+      "width": 800,
+      "height": 1059
     },
     "status": "rascunho"
   },
@@ -6640,6 +7792,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1126/science.1222641"
     },
+    "image": {
+      "url": "/cards/mar-challenger-deep.webp",
+      "alt": "O batiscafo Trieste, que desceu ao fundo da Fossa das Marianas em 1960.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+      "width": 800,
+      "height": 644
+    },
     "status": "rascunho"
   },
   {
@@ -6693,6 +7854,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.1914273116"
     },
+    "image": {
+      "url": "/cards/mar-baleia-azul-coracao.webp",
+      "alt": "Baleia-azul na superfície do oceano.",
+      "credit": "NOAA Photo Library",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "width": 800,
+      "height": 554
+    },
     "status": "rascunho"
   },
   {
@@ -6720,6 +7890,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/216"
     },
+    "image": {
+      "url": "/cards/ori-tao-agua.webp",
+      "alt": "Manuscrito em seda do Tao Te Ching, do século II a.C., encontrado em Mawangdui, na China.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Mawangdui_LaoTsu_Ms2.JPG",
+      "width": 453,
+      "height": 1000
+    },
     "status": "rascunho"
   },
   {
@@ -6745,6 +7924,15 @@
       "author": "Zhuangzi (trad. Herbert Giles)",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/59709"
+    },
+    "image": {
+      "url": "/cards/ori-zhuangzi-borboleta.webp",
+      "alt": "Zhuangzi, em pintura chinesa do século XIV.",
+      "credit": "Hua Zili (華祖立)",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg",
+      "width": 800,
+      "height": 1152
     },
     "status": "rascunho"
   },
@@ -6772,6 +7960,15 @@
       "author": "Cânone Páli (trad. Thanissaro Bhikkhu)",
       "public_domain": false,
       "url": "https://www.accesstoinsight.org/tipitaka/sn/sn36/sn36.006.than.html"
+    },
+    "image": {
+      "url": "/cards/ori-segunda-flecha.webp",
+      "alt": "Buda sentado ensinando, escultura do século V no Museu de Sarnath, na Índia.",
+      "credit": "Phramaha Thewaprapas Wachirayanmethi",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
+      "width": 800,
+      "height": 1024
     },
     "status": "rascunho"
   },
@@ -6854,6 +8051,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1038/s41598-019-40616-4"
     },
+    "image": {
+      "url": "/cards/pet-gatos-nome.webp",
+      "alt": "Um gato siamês.",
+      "credit": "Karin Langner-Bahmann",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+      "width": 800,
+      "height": 815
+    },
     "status": "rascunho"
   },
   {
@@ -6879,6 +8085,15 @@
       "author": "Pierre Tallet e Mark Lehner",
       "public_domain": false,
       "url": null
+    },
+    "image": {
+      "url": "/cards/ant-piramides-trabalhadores.webp",
+      "alt": "A Grande Pirâmide de Gizé.",
+      "credit": "Douwe C. van der Zee",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+      "width": 800,
+      "height": 450
     },
     "status": "rascunho"
   },
@@ -6907,6 +8122,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1126/sciadv.add1602"
     },
+    "image": {
+      "url": "/cards/ant-concreto-romano.webp",
+      "alt": "O Panteão de Roma, cuja cúpula de concreto romano está de pé há quase 1.900 anos.",
+      "credit": "NikonZ7II",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg",
+      "width": 800,
+      "height": 644
+    },
     "status": "rascunho"
   },
   {
@@ -6933,6 +8157,15 @@
       "author": "Vitrúvio",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/20239"
+    },
+    "image": {
+      "url": "/cards/ant-arquimedes-eureka.webp",
+      "alt": "Arquimedes pensativo, de Domenico Fetti (1620).",
+      "credit": "Domenico Fetti",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg",
+      "width": 800,
+      "height": 1067
     },
     "status": "rascunho"
   },
@@ -7042,6 +8275,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/60230"
     },
+    "image": {
+      "url": "/cards/cor-purpura-tiro.webp",
+      "alt": "Tecido tingido com púrpura de Tiro, extraída de moluscos.",
+      "credit": "U.Name.Me e TeKaBe",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Purple_Purpur_(retouched).jpg",
+      "width": 800,
+      "height": 770
+    },
     "status": "rascunho"
   },
   {
@@ -7068,6 +8310,15 @@
       "author": "Alexander Kraft",
       "public_domain": false,
       "url": "https://doi.org/10.70359/bhc2008v033p061"
+    },
+    "image": {
+      "url": "/cards/cor-azul-prussia.webp",
+      "alt": "Pigmento azul da Prússia.",
+      "credit": "Saalebaer",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pigment_Berliner_Blau.JPG",
+      "width": 800,
+      "height": 423
     },
     "status": "rascunho"
   },
@@ -7096,6 +8347,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1038/299626a0"
     },
+    "image": {
+      "url": "/cards/cor-verde-arsenico.webp",
+      "alt": "Amostra da cor verde de Scheele.",
+      "credit": "Born2clone",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Scheele%27s_green.gif",
+      "width": 800,
+      "height": 441
+    },
     "status": "rascunho"
   },
   {
@@ -7122,6 +8382,15 @@
       "author": "Henry Jacob Bigelow",
       "public_domain": true,
       "url": "https://doi.org/10.1056/NEJM184611180351601"
+    },
+    "image": {
+      "url": "/cards/med-eter-1846.webp",
+      "alt": "O Ether Dome, anfiteatro do Hospital Geral de Massachusetts onde a anestesia foi demonstrada em 1846.",
+      "credit": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_the_Ether_Dome_at_Massachusetts_General_Hospital.jpg",
+      "width": 800,
+      "height": 533
     },
     "status": "rascunho"
   },
@@ -7177,6 +8446,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/74999"
     },
+    "image": {
+      "url": "/cards/med-estetoscopio.webp",
+      "alt": "René Laennec, inventor do estetoscópio.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Rene-Theophile-Hyacinthe_Laennec.jpg",
+      "width": 800,
+      "height": 1108
+    },
     "status": "rascunho"
   },
   {
@@ -7203,6 +8481,15 @@
       "author": "OpenStax",
       "public_domain": false,
       "url": "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms"
+    },
+    "image": {
+      "url": "/cards/fis-arco-iris.webp",
+      "alt": "Arco-íris duplo no Alasca.",
+      "credit": "Eric Rolph",
+      "license": "CC BY-SA 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
+      "width": 800,
+      "height": 420
     },
     "status": "rascunho"
   },
@@ -7284,6 +8571,15 @@
       "public_domain": true,
       "url": null
     },
+    "image": {
+      "url": "/cards/bra-corte-1808.webp",
+      "alt": "Embarque da família real portuguesa para o Brasil em 1807, pintura de Nicolas-Louis-Albert Delerive.",
+      "credit": "Nicolas-Louis-Albert Delerive",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Embarque_da_Fam%C3%ADlia_Real_para_o_Brasil_-_Nicolas-Louis-Albert_Delerive,_attrib._(Museu_Nacional_dos_Coches).png",
+      "width": 800,
+      "height": 566
+    },
     "status": "rascunho"
   },
   {
@@ -7310,6 +8606,15 @@
       "public_domain": true,
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
     },
+    "image": {
+      "url": "/cards/bra-lei-aurea.webp",
+      "alt": "O documento original da Lei Áurea, de 1888.",
+      "credit": "Senado Imperial",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Lei_%C3%81urea_(Golden_Law).tif",
+      "width": 800,
+      "height": 1050
+    },
     "status": "rascunho"
   },
   {
@@ -7335,6 +8640,15 @@
       "author": "Planalto — Presidência da República",
       "public_domain": true,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11756.htm"
+    },
+    "image": {
+      "url": "/cards/bra-revolta-chibata.webp",
+      "alt": "João Cândido, líder da Revolta da Chibata, em 1910.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Joao_Candido.jpg",
+      "width": 800,
+      "height": 490
     },
     "status": "rascunho"
   },
@@ -7442,6 +8756,15 @@
       "public_domain": true,
       "url": "https://doi.org/10.1098/rsta.1920.0009"
     },
+    "image": {
+      "url": "/cards/ceu-eclipse-sobral.webp",
+      "alt": "Fotografia do eclipse solar de 1919, usado para testar a relatividade de Einstein.",
+      "credit": "ESO / Landessternwarte Heidelberg-Königstuhl",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Highest_resolution_image_of_the_1919_solar_eclipse.tif",
+      "width": 800,
+      "height": 478
+    },
     "status": "rascunho"
   },
   {
@@ -7469,6 +8792,15 @@
       "public_domain": true,
       "url": "https://science.nasa.gov/dwarf-planets/pluto/"
     },
+    "image": {
+      "url": "/cards/ceu-plutao-rebaixado.webp",
+      "alt": "Plutão em cores reais, fotografado pela sonda New Horizons em 2015.",
+      "credit": "NASA / JHUAPL / SwRI",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+      "width": 800,
+      "height": 800
+    },
     "status": "rascunho"
   },
   {
@@ -7495,6 +8827,15 @@
       "author": "NASA Science",
       "public_domain": true,
       "url": "https://science.nasa.gov/solar-system/comets/1p-halley/"
+    },
+    "image": {
+      "url": "/cards/ceu-halley-1910.webp",
+      "alt": "O cometa Halley em 1986.",
+      "credit": "NASA/W. Liller",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg",
+      "width": 800,
+      "height": 556
     },
     "status": "rascunho"
   },
@@ -7601,6 +8942,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US3043625A/en"
     },
+    "image": {
+      "url": "/cards/car-cinto-tres-pontos.webp",
+      "alt": "Motorista afivelando um cinto de segurança de três pontos.",
+      "credit": "State Farm",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg",
+      "width": 800,
+      "height": 1200
+    },
     "status": "rascunho"
   },
   {
@@ -7627,6 +8977,15 @@
       "author": "Planalto — Presidência da República",
       "public_domain": true,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11910.htm"
+    },
+    "image": {
+      "url": "/cards/car-airbag.webp",
+      "alt": "Airbags disparados num carro.",
+      "credit": "Janipewter",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peugeot_306_airbags_deployed.jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -7682,6 +9041,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/57342"
     },
+    "image": {
+      "url": "/cards/esto-zenao-naufragio.webp",
+      "alt": "Busto de Zenão de Cítio, fundador do estoicismo.",
+      "credit": "Paolo Monti",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg",
+      "width": 800,
+      "height": 1181
+    },
     "status": "rascunho"
   },
   {
@@ -7735,6 +9103,15 @@
       "author": "Marco Aurélio",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/2680"
+    },
+    "image": {
+      "url": "/cards/esto-vista-de-cima.webp",
+      "alt": "A Terra fotografada pela tripulação da Apollo 17 em 1972, a famosa “Bolinha Azul”.",
+      "credit": "Harrison Schmitt / Apollo 17",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+      "width": 800,
+      "height": 800
     },
     "status": "rascunho"
   },
@@ -8006,6 +9383,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US207559A/en"
     },
+    "image": {
+      "url": "/cards/dia-qwerty.webp",
+      "alt": "Teclado com o layout QWERTY.",
+      "credit": "MichaelMaggs",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg",
+      "width": 800,
+      "height": 533
+    },
     "status": "rascunho"
   },
   {
@@ -8168,6 +9554,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/10"
     },
+    "image": {
+      "url": "/cards/fe-filho-prodigo.webp",
+      "alt": "O Retorno do Filho Pródigo, de Rembrandt.",
+      "credit": "Rembrandt",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+      "width": 800,
+      "height": 1044
+    },
     "status": "rascunho"
   },
   {
@@ -8194,6 +9589,15 @@
       "author": null,
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/10"
+    },
+    "image": {
+      "url": "/cards/fe-parabola-talentos.webp",
+      "alt": "Ilustração antiga da parábola dos talentos.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Parable_of_talents.jpg",
+      "width": 570,
+      "height": 880
     },
     "status": "rascunho"
   },
@@ -8328,6 +9732,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.0909493107"
     },
+    "image": {
+      "url": "/cards/mig-andorinha-artica.webp",
+      "alt": "Andorinha-do-ártico em voo na Islândia.",
+      "credit": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Arctic_tern_(Sterna_paradisaea)_Flatey_3.jpg",
+      "width": 800,
+      "height": 533
+    },
     "status": "rascunho"
   },
   {
@@ -8355,6 +9768,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1126/sciadv.1501694"
     },
+    "image": {
+      "url": "/cards/mig-enguias-sargacos.webp",
+      "alt": "Enguia-europeia.",
+      "credit": "GerardM",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla.jpg",
+      "width": 400,
+      "height": 265
+    },
     "status": "rascunho"
   },
   {
@@ -8381,6 +9803,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1016/j.cub.2018.02.067"
     },
+    "image": {
+      "url": "/cards/mig-monarca-geracoes.webp",
+      "alt": "Mapa da migração da borboleta-monarca na América do Norte.",
+      "credit": "Harald Süpfle e B kimmel",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_US_migration.png",
+      "width": 800,
+      "height": 626
+    },
     "status": "rascunho"
   },
   {
@@ -8406,6 +9837,15 @@
       "author": "Barry Leiner et al. (Internet Society)",
       "public_domain": false,
       "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+    },
+    "image": {
+      "url": "/cards/net-primeira-mensagem-lo.webp",
+      "alt": "Mapa lógico da ARPANET em 1977.",
+      "credit": "ARPANET",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png",
+      "width": 800,
+      "height": 573
     },
     "status": "rascunho"
   },
@@ -8460,6 +9900,15 @@
       "author": "Tim Berners-Lee",
       "public_domain": false,
       "url": "https://www.w3.org/History/1989/proposal.html"
+    },
+    "image": {
+      "url": "/cards/net-www-vago.webp",
+      "alt": "Tim Berners-Lee, criador da World Wide Web.",
+      "credit": "Summit",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -8677,6 +10126,15 @@
       "public_domain": false,
       "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
     },
+    "image": {
+      "url": "/cards/coop-ostrom.webp",
+      "alt": "Elinor Ostrom em 2009, ano em que ganhou o Nobel de Economia.",
+      "credit": "Holger Motzkau",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-30.jpg",
+      "width": 800,
+      "height": 1189
+    },
     "status": "rascunho"
   },
   {
@@ -8758,6 +10216,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1353/mov.2004.0014"
     },
+    "image": {
+      "url": "/cards/cine-trem-lumiere.webp",
+      "alt": "Cartaz de 1895 do Cinematógrafo Lumière.",
+      "credit": "Henri Brispot",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Cinematograph_Lumiere_advertisement_1895.jpg",
+      "width": 800,
+      "height": 1106
+    },
     "status": "rascunho"
   },
   {
@@ -8784,6 +10251,15 @@
       "author": "Eadweard Muybridge",
       "public_domain": true,
       "url": null
+    },
+    "image": {
+      "url": "/cards/cine-muybridge-cavalo.webp",
+      "alt": "O cavalo em movimento, de Eadweard Muybridge (1878): fotos em sequência mostram as quatro patas fora do chão.",
+      "credit": "Eadweard Muybridge / Biblioteca do Congresso dos EUA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Horse_in_motion._%22Abe_Edgington,%22_owned_by_Leland_Stanford;_driven_by_C._Marvin,_trotting_at_a_2-24_gait_over_the_Palo_Alto_track,_15th_June_1878_LOC_13624627695.jpg",
+      "width": 800,
+      "height": 509
     },
     "status": "rascunho"
   },
@@ -8919,6 +10395,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1016/0021-9681(72)90027-6"
     },
+    "image": {
+      "url": "/cards/corpo-imc-quetelet.webp",
+      "alt": "Adolphe Quetelet, criador do índice que virou o IMC.",
+      "credit": "Joseph-Arnold Demannez",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Adolphe_Qu%C3%A9telet_by_Joseph-Arnold_Demannez.jpg",
+      "width": 800,
+      "height": 1295
+    },
     "status": "rascunho"
   },
   {
@@ -8945,6 +10430,15 @@
       "author": "Myroslava Protsiv et al.",
       "public_domain": false,
       "url": "https://doi.org/10.7554/eLife.49555"
+    },
+    "image": {
+      "url": "/cards/corpo-37-graus.webp",
+      "alt": "Carl Wunderlich, o médico que fixou os 37 °C como temperatura normal.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Carl_August_Wunderlich.jpg",
+      "width": 290,
+      "height": 403
     },
     "status": "rascunho"
   },
@@ -8973,6 +10467,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.1114999109"
     },
+    "image": {
+      "url": "/cards/mus-stradivarius-cego.webp",
+      "alt": "Antonio Stradivari em sua oficina, pintura de Edgar Bundy.",
+      "credit": "Edgar Bundy",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Stradshp.jpg",
+      "width": 526,
+      "height": 358
+    },
     "status": "rascunho"
   },
   {
@@ -8999,6 +10502,15 @@
       "author": "International Organization for Standardization",
       "public_domain": false,
       "url": null
+    },
+    "image": {
+      "url": "/cards/mus-la-440.webp",
+      "alt": "Um diapasão.",
+      "credit": "Wikimedia Commons",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:TuningFork659Hz.jpg",
+      "width": 640,
+      "height": 414
     },
     "status": "rascunho"
   },
@@ -9027,6 +10539,15 @@
       "public_domain": true,
       "url": null
     },
+    "image": {
+      "url": "/cards/mus-cravo-bem-temperado.webp",
+      "alt": "Página de rosto do manuscrito de O Cravo Bem Temperado, de Bach (1722).",
+      "credit": "Johann Sebastian Bach",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Bach-wtc1-title-ms.jpg",
+      "width": 800,
+      "height": 1283
+    },
     "status": "rascunho"
   },
   {
@@ -9053,6 +10574,15 @@
       "author": "Ted R. Schultz e Seán G. Brady",
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.0711024105"
+    },
+    "image": {
+      "url": "/cards/nat-formigas-agricultoras.webp",
+      "alt": "Saúvas da espécie Atta cephalotes carregando pedaços de folha.",
+      "credit": "Pjt56",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Atta_cephalotes-pjt.jpg",
+      "width": 800,
+      "height": 563
     },
     "status": "rascunho"
   },
@@ -9081,6 +10611,15 @@
       "public_domain": false,
       "url": "https://doi.org/10.1016/j.cub.2018.09.061"
     },
+    "image": {
+      "url": "/cards/nat-cupinzeiros-caatinga.webp",
+      "alt": "Cupins-operários.",
+      "credit": "Scott Bauer, USDA",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Coptotermes_formosanus_shiraki_USGov_k8204-7.jpg",
+      "width": 800,
+      "height": 1201
+    },
     "status": "rascunho"
   },
   {
@@ -9107,6 +10646,15 @@
       "author": "Nathan J. Mlot, Craig A. Tovey e David L. Hu",
       "public_domain": false,
       "url": "https://doi.org/10.1073/pnas.1016658108"
+    },
+    "image": {
+      "url": "/cards/nat-formigas-jangada.webp",
+      "alt": "Formigas-de-fogo.",
+      "credit": "Stephen Ausmus",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Fire_ants_01.jpg",
+      "width": 800,
+      "height": 1429
     },
     "status": "rascunho"
   },
@@ -9214,6 +10762,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/5682"
     },
+    "image": {
+      "url": "/cards/filo-kant-imperativo.webp",
+      "alt": "Immanuel Kant, retratado por Johann Gottlieb Becker em 1768.",
+      "credit": "Johann Gottlieb Becker",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+      "width": 800,
+      "height": 1044
+    },
     "status": "rascunho"
   },
   {
@@ -9240,6 +10797,15 @@
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/4705"
     },
+    "image": {
+      "url": "/cards/filo-hume-ser-dever.webp",
+      "alt": "David Hume, retratado por Allan Ramsay.",
+      "credit": "Allan Ramsay",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg",
+      "width": 800,
+      "height": 968
+    },
     "status": "rascunho"
   },
   {
@@ -9265,6 +10831,15 @@
       "author": "John Stuart Mill",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/34901"
+    },
+    "image": {
+      "url": "/cards/filo-mill-dano.webp",
+      "alt": "John Stuart Mill por volta de 1870.",
+      "credit": "London Stereoscopic Company",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+      "width": 800,
+      "height": 1005
     },
     "status": "rascunho"
   },
@@ -9293,6 +10868,15 @@
       "public_domain": true,
       "url": "https://patents.google.com/patent/US542846A/en"
     },
+    "image": {
+      "url": "/cards/car-diesel-sem-vela.webp",
+      "alt": "Rudolf Diesel.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Rudolf_Diesel2.jpg",
+      "width": 538,
+      "height": 717
+    },
     "status": "rascunho"
   },
   {
@@ -9319,6 +10903,15 @@
       "author": "Henry Ford e Samuel Crowther",
       "public_domain": true,
       "url": "https://www.gutenberg.org/ebooks/7213"
+    },
+    "image": {
+      "url": "/cards/car-ford-qualquer-cor.webp",
+      "alt": "Um Ford Model T de 1925.",
+      "credit": "ModelTMitch",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -9347,6 +10940,15 @@
       "public_domain": false,
       "url": null
     },
+    "image": {
+      "url": "/cards/car-proalcool.webp",
+      "alt": "Carros flex brasileiros.",
+      "credit": "Mariordo",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Six_full_flex-fuel_Brazilian_automobiles_09_2008.jpg",
+      "width": 800,
+      "height": 1063
+    },
     "status": "rascunho"
   },
   {
@@ -9373,6 +10975,15 @@
       "author": "Dean R. Snow",
       "public_domain": false,
       "url": "https://doi.org/10.7183/0002-7316.78.4.746"
+    },
+    "image": {
+      "url": "/cards/arte-maos-rupestres.webp",
+      "alt": "Mãos pintadas na Cueva de las Manos, na Patagônia argentina.",
+      "credit": "Mariano",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+      "width": 800,
+      "height": 600
     },
     "status": "rascunho"
   },
@@ -9401,6 +11012,15 @@
       "public_domain": false,
       "url": "https://whc.unesco.org/en/list/606/"
     },
+    "image": {
+      "url": "/cards/arte-serra-capivara.webp",
+      "alt": "A Pedra Furada, no Parque Nacional da Serra da Capivara, no Piauí.",
+      "credit": "Cleude",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:20030924PPedraFurada9.jpg",
+      "width": 512,
+      "height": 384
+    },
     "status": "rascunho"
   },
   {
@@ -9427,6 +11047,588 @@
       "author": "UNESCO World Heritage Centre",
       "public_domain": false,
       "url": "https://whc.unesco.org/en/list/85/"
+    },
+    "image": {
+      "url": "/cards/arte-lascaux-respiracao.webp",
+      "alt": "Auroques, cavalos e cervos pintados na caverna de Lascaux.",
+      "credit": "EU",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+      "width": 720,
+      "height": 472
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-seneca-vindica-te",
+    "card_type": "ideia",
+    "title": "“Reivindica-te para ti”: a primeira carta de Sêneca é sobre o tempo que escorre sem você perceber",
+    "body": "Sêneca abre suas cartas com um alerta: parte do nosso tempo é arrancada, parte é furtada e parte simplesmente escorre. A pior perda é a da distração. Ele pede ao amigo Lucílio que trate cada hora como posse sua e a recupere. Quem segura o dia de hoje depende menos do amanhã.",
+    "practice": "Escolha hoje uma hora que costuma escorrer — rolagem, espera, TV ligada — e dê a ela um uso escolhido por você. Depois anote o que fez com ela.",
+    "explanation": "As Cartas a Lucílio foram escritas por Sêneca nos últimos anos de vida, por volta de 63 a 65 d.C., já afastado da corte de Nero. São 124 cartas a um amigo mais jovem, cada uma com um conselho prático. A primeira começa com uma ordem curta: “Vindica te tibi” — reivindica-te para ti mesmo.\n\nSêneca observa que tratamos o tempo de um jeito estranho. Ninguém entrega dinheiro a qualquer um, mas entregamos horas sem pensar. E, quando alguém nos dá tempo, nem consideramos que recebemos algo. Ele resume: grande parte da vida passa fazendo o mal, a maior parte fazendo nada, e a vida inteira fazendo outra coisa.\n\nO remédio não é correr mais, e sim prestar atenção. Ele conta que anota onde vai o próprio tempo, como um administrador que, mesmo perdendo dinheiro, sabe dizer quanto e por quê. Saber para onde as horas vão já é o primeiro passo para recuperá-las.",
+    "example": "Muitos celulares mostram o tempo de tela por aplicativo. Olhar esse número uma vez por semana é fazer, com tecnologia, o “livro-caixa do tempo” que Sêneca descrevia.",
+    "question": null,
+    "original_excerpt": "Faz assim, meu Lucílio: reivindica-te para ti mesmo, e o tempo que até agora te era tirado, furtado ou que escapava, recolhe-o e guarda-o.",
+    "reference": "Cartas a Lucílio, carta 1",
+    "topics": [
+      "estoicismo",
+      "habitos",
+      "filosofia"
+    ],
+    "thread_key": "cartas-a-lucilio",
+    "thread_order": 1,
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio (livro I)",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep1.shtml"
+    },
+    "image": {
+      "url": "/cards/esto-seneca-vindica-te.webp",
+      "alt": "Manuscrito medieval das Cartas a Lucílio, de Sêneca, na Biblioteca Laurenziana, em Florença.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Seneca_the_Younger,_Letters,_Florence,_Plut._45.33.jpg",
+      "width": 800,
+      "height": 1129
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-seneca-ensaiar-pobreza",
+    "card_type": "ideia",
+    "title": "Sêneca recomendava viver alguns dias como pobre — de propósito — para perder o medo da pobreza",
+    "body": "Numa de suas cartas, Sêneca sugere separar alguns dias para comer pouco e mal, vestir roupa grosseira e, no fim, perguntar: “era disto que eu tinha medo?”. O treino mostra que o pior cenário é suportável. Assim a pessoa aproveita o conforto sem ficar refém dele.",
+    "practice": "Faça um pequeno ensaio de desconforto: um dia sem delivery, um banho frio, uma semana sem compras supérfluas. Repare no que realmente faltou.",
+    "explanation": "Na carta 18, escrita durante as Saturnálias, a festa em que Roma inteira se entregava a banquetes, Sêneca propõe um exercício estranho. Em vez de fugir da festa ou cair nela, Lucílio deveria treinar a mente: alguns dias contentando-se com o mínimo, com comida barata e roupa dura, para descobrir que isso não é o fim do mundo.\n\nEle compara o exercício ao treino dos soldados, que cavam trincheiras em tempo de paz para não se cansarem na guerra. A mente que já experimentou a escassez de propósito não entra em pânico quando a sorte muda. Na mesma carta, Sêneca conta que o próprio Epicuro tinha dias fixos em que comia pouco, para testar se faltava algo à sua felicidade.\n\nA ideia aparece hoje em práticas como o desconforto voluntário. O ponto não é desprezar o conforto, e sim saber que sua tranquilidade não depende dele.",
+    "example": "Quem passa um fim de semana acampando, com pouca coisa, costuma voltar dizendo que precisava de muito menos do que imaginava. É a carta 18 em versão moderna.",
+    "question": null,
+    "original_excerpt": "Reserva alguns dias em que, contente com a comida mais escassa e barata e com roupa dura e áspera, digas a ti mesmo: “Era disto que eu tinha medo?”",
+    "reference": "Cartas a Lucílio, carta 18",
+    "topics": [
+      "estoicismo",
+      "dinheiro",
+      "habitos"
+    ],
+    "thread_key": "cartas-a-lucilio",
+    "thread_order": 2,
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio (livro II)",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep2.shtml"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-seneca-mudar-alma",
+    "card_type": "curiosidade",
+    "title": "“Você precisa mudar de alma, não de céu”: por que a viagem não curou a tristeza de Lucílio",
+    "body": "Lucílio viajou para longe e voltou tão angustiado quanto partiu. Sêneca respondeu sem rodeios: você precisa mudar a alma, não o céu. Para onde quer que vá, você leva a si mesmo junto. Ele cita Sócrates, que dizia o mesmo a quem reclamava que as viagens não adiantavam.",
+    "practice": "Antes de planejar uma grande mudança para fugir de um problema — cidade, emprego, relacionamento —, escreva qual é o problema e se ele vai na mala com você.",
+    "explanation": "A carta 28 começa com uma queixa do amigo: ele percorreu muitos lugares e não conseguiu se livrar do peso que sentia. Sêneca diz que isso não deveria surpreender ninguém. Atravessar o mar e ver cidades sumirem no horizonte não muda o que vai dentro da pessoa. Os vícios e as preocupações acompanham o viajante.\n\nEle lembra a resposta de Sócrates a alguém que reclamava da mesma coisa: por que você se espanta, se leva a si mesmo junto? A viagem pode até distrair, mas, enquanto o peso não for resolvido, cada lugar novo apenas troca o cenário da mesma inquietação.\n\nSêneca não condena viajar. Ele diz que, depois que a pessoa muda por dentro, qualquer lugar fica agradável, até o mais simples. A ordem é que importa: primeiro arrumar a mente, depois aproveitar o mundo.",
+    "example": "Muita gente troca de emprego por causa de um chefe difícil e, no novo lugar, repete os mesmos conflitos. Às vezes a mudança necessária era em como reagir, não no endereço.",
+    "question": null,
+    "original_excerpt": "Precisas mudar de alma, não de céu.",
+    "reference": "Cartas a Lucílio, carta 28",
+    "topics": [
+      "estoicismo",
+      "psicologia",
+      "filosofia"
+    ],
+    "thread_key": "cartas-a-lucilio",
+    "thread_order": 3,
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio (livro III)",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep3.shtml"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-seneca-escravos-homens",
+    "card_type": "ideia",
+    "title": "“São escravos.” “Não: são pessoas.” A carta em que Sêneca enfrentou o preconceito do seu tempo",
+    "body": "Em Roma, tratar escravos como objetos era normal. Sêneca escreveu a Lucílio elogiando-o por conviver com eles e rebateu cada desculpa: são pessoas, companheiros de casa, amigos humildes. E deixou uma regra: trate quem está abaixo de você como gostaria de ser tratado por quem está acima.",
+    "practice": "Observe como você fala com garçons, porteiros, atendentes e entregadores. Se mudaria o tom diante de alguém “importante”, ajuste — é o teste da carta 47.",
+    "explanation": "Na carta 47, Sêneca descreve uma cena comum: o senhor come até passar mal, enquanto os escravos ficam de pé a noite inteira, proibidos até de tossir. Ele chama isso de arrogância e lembra que a sorte pode inverter as posições. Pessoas livres e ricas tinham sido escravizadas depois de guerras e derrotas.\n\nA resposta ao preconceito vem em sequência: “São escravos.” Não, são pessoas. “São escravos.” Não, são companheiros. “São escravos.” Não, são amigos humildes. Para os estoicos, todos compartilham a mesma razão e a mesma natureza humana, e a posição social é algo que a sorte dá e tira.\n\nÉ importante não romantizar: Sêneca era um homem riquíssimo, dono de escravos, e não pediu o fim da escravidão. Mesmo assim, a carta foi um passo raro para sua época e continua sendo um bom espelho para relações de poder no trabalho e em casa.",
+    "example": "Muitos recrutadores observam como o candidato trata a recepcionista ou o motorista. É uma forma prática de aplicar a regra de Sêneca: o caráter aparece no trato com quem não pode retribuir.",
+    "question": null,
+    "original_excerpt": "“São escravos.” Não, são pessoas. “São escravos.” Não, são companheiros de casa. “São escravos.” Não, são amigos humildes.",
+    "reference": "Cartas a Lucílio, carta 47",
+    "topics": [
+      "estoicismo",
+      "historia",
+      "filosofia"
+    ],
+    "thread_key": "estoicos-e-os-outros",
+    "thread_order": 1,
+    "source": {
+      "kind": "carta",
+      "title": "Cartas a Lucílio (livro V)",
+      "author": "Sêneca",
+      "public_domain": true,
+      "url": "https://www.thelatinlibrary.com/sen/seneca.ep5.shtml"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-marco-retiro-interior",
+    "card_type": "ideia",
+    "title": "Marco Aurélio ensinava a tirar férias sem sair do lugar: o retiro dentro de si",
+    "body": "As pessoas buscam casas no campo, praias e montanhas para descansar. Marco Aurélio, imperador de Roma, achava isso ingênuo: a qualquer momento você pode se recolher dentro de si mesmo. Não há lugar mais tranquilo do que a própria mente, desde que ela esteja arrumada com alguns princípios simples.",
+    "practice": "Prepare três frases curtas que te acalmam — sobre o que depende de você, sobre a brevidade das coisas, sobre o que importa. Use-as como “retiro” de dois minutos nos dias difíceis.",
+    "explanation": "No livro IV das Meditações, Marco Aurélio comenta o desejo de fugir para lugares isolados, que ele mesmo sentia. Sua resposta é que essa busca vem de uma ideia simplória: a de que a paz está num endereço. O lugar mais silencioso e livre de problemas, diz ele, é a própria alma, para quem tem dentro de si pensamentos que trazem tranquilidade.\n\nPor isso, recomenda fazer esse retiro com frequência e renovar-se nele. Os princípios que levaria para lá deveriam ser poucos e básicos, para que bastasse lembrá-los para se acalmar. Entre eles, que as coisas não tocam a alma por si mesmas, e que tudo o que vemos muda depressa.\n\nA ideia é semelhante a técnicas modernas de pausa e respiração: um intervalo curto, feito no meio da rotina, que muda o estado mental sem depender de viajar ou de ter tempo livre.",
+    "example": "No trânsito parado, em vez de buzinar, feche os olhos por um minuto (se estiver parado e em segurança) e repita: “isto não depende de mim; minha resposta, sim”. É o retiro portátil de Marco Aurélio.",
+    "question": null,
+    "original_excerpt": "Quando quiseres, está em teu poder retirar-te para dentro de ti mesmo; e em nenhum lugar o homem se retira com mais quietude do que na própria alma.",
+    "reference": "Meditações, livro IV, 3",
+    "topics": [
+      "estoicismo",
+      "saude-do-corpo",
+      "habitos"
+    ],
+    "thread_key": "estoicos-e-os-outros",
+    "thread_order": 2,
+    "source": {
+      "kind": "livro",
+      "title": "Meditações",
+      "author": "Marco Aurélio",
+      "public_domain": true,
+      "url": "https://www.gutenberg.org/ebooks/2680"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "esto-marco-promontorio",
+    "card_type": "ideia",
+    "title": "“Seja como o promontório”: a imagem de Marco Aurélio para quando a vida bate sem parar",
+    "body": "Marco Aurélio comparava a pessoa firme a um rochedo no mar: as ondas batem o tempo todo, ele continua de pé, e ao seu redor a água se acalma. Em seguida, ele corrige a queixa “que azar o meu!”: sorte é conseguir suportar o que aconteceu sem se deixar quebrar.",
+    "practice": "Quando algo ruim acontecer, troque “por que comigo?” por “como eu quero atravessar isso?”. A segunda pergunta te devolve o leme.",
+    "explanation": "No livro IV das Meditações aparece uma das imagens mais conhecidas do estoicismo: ser como o promontório, a ponta de terra que avança no mar. As ondas não param de bater, e mesmo assim ele permanece, e as ondas em volta acabam se aquietando. Não é falta de sentimento, e sim estabilidade.\n\nLogo depois, Marco Aurélio imagina alguém reclamando: “Que infelicidade a minha, isso me aconteceu!”. Ele propõe outra frase: “Que sorte a minha, isso aconteceu e eu continuo sem sofrer, sem ser esmagado pelo presente e sem temer o futuro”. Qualquer pessoa poderia ter passado por aquilo, mas nem todas atravessariam com essa firmeza.\n\nPara os estoicos, o fato em si é neutro. O que torna um acontecimento um desastre ou uma prova de caráter é a forma como respondemos. É a mesma ideia por trás da resiliência estudada hoje pela psicologia.",
+    "example": "Um time que perde o primeiro jogo e diz “agora sabemos onde melhorar” está sendo promontório. O que diz “sempre dá errado pra gente” está sendo onda.",
+    "question": null,
+    "original_excerpt": "Sê como o promontório contra o qual as ondas batem sem cessar: ele permanece firme, e ao seu redor se acalma a fúria das águas.",
+    "reference": "Meditações, livro IV, 49",
+    "topics": [
+      "estoicismo",
+      "psicologia"
+    ],
+    "thread_key": "estoicos-e-os-outros",
+    "thread_order": 3,
+    "source": {
+      "kind": "livro",
+      "title": "Meditações",
+      "author": "Marco Aurélio",
+      "public_domain": true,
+      "url": "https://www.gutenberg.org/ebooks/2680"
+    },
+    "image": {
+      "url": "/cards/esto-marco-promontorio.webp",
+      "alt": "Promontório no litoral sul da Inglaterra, batido pelas ondas do mar.",
+      "credit": "JimChampion",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Freshwater_steps_promontory_east_side.jpg",
+      "width": 800,
+      "height": 1067
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "lin-bouba-kiki",
+    "card_type": "pergunta",
+    "title": "Uma forma é redonda e a outra é pontuda. Qual delas se chama “bouba” e qual se chama “kiki”?",
+    "body": "Quase todo mundo responde igual: a redonda é “bouba” e a pontuda é “kiki”. Um estudo com falantes de 25 línguas, de vários sistemas de escrita, encontrou a mesma escolha na grande maioria das pessoas. Os sons das palavras parecem carregar formas — e isso atravessa culturas.",
+    "practice": "Ao dar nome a um produto, projeto ou bicho de estimação, preste atenção nos sons: vogais abertas e consoantes suaves soam macias; “i”, “k” e “t” soam rápidas e afiadas.",
+    "explanation": "O experimento começou com o psicólogo Wolfgang Köhler, nos anos 1920, usando as palavras inventadas “maluma” e “takete”. Décadas depois, os neurocientistas Vilayanur Ramachandran e Edward Hubbard o popularizaram com “bouba” e “kiki”. A dúvida era se o efeito vinha da escrita: a letra “k” é pontuda, e a letra “b” é arredondada.\n\nAleksandra Ćwiek e colegas testaram 917 pessoas que falavam 25 línguas diferentes, escritas em dez sistemas, de alfabetos a ideogramas. O efeito apareceu na maioria das línguas e, no total, cerca de 72% das respostas combinaram “bouba” com a forma redonda, muito acima do acaso.\n\nUma explicação é que o próprio jeito de pronunciar imita as formas: em “bouba”, os lábios se arredondam; em “kiki”, a língua faz movimentos curtos e tensos. Esse tipo de ligação entre som e sentido se chama simbolismo sonoro.",
+    "example": "Marcas de sorvete e de chocolate costumam ter nomes com sons redondos e suaves; marcas de energéticos e de ferramentas preferem sons curtos e duros, como “k”, “t” e “x”.",
+    "question": "Que outro par de palavras inventadas você acha que todo mundo associaria a coisas diferentes, como algo pesado e algo leve?",
+    "original_excerpt": null,
+    "reference": "Philosophical Transactions of the Royal Society B, 377(1841), 2022",
+    "topics": [
+      "linguas",
+      "psicologia",
+      "ciencia"
+    ],
+    "thread_key": "sons-que-significam",
+    "thread_order": 1,
+    "source": {
+      "kind": "artigo",
+      "title": "The bouba/kiki effect is robust across cultures and writing systems",
+      "author": "Aleksandra Ćwiek, Susanne Fuchs e outros",
+      "public_domain": false,
+      "url": "https://doi.org/10.1098/rstb.2020.0390"
+    },
+    "image": {
+      "url": "/cards/lin-bouba-kiki.webp",
+      "alt": "As duas formas do experimento: uma pontuda e uma arredondada. Qual é “kiki” e qual é “bouba”?",
+      "credit": "Andrew Dunn e Bendž",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Booba-Kiki.svg",
+      "width": 800,
+      "height": 408
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "lin-huh-universal",
+    "card_type": "curiosidade",
+    "title": "“Hã?” pode ser a palavra mais universal que existe: ela soa quase igual em línguas do mundo inteiro",
+    "body": "Quando não entendemos algo, soltamos um “hã?”. Pesquisadores gravaram conversas reais em dez línguas muito diferentes, da Islândia ao Laos, e encontraram praticamente o mesmo som, com a mesma entonação de pergunta. E não é um grunhido instintivo: é uma palavra de verdade, aprendida e adaptada a cada língua.",
+    "practice": "Numa conversa importante, não finja que entendeu. Um “hã?” ou “como assim?” no momento certo evita minutos de mal-entendido depois.",
+    "explanation": "Mark Dingemanse, Francisco Torreira e Nick Enfield analisaram conversas espontâneas em línguas como islandês, espanhol, holandês, mandarim, lao, siwu, de Gana, e cha'palaa, do Equador. Em todas, a pessoa que não entendia usava uma sílaba curta, com vogal neutra, às vezes precedida de um “h”, e entonação de pergunta. As diferenças eram pequenas, como a melodia subindo em algumas línguas e descendo em outras.\n\nOs autores mostraram que “hã?” é uma palavra e não um reflexo: ele segue as regras de som de cada língua, e as crianças precisam aprendê-lo, como qualquer outra palavra.\n\nPor que ele seria tão parecido em todo lugar? A explicação proposta é a evolução convergente. Toda conversa precisa de um jeito rápido de pedir reparo, e o som mais fácil de produzir, quase sem mexer a boca, venceu em todos os lugares.",
+    "example": "Em espanhol se diz “¿eh?”, em holandês “hè?” e em mandarim “a?”. Se você se perder numa conversa no exterior, o seu “hã?” brasileiro provavelmente vai ser entendido.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "PLoS ONE, 8(11), 2013",
+    "topics": [
+      "linguas",
+      "comunicacao",
+      "curiosidades-do-dia-a-dia"
+    ],
+    "thread_key": "sons-que-significam",
+    "thread_order": 2,
+    "source": {
+      "kind": "artigo",
+      "title": "Is “Huh?” a Universal Word? Conversational Infrastructure and the Convergent Evolution of Linguistic Items",
+      "author": "Mark Dingemanse, Francisco Torreira e N. J. Enfield",
+      "public_domain": false,
+      "url": "https://doi.org/10.1371/journal.pone.0078273"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "lin-nariz-n",
+    "card_type": "curiosidade",
+    "title": "Em milhares de línguas, a palavra para “nariz” tende a ter o som de “n” — e isso não é coincidência",
+    "body": "Um estudo comparou palavras básicas em quase dois terços das línguas do mundo e encontrou padrões que se repetem sem que as línguas sejam parentes. “Nariz” tende a ter “n”; “língua”, o som de “l”; “pequeno”, a vogal “i”; “redondo” e “vermelho”, o som de “r”. A ideia de que todo nome é arbitrário levou um golpe.",
+    "practice": "Ao aprender palavras de uma língua nova, procure essas pistas sonoras. Associar o som ao significado — como “nariz” e o som nasal — ajuda a memorizar.",
+    "explanation": "Desde Ferdinand de Saussure, a linguística ensinava que a ligação entre som e significado é arbitrária: não há motivo para uma árvore se chamar “árvore”. Damián Blasi e colegas testaram isso em grande escala, com listas de cerca de cem conceitos básicos em milhares de línguas e dialetos.\n\nDepois de descontar parentesco entre línguas e empréstimos entre vizinhos, sobraram dezenas de associações fortes. Além dos exemplos de nariz, língua, pequeno e redondo, palavras para “areia” tendem a ter “s”, e o pronome “eu” tende a evitar certos sons, como “u”, “p”, “b” e “t”.\n\nAs causas ainda são discutidas. Algumas parecem vir do corpo: pronunciar “n” faz o ar passar pelo nariz, e “l” depende da língua. Outras são mais misteriosas. O estudo não diz que as palavras deixaram de ser em grande parte arbitrárias, e sim que existe uma camada de som com significado que aparece no mundo inteiro.",
+    "example": "Em português, “nariz”; em inglês, “nose”; em alemão, “Nase”; em hindi, “nāk”. Algumas dessas línguas são parentes, mas o padrão aparece também em famílias sem nenhuma ligação.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "PNAS, 113(39), 2016",
+    "topics": [
+      "linguas",
+      "ciencia"
+    ],
+    "thread_key": "sons-que-significam",
+    "thread_order": 3,
+    "source": {
+      "kind": "artigo",
+      "title": "Sound–meaning association biases evidenced across thousands of languages",
+      "author": "Damián E. Blasi, Søren Wichmann e outros",
+      "public_domain": false,
+      "url": "https://doi.org/10.1073/pnas.1605782113"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "fe-boecio-roda",
+    "card_type": "ideia",
+    "title": "Condenado à morte, Boécio escreveu na prisão que a sorte é uma roda — e que reclamar dela é não entender o jogo",
+    "body": "Boécio foi um dos homens mais poderosos de Roma e caiu de uma vez: acusado de traição, foi preso e executado. Na cela, escreveu A Consolação da Filosofia. Num trecho, a própria Fortuna fala: ela gira a roda, quem sobe pode descer, e se a roda parasse não seria mais a roda da Fortuna.",
+    "practice": "Quando algo bom acontecer, aproveite sabendo que é empréstimo. Quando algo ruim acontecer, lembre que a roda também gira para cima. Isso tira o peso dos dois extremos.",
+    "explanation": "Anício Mânlio Severino Boécio serviu ao rei ostrogodo Teodorico, na Itália, por volta do ano 500, e chegou ao alto cargo de mestre dos ofícios. Acusado de conspirar com Constantinopla, perdeu tudo, foi preso em Pavia e executado por volta de 524. Na prisão, escreveu um diálogo com a Filosofia, que aparece como uma mulher majestosa para tratar sua tristeza.\n\nNo livro II, a Filosofia dá voz à Fortuna, que se defende: o céu alterna dia e noite, o ano alterna flores e tempestades, o mar alterna calma e ondas. Por que só ela deveria ser constante? Seu jogo é girar a roda, e quem aceita subir precisa aceitar descer.\n\nA obra foi uma das mais lidas da Idade Média e uniu ideias estoicas, platônicas e cristãs. A conclusão de Boécio é que a felicidade verdadeira não pode depender do que a roda leva embora.",
+    "example": "Atletas que viram campeões sabem que a próxima temporada começa do zero. Os que lidam melhor com isso costumam ver a vitória como fase, não como identidade.",
+    "question": null,
+    "original_excerpt": "Estás tentando deter o giro da roda? Ó mais tolo dos mortais, se ela parar, deixa de ser a roda da Fortuna.",
+    "reference": "A Consolação da Filosofia, livro II",
+    "topics": [
+      "fe-e-espiritualidade",
+      "filosofia",
+      "historia"
+    ],
+    "thread_key": "consolo-em-tempos-dificeis",
+    "thread_order": 1,
+    "source": {
+      "kind": "livro",
+      "title": "A Consolação da Filosofia",
+      "author": "Boécio",
+      "public_domain": true,
+      "url": "https://www.gutenberg.org/ebooks/14328"
+    },
+    "image": {
+      "url": "/cards/fe-boecio-roda.webp",
+      "alt": "Boécio em ilustração medieval.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Boethius.jpeg",
+      "width": 499,
+      "height": 705
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "fe-irmao-lourenco-cozinha",
+    "card_type": "curiosidade",
+    "title": "Um cozinheiro de convento descobriu que dava para rezar no meio da bagunça da cozinha",
+    "body": "Irmão Lourenço trabalhou anos na cozinha de um convento em Paris, um serviço que, segundo ele, detestava. Mesmo assim, ficou famoso pela calma: dizia que o tempo do trabalho não era diferente do tempo da oração. No barulho das panelas, com várias pessoas pedindo coisas, sentia a mesma paz que de joelhos na capela.",
+    "practice": "Escolha uma tarefa repetitiva do seu dia — lavar louça, dirigir, arrumar a casa — e faça-a com atenção total, sem pressa e sem celular, como se ela importasse.",
+    "explanation": "Nicolas Herman nasceu na Lorena, no leste da França, por volta de 1614. Foi soldado na Guerra dos Trinta Anos e, depois de ferido, entrou como irmão leigo no convento dos carmelitas descalços de Paris, onde recebeu o nome de Lourenço da Ressurreição. Passou cerca de quinze anos na cozinha e, mais tarde, consertando sandálias.\n\nEle não deixou tratados. Depois de sua morte, em 1691, o padre Joseph de Beaufort reuniu conversas e cartas no livro que ficou conhecido como A Prática da Presença de Deus. A ideia central é simples: em vez de separar momentos “sagrados” e “comuns”, fazer tudo, até cozinhar e lavar panelas, como um ato de atenção e de amor.\n\nO livro é lido até hoje por cristãos de várias tradições e também por quem busca atenção plena sem religião. O que ele propõe é transformar a rotina em lugar de presença, sem precisar sair dela.",
+    "example": "Há quem transforme o café da manhã num pequeno ritual: preparar sem pressa, sentir o cheiro, agradecer. São cinco minutos que mudam o tom do resto do dia.",
+    "question": null,
+    "original_excerpt": "O tempo do trabalho não é, para mim, diferente do tempo da oração. No barulho e na confusão da minha cozinha, enquanto várias pessoas me pedem coisas diferentes ao mesmo tempo, possuo Deus com a mesma tranquilidade como se estivesse de joelhos.",
+    "reference": "A Prática da Presença de Deus (1692)",
+    "topics": [
+      "fe-e-espiritualidade",
+      "habitos",
+      "historia"
+    ],
+    "thread_key": "consolo-em-tempos-dificeis",
+    "thread_order": 2,
+    "source": {
+      "kind": "livro",
+      "title": "A Prática da Presença de Deus",
+      "author": "Irmão Lourenço da Ressurreição",
+      "public_domain": true,
+      "url": "https://www.gutenberg.org/ebooks/5657"
+    },
+    "image": {
+      "url": "/cards/fe-irmao-lourenco-cozinha.webp",
+      "alt": "Irmão Lourenço trabalhando na cozinha do convento.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Brother_Lawrence_in_the_kitchen.jpg",
+      "width": 381,
+      "height": 420
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "fe-juliana-avela",
+    "card_type": "ideia",
+    "title": "“Tudo ficará bem”: a frase de uma mística inglesa que atravessou a peste e chegou até hoje",
+    "body": "Em 1373, gravemente doente, Juliana de Norwich teve visões que depois escreveu no que é considerado o primeiro livro em inglês escrito por uma mulher. Numa delas, viu todo o universo do tamanho de uma avelã na palma da mão. Noutra, ouviu: “tudo ficará bem, e todas as coisas ficarão bem”. Ela viveu numa Inglaterra devastada pela peste.",
+    "practice": "Nos dias de angústia, segure algo pequeno na mão — uma semente, uma pedra — e lembre que o mundo inteiro já foi visto assim: frágil, mas sustentado.",
+    "explanation": "Juliana viveu em Norwich, no leste da Inglaterra, no século XIV, uma época de pestes que mataram boa parte da população. Aos trinta anos, quase morreu de uma doença e, em maio de 1373, teve uma série de visões. Passou o resto da vida como anacoreta, recolhida numa cela ao lado de uma igreja, refletindo sobre elas. Seu livro, Revelações do Amor Divino, é considerado o primeiro em inglês escrito por uma mulher.\n\nNa visão da avelã, ela pergunta o que é aquilo e ouve: “é tudo o que foi feito”. Pergunta como pode durar, sendo tão pequeno, e entende que dura porque é amado. Mais adiante, diante da dor e do mal no mundo, recebe a frase que ficou famosa: tudo ficará bem.\n\nNão é um otimismo ingênuo. Juliana fala do sofrimento sem esconder nada. A frase propõe uma confiança que não nega a dor, mas se recusa a deixar que ela tenha a última palavra.",
+    "example": "O poeta T. S. Eliot citou a frase de Juliana em “Little Gidding”, escrito durante os bombardeios da Segunda Guerra. Ela continua sendo repetida em momentos de crise.",
+    "question": null,
+    "original_excerpt": "Mas tudo ficará bem, e tudo ficará bem, e todas as coisas, de todo modo, ficarão bem.",
+    "reference": "Revelações do Amor Divino, cap. XXVII (visões de 1373)",
+    "topics": [
+      "fe-e-espiritualidade",
+      "historia",
+      "arte"
+    ],
+    "thread_key": "consolo-em-tempos-dificeis",
+    "thread_order": 3,
+    "source": {
+      "kind": "livro",
+      "title": "Revelações do Amor Divino",
+      "author": "Juliana de Norwich",
+      "public_domain": true,
+      "url": "https://www.gutenberg.org/ebooks/52958"
+    },
+    "image": {
+      "url": "/cards/fe-juliana-avela.webp",
+      "alt": "Estátua de Juliana de Norwich na Catedral de Norwich, na Inglaterra.",
+      "credit": "Poliphilo",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Dame_Julian_crop.jpg",
+      "width": 683,
+      "height": 713
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "neg-efeito-hawthorne",
+    "card_type": "curiosidade",
+    "title": "O famoso “efeito Hawthorne” saiu de dados que quase ninguém tinha visto — e, quando apareceram, a história encolheu",
+    "body": "Manuais de administração contam que, numa fábrica dos anos 1920, a produtividade subia com qualquer mudança na iluminação, só porque os operários se sentiam observados. Décadas depois, economistas encontraram os dados originais, que pareciam perdidos. Os padrões espetaculares descritos nos livros não estavam lá; sobravam apenas indícios fracos.",
+    "practice": "Antes de citar um estudo famoso numa reunião, procure se alguém já reanalisou os dados. Histórias boas demais costumam ter sido simplificadas pelo caminho.",
+    "explanation": "Os experimentos de iluminação aconteceram na fábrica Hawthorne, da Western Electric, perto de Chicago, entre 1924 e 1927. Segundo a versão popular, os pesquisadores aumentavam a luz e a produção subia; diminuíam a luz e a produção subia de novo. A conclusão virou lei de bolso: ser observado muda o comportamento, e o nome “efeito Hawthorne” entrou nos livros.\n\nSteven Levitt e John List localizaram os registros originais da produção e os analisaram com métodos modernos. Concluíram que as descrições dos padrões impressionantes eram, na prática, inventadas pelos relatos posteriores. A produção variava com outros fatores, como o calendário dos experimentos, e só havia sinais leves de um efeito da observação.\n\nIsso não quer dizer que observar pessoas nunca muda o que elas fazem. Quer dizer que o estudo-símbolo do fenômeno era muito mais frágil do que a lenda contava.",
+    "example": "Em pesquisas de satisfação, é comum o atendimento “melhorar” na semana em que a equipe sabe que está sendo avaliada. O efeito da observação pode existir — só não prove isso com a história da fábrica.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "American Economic Journal: Applied Economics, 3(1), 2011",
+    "topics": [
+      "negocios",
+      "psicologia",
+      "historia"
+    ],
+    "thread_key": "equipes-e-produtividade",
+    "thread_order": 1,
+    "source": {
+      "kind": "artigo",
+      "title": "Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments",
+      "author": "Steven D. Levitt e John A. List",
+      "public_domain": false,
+      "url": "https://doi.org/10.1257/app.3.1.224"
+    },
+    "image": {
+      "url": "/cards/neg-efeito-hawthorne.webp",
+      "alt": "Vista aérea da fábrica Hawthorne, da Western Electric, perto de Chicago.",
+      "credit": "Western Electric Company",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg",
+      "width": 800,
+      "height": 285
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "neg-preguica-social",
+    "card_type": "ideia",
+    "title": "Quanto maior o grupo, menos cada um se esforça — e quase ninguém percebe que está fazendo isso",
+    "body": "Em experimentos de gritar e bater palmas, cada pessoa fazia menos barulho quando estava em grupo do que sozinha. Em grupos de seis, cada um produzia menos da metade. E não era só falta de coordenação: mesmo quem só acreditava estar em grupo diminuía o esforço. É a preguiça social.",
+    "practice": "Num trabalho em equipe, deixe claro o que é de cada um, com nome e prazo. Quando a contribuição individual fica visível, a preguiça social diminui.",
+    "explanation": "No fim do século XIX, o engenheiro agrícola francês Max Ringelmann notou que, quando várias pessoas puxam uma corda juntas, a força total é menor do que a soma das forças individuais. Bibb Latané, Kipling Williams e Stephen Harkins investigaram o motivo em 1979.\n\nEles pediram a estudantes que gritassem e batessem palmas o mais alto possível, sozinhos ou em grupos. Por pessoa, o som caiu para cerca de 71% em duplas e 40% em grupos de seis. Depois, vendaram os olhos dos participantes e colocaram fones com ruído, fazendo-os acreditar que gritavam com outras pessoas quando, na verdade, estavam sozinhos. O esforço caiu do mesmo jeito.\n\nA conclusão é que parte da perda vem da motivação: quando o resultado individual se dilui no grupo, cada um se esforça menos. Tornar o esforço identificável, ter metas claras e tarefas significativas reduz o problema.",
+    "example": "Em grupos de mensagens com 50 pessoas, uma pergunta costuma ficar sem resposta: cada um acha que outro vai responder. Marcar uma pessoa pelo nome resolve rapidinho.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "Journal of Personality and Social Psychology, 37(6), 1979",
+    "topics": [
+      "negocios",
+      "psicologia",
+      "comunicacao"
+    ],
+    "thread_key": "equipes-e-produtividade",
+    "thread_order": 2,
+    "source": {
+      "kind": "artigo",
+      "title": "Many hands make light the work: The causes and consequences of social loafing",
+      "author": "Bibb Latané, Kipling Williams e Stephen Harkins",
+      "public_domain": false,
+      "url": "https://doi.org/10.1037/0022-3514.37.6.822"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "neg-lei-brooks",
+    "card_type": "ideia",
+    "title": "Colocar mais gente num projeto atrasado costuma atrasá-lo ainda mais — a lei de Brooks",
+    "body": "Fred Brooks gerenciou um dos maiores projetos de software dos anos 1960, na IBM, e tirou uma lição amarga: acrescentar pessoas a um projeto de software atrasado o deixa mais atrasado. Os novatos precisam ser treinados por quem já está ocupado, e cada pessoa a mais multiplica as conversas necessárias.",
+    "practice": "Quando um projeto atrasar, antes de pedir reforço, pergunte: dá para cortar escopo, simplificar ou dividir em partes independentes? Muitas vezes isso ajuda mais do que mais gente.",
+    "explanation": "Em O Mítico Homem-Mês, publicado em 1975, Brooks contou o que aprendeu chefiando o desenvolvimento do sistema operacional OS/360, da IBM. O título critica a ideia de medir trabalho em “homens-mês”, como se pessoas e meses fossem intercambiáveis. Isso só vale para tarefas que podem ser divididas sem comunicação, como colher algodão.\n\nEm projetos complexos, cada pessoa nova precisa aprender o contexto, e quem ensina são justamente os membros mais produtivos. Além disso, os canais de comunicação crescem mais rápido do que a equipe: com 3 pessoas há 3 pares possíveis; com 10, são 45. Brooks resumiu com uma imagem: uma gestação leva nove meses, não importa quantas mulheres sejam designadas para ela.\n\nA lei tem exceções, como pessoas já experientes no projeto ou tarefas bem isoladas. Mas ela continua sendo citada sempre que um prazo apertado tenta ser resolvido só com mais gente.",
+    "example": "Numa mudança de casa, chamar 10 amigos para empacotar a cozinha cria fila e confusão. Dar a cada grupo um cômodo diferente funciona porque as tarefas ficam independentes.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "The Mythical Man-Month, cap. 2 (1975)",
+    "topics": [
+      "negocios",
+      "tecnologia"
+    ],
+    "thread_key": "equipes-e-produtividade",
+    "thread_order": 3,
+    "source": {
+      "kind": "livro",
+      "title": "The Mythical Man-Month",
+      "author": "Frederick P. Brooks Jr.",
+      "public_domain": false,
+      "url": null
+    },
+    "image": {
+      "url": "/cards/neg-lei-brooks.webp",
+      "alt": "Fred Brooks em Berlim, em 2007.",
+      "credit": "SD&M",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fred_Brooks_(cropped_square).jpg",
+      "width": 800,
+      "height": 800
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "dia-pimenta-calor",
+    "card_type": "curiosidade",
+    "title": "A pimenta não é quente: ela engana o sensor que o seu corpo usa para detectar calor de verdade",
+    "body": "Quando você come pimenta, nada esquenta de fato. A capsaicina ativa um sensor nos nervos da boca, o TRPV1, que normalmente dispara com temperaturas acima de uns 43 °C. O cérebro recebe o mesmo alarme de uma queimadura. A descoberta desse sensor rendeu o Nobel de Medicina de 2021.",
+    "practice": "Se a pimenta arder demais, tome leite ou coma algo gorduroso, como iogurte. A capsaicina se dissolve em gordura; a água só espalha o ardor pela boca.",
+    "explanation": "Em 1997, o laboratório de David Julius, na Universidade da Califórnia em São Francisco, procurou o gene responsável pela reação à capsaicina. Eles testaram milhares de genes em células que normalmente não reagem à pimenta, até encontrar um que as fazia responder. A proteína produzida por esse gene era um canal nas membranas dos nervos.\n\nO detalhe mais interessante veio depois: o mesmo canal, chamado TRPV1, também é ativado por calor capaz de causar dor. Por isso a pimenta “queima”, provoca suor e deixa o rosto vermelho, como se o corpo estivesse diante de calor real. Pelo trabalho com sensores de temperatura e tato, Julius dividiu o Nobel de 2021 com Ardem Patapoutian.\n\nO conhecimento sobre o TRPV1 ajudou a desenvolver pomadas de capsaicina para dor crônica: o estímulo repetido acaba dessensibilizando os nervos da região.",
+    "example": "A hortelã faz o oposto: o mentol ativa outro sensor, o TRPM8, que responde ao frio. Por isso bala de menta parece gelada mesmo em temperatura ambiente.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "Nature, 389, 1997",
+    "topics": [
+      "curiosidades-do-dia-a-dia",
+      "saude-do-corpo",
+      "ciencia"
+    ],
+    "thread_key": "ciencia-do-sabor",
+    "thread_order": 1,
+    "source": {
+      "kind": "artigo",
+      "title": "The capsaicin receptor: a heat-activated ion channel in the pain pathway",
+      "author": "Michael J. Caterina, David Julius e outros",
+      "public_domain": false,
+      "url": "https://doi.org/10.1038/39807"
+    },
+    "image": {
+      "url": "/cards/dia-pimenta-calor.webp",
+      "alt": "Modelo 3D da molécula de capsaicina, a substância que faz a pimenta arder.",
+      "credit": "Wikimedia Commons",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Capsaicin-3D-vdW.png",
+      "width": 800,
+      "height": 336
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "dia-passaros-pimenta",
+    "card_type": "curiosidade",
+    "title": "Pássaros comem as pimentas mais ardidas sem sentir nada — e a planta “quer” exatamente isso",
+    "body": "A capsaicina afasta mamíferos, mas não incomoda as aves. Num estudo com uma pimenta selvagem, roedores evitaram os frutos, enquanto pássaros os comeram à vontade. Faz sentido para a planta: roedores mastigam e destroem as sementes; as aves as engolem inteiras e as espalham longe, prontas para germinar.",
+    "practice": "Se você cultiva pimenta em casa e os passarinhos atacam os frutos, eles estão fazendo o trabalho de plantio que a pimenta evoluiu para receber.",
+    "explanation": "Joshua Tewksbury e Gary Nabhan estudaram o chiltepin, uma pimenta selvagem do deserto do Arizona e do México. Ofereceram os frutos a roedores do deserto e a aves da região, como o curve-billed thrasher, um pássaro do deserto. Os roedores recusavam os frutos ardidos, mas comiam frutos de uma variedade sem capsaicina. As aves comiam os dois tipos.\n\nEm seguida, testaram as sementes. As que passavam pelo intestino das aves continuavam capazes de germinar; as comidas pelos roedores eram destruídas. A conclusão é a hipótese da dissuasão dirigida: a capsaicina funciona como filtro, afastando quem destrói sementes e deixando passar quem as planta.\n\nAs aves podem fazer isso porque a versão do receptor TRPV1 delas praticamente não responde à capsaicina. É um caso elegante de como uma molécula pode ser arma para uns e indiferente para outros.",
+    "example": "Algumas rações para pássaros vêm com pimenta misturada: os esquilos e ratos param de roubar a comida, e os pássaros continuam comendo normalmente.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "Nature, 412, 2001",
+    "topics": [
+      "curiosidades-do-dia-a-dia",
+      "natureza",
+      "ciencia"
+    ],
+    "thread_key": "ciencia-do-sabor",
+    "thread_order": 2,
+    "source": {
+      "kind": "artigo",
+      "title": "Directed deterrence by capsaicin in chillies",
+      "author": "Joshua J. Tewksbury e Gary P. Nabhan",
+      "public_domain": false,
+      "url": "https://doi.org/10.1038/35086653"
+    },
+    "status": "rascunho"
+  },
+  {
+    "id": "dia-umami-ikeda",
+    "card_type": "curiosidade",
+    "title": "Um químico japonês descobriu o quinto gosto numa sopa de alga — e o chamou de umami",
+    "body": "Por séculos se falou em quatro gostos: doce, salgado, azedo e amargo. Em 1908, Kikunae Ikeda percebeu que o caldo de alga kombu tinha um sabor diferente de todos eles. Ele isolou a substância responsável, o glutamato, e chamou o sabor de umami, algo como “gostoso”. Décadas depois, encontraram receptores próprios para ele na língua.",
+    "practice": "Para dar profundidade a um prato sem exagerar no sal, use ingredientes ricos em umami: tomate maduro, queijo parmesão, cogumelos ou um caldo caseiro.",
+    "explanation": "Ikeda era professor de química na Universidade Imperial de Tóquio. Intrigado com o sabor do dashi, o caldo de kombu usado na cozinha japonesa, ele evaporou grandes quantidades do caldo até obter cristais. Descobriu que eram de ácido glutâmico, um aminoácido comum nas proteínas, e que seus sais davam o sabor marcante do caldo.\n\nEle publicou a descoberta em 1909, numa revista da Sociedade Química de Tóquio, e logo patenteou um método de produzir glutamato monossódico como tempero. A empresa criada para vendê-lo existe até hoje. O artigo original só ganhou tradução completa para o inglês em 2002.\n\nPor muito tempo, cientistas ocidentais trataram o umami como mera combinação dos outros gostos. A situação mudou no começo dos anos 2000, quando foram identificados receptores na língua que respondem especificamente ao glutamato. O umami passou a ser aceito como quinto gosto básico.",
+    "example": "O tomate maduro, o queijo curado e o molho de carne cozido por horas têm muito glutamato livre. É por isso que uma macarronada com molho e parmesão parece tão “completa”.",
+    "question": null,
+    "original_excerpt": null,
+    "reference": "Chemical Senses, 27(9), 2002 (tradução do artigo de 1909)",
+    "topics": [
+      "curiosidades-do-dia-a-dia",
+      "ciencia",
+      "historia"
+    ],
+    "thread_key": "ciencia-do-sabor",
+    "thread_order": 3,
+    "source": {
+      "kind": "artigo",
+      "title": "New Seasonings",
+      "author": "Kikunae Ikeda",
+      "public_domain": false,
+      "url": "https://doi.org/10.1093/chemse/27.9.847"
+    },
+    "image": {
+      "url": "/cards/dia-umami-ikeda.webp",
+      "alt": "O químico Kikunae Ikeda.",
+      "credit": "Autor desconhecido",
+      "license": "Domínio público",
+      "page": "https://commons.wikimedia.org/wiki/File:Kikunae_Ikeda.jpg",
+      "width": 800,
+      "height": 1169
     },
     "status": "rascunho"
   }

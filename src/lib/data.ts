@@ -22,6 +22,20 @@ export const topics = [
   { slug: 'curiosidades-do-dia-a-dia', name: 'Curiosidades do dia a dia' },
 ]
 
+/** A free image (public domain or open licence) from Wikimedia Commons. */
+export interface IdeaImage {
+  url: string
+  /** Describes the picture; also shown as its caption. */
+  alt: string
+  /** Author or holder, as the licence asks to credit. */
+  credit: string
+  license: string
+  /** The file's page on Wikimedia Commons. */
+  page: string
+  width?: number
+  height?: number
+}
+
 export interface Idea {
   id: string
   source: {
@@ -48,6 +62,7 @@ export interface Idea {
   thread_key: string | null
   thread_order: number | null
   status: string
+  image?: IdeaImage | null
 }
 
 const cacheKey = 'faisca:ideas:v2'
