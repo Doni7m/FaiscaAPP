@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type HTMLAttributes, type
 import { createPortal } from 'react-dom'
 import { cacheCardAudio, cardAudioUrl, playCardAudio, setCardPlaybackState, stopCardAudio } from '../lib/cardAudio'
 import { cardTypeLabel, type Idea, type IdeaImage, sourceLabel, topicName } from '../lib/data'
+import { rememberIdea } from '../lib/local'
 import { stopSpeaking } from '../lib/speech'
 import { Icon } from './Icons'
 
@@ -68,6 +69,7 @@ function imageCredit(image: IdeaImage) {
 
 /** The full lesson: explanation, example, original text, practice and a question. */
 export function IdeaReading({ idea, heading: Heading = 'h2' }: { idea: Idea; heading?: 'h1' | 'h2' }) {
+  useEffect(() => { rememberIdea(idea) }, [idea])
   const paragraphs = (idea.explanation ?? '').split(/\n{2,}/).filter(Boolean)
   const url = cardAudioUrl(idea)
   return (

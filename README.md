@@ -22,7 +22,7 @@ npm run preview
 
 Configure `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` conforme [.env.example](.env.example). Aplique as migrações de [supabase/migrations](supabase/migrations) e o catálogo em [supabase/seed.sql](supabase/seed.sql) ao preparar o projeto. Habilite o provedor Google no Supabase Auth e autorize o retorno `/entrar` para cada origem usada pelo site, incluindo `http://localhost:5173/entrar` para desenvolvimento. [Configuração do Google no Supabase](https://supabase.com/docs/guides/auth/social-sign-in/auth-google).
 
-Temas, preferências e resultados do questionário são sincronizados com a conta. O dispositivo guarda curtidas, ideias salvas, dados de leitura e alterações aguardando sincronização. Os dados de leitura da prévia anterior continuam acessíveis pelo modo sem conta. O Perfil permite refazer ou apagar o resultado.
+Temas, preferências, resultados do questionário e IDs dos cards vistos são sincronizados com a conta. O feed usa esses IDs para mostrar ideias inéditas e oferece uma revisão quando o catálogo se esgota. O dispositivo guarda curtidas, ideias salvas, tempo de leitura e alterações aguardando sincronização. Os dados de leitura da prévia anterior continuam acessíveis pelo modo sem conta. O Perfil permite refazer ou apagar o resultado.
 
 ## Instalar no iPhone
 

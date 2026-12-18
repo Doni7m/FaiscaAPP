@@ -1,6 +1,7 @@
 import type { Session } from '@supabase/supabase-js'
 import { useSyncExternalStore } from 'react'
-import { acknowledgePreferences, activateLocalAccount, readLocal, restoreAccount, subscribeLocal } from './local'
+import { catalogSource, ideaById } from './data'
+import { acknowledgePreferences, activateLocalAccount, readLocal, restoreAccount, restoreSeen, subscribeLocal } from './local'
 import { isTraitScores, type GenderIdentity, type SexAtBirth } from './personality'
 import { supabase } from './supabase'
 
@@ -14,6 +15,10 @@ interface AccountConnection {
   userId: string
   timer?: number
   saving: boolean
+  historyTimer?: number
+  syncingHistory: boolean
+  refreshHistory: boolean
+  remoteSeen: Set<string> | null
 }
 
 interface RemoteProfile {
@@ -56,7 +61,10 @@ function acceptSession(session: Session | null) {
     return
   }
   window.clearTimeout(connection?.timer)
-  const next = session ? { userId: session.user.id, saving: false } : null
+  window.clearTimeout(connection?.historyTimer)
+  const next: AccountConnection | null = session ? {
+    userId: session.user.id, saving: false, syncingHistory: false, refreshHistory: false, remoteSeen: null,
+  } : null
   connection = next
   setAccount({ session, status: next ? 'loading' : 'ready', syncError: false })
   activateLocalAccount(next?.userId ?? null)
@@ -71,6 +79,7 @@ async function hydrate(current: AccountConnection) {
     const [visit, topics] = await Promise.all([
       supabase.rpc('register_visit').abortSignal(signal).single().overrideTypes<RemoteProfile, { merge: false }>(),
       supabase.from('user_topic_weights').select('topic_slug').eq('user_id', current.userId).eq('selected', true).abortSignal(signal),
+      refreshSeen(current, signal).catch(() => undefined),
     ])
     if (connection !== current) return
     const profile = visit.data
@@ -89,10 +98,12 @@ async function hydrate(current: AccountConnection) {
     })
     setAccount({ status: 'ready' })
     scheduleSave()
+    scheduleHistory()
   } catch {
     if (connection !== current) return
     setAccount({ status: readLocal().accountLoaded ? 'ready' : 'unavailable' })
     scheduleSave()
+    scheduleHistory()
   }
 }
 
@@ -129,6 +140,73 @@ function scheduleSave() {
   current.timer = window.setTimeout(() => void save(current), 300)
 }
 
+async function refreshSeen(current: AccountConnection, signal: AbortSignal) {
+  if (!supabase || connection !== current) return
+  const pageSize = 500
+  const seen = new Set<string>()
+  for (let offset = 0; connection === current; offset += pageSize) {
+    const { data, error } = await supabase.from('idea_views').select('idea_id').eq('user_id', current.userId)
+      .order('id').range(offset, offset + pageSize - 1).abortSignal(signal)
+    if (error) throw error
+    for (const row of data) seen.add(row.idea_id)
+    if (data.length < pageSize) break
+  }
+  if (connection !== current) return
+  current.remoteSeen = seen
+  restoreSeen(seen)
+}
+
+async function syncHistory(current: AccountConnection) {
+  if (!supabase || connection !== current || current.syncingHistory || !navigator.onLine) return
+  current.syncingHistory = true
+  let success = false
+  let synced = readLocal().seen
+  try {
+    if (current.refreshHistory || !current.remoteSeen) {
+      current.refreshHistory = false
+      await refreshSeen(current, AbortSignal.timeout(6000))
+    }
+    const remote = current.remoteSeen
+    if (connection !== current || !remote) return
+
+    synced = readLocal().seen
+    // O catálogo ao vivo evita enviar IDs antigos que já saíram do banco.
+    const missing = synced.filter(id => !remote.has(id) && (catalogSource !== 'supabase' || ideaById.has(id)))
+    for (let offset = 0; offset < missing.length && connection === current; offset += 100) {
+      let batch = missing.slice(offset, offset + 100)
+      if (catalogSource !== 'supabase') {
+        const { data, error } = await supabase.from('ideas').select('id').in('id', batch)
+          .abortSignal(AbortSignal.timeout(6000))
+        if (error) throw error
+        if (connection !== current) return
+        batch = data.map(row => row.id)
+      }
+      if (!batch.length) continue
+      const { error } = await supabase.from('idea_views')
+        .insert(batch.map(idea_id => ({ user_id: current.userId, idea_id })))
+        .abortSignal(AbortSignal.timeout(6000))
+      if (error) throw error
+      for (const id of batch) remote.add(id)
+    }
+    success = true
+  } catch {
+    // Releia o banco depois de uma falha, inclusive se a escrita tiver sido concluída.
+    current.remoteSeen = null
+  } finally {
+    current.syncingHistory = false
+    if (connection === current && (current.refreshHistory || (success && synced !== readLocal().seen))) scheduleHistory()
+  }
+}
+
+function scheduleHistory(refresh = false) {
+  const current = connection
+  if (!current || account.status !== 'ready' || !navigator.onLine) return
+  if (refresh) current.refreshHistory = true
+  if (current.syncingHistory) return
+  window.clearTimeout(current.historyTimer)
+  current.historyTimer = window.setTimeout(() => void syncHistory(current), 300)
+}
+
 export function retryAccount() {
   if (connection && account.status === 'unavailable') {
     setAccount({ status: 'loading' })
@@ -136,12 +214,23 @@ export function retryAccount() {
     return
   }
   scheduleSave()
+  scheduleHistory(true)
 }
 
 let pending = readLocal().pending
+let seen = readLocal().seen
 subscribeLocal(() => {
-  if (pending === readLocal().pending) return
-  pending = readLocal().pending
-  scheduleSave()
+  const state = readLocal()
+  if (pending !== state.pending) {
+    pending = state.pending
+    scheduleSave()
+  }
+  if (seen !== state.seen) {
+    seen = state.seen
+    scheduleHistory()
+  }
 })
 window.addEventListener('online', retryAccount)
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) scheduleHistory(true)
+})

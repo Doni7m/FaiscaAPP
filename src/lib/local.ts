@@ -29,6 +29,7 @@ export interface LocalState {
   saved: string[]
   liked: string[]
   recent: string[]
+  seen: string[]
   views: View[]
   engagements: { ideaId: string; date: string; type: 'share' | 'deepen' }[]
 }
@@ -45,6 +46,7 @@ function initialState(): LocalState {
     saved: [],
     liked: [],
     recent: [],
+    seen: [],
     views: [],
     engagements: [],
   }
@@ -53,7 +55,11 @@ function initialState(): LocalState {
 function loadLocal(): LocalState {
   try {
     const stored = localStorage.getItem(storageKey)
-    if (stored) return { ...initialState(), ...JSON.parse(stored) }
+    if (stored) {
+      const state: LocalState = { ...initialState(), ...JSON.parse(stored) }
+      state.seen = [...new Set([...state.seen, ...state.recent, ...state.views.map(view => view.ideaId)])]
+      return state
+    }
   } catch {
     // The app can still run for this visit if browser storage is unavailable.
   }
@@ -98,13 +104,22 @@ export function useLocal() {
   return useSyncExternalStore(subscribeLocal, readLocal)
 }
 
-function writeLocal(next: LocalState) {
-  local = next
+function writeLocal(next: LocalState, reset = false) {
   try {
+    // Outras abas podem ter gravado cards vistos antes de recebermos o evento storage.
+    const stored = reset ? null : localStorage.getItem(storageKey)
+    if (stored) {
+      const { seen } = JSON.parse(stored) as Partial<LocalState>
+      if (Array.isArray(seen)) {
+        const merged = [...new Set([...next.seen, ...seen])]
+        if (merged.length !== next.seen.length) next = { ...next, seen: merged }
+      }
+    }
     localStorage.setItem(storageKey, JSON.stringify(next))
   } catch {
     // Reading and interactions remain available in memory.
   }
+  local = next
   notifyLocal()
 }
 
@@ -115,7 +130,7 @@ export function resetLocal(userId?: string) {
     return
   }
   closeSession()
-  writeLocal(initialState())
+  writeLocal(initialState(), true)
 }
 
 export function finishOnboarding(choices: Record<string, boolean>) {
@@ -197,8 +212,14 @@ export function getSaved(state: LocalState) {
 }
 
 export function rememberIdea(idea: Idea) {
-  if (local.recent[0] === idea.id) return
-  writeLocal({ ...local, recent: [idea.id, ...local.recent.filter(id => id !== idea.id)].slice(0, 30) })
+  const seen = local.seen.includes(idea.id) ? local.seen : [...local.seen, idea.id]
+  if (local.recent[0] === idea.id && seen === local.seen) return
+  writeLocal({ ...local, seen, recent: [idea.id, ...local.recent.filter(id => id !== idea.id)].slice(0, 30) })
+}
+
+export function restoreSeen(ids: Iterable<string>) {
+  const seen = [...new Set([...local.seen, ...ids])]
+  if (seen.length !== local.seen.length) writeLocal({ ...local, seen })
 }
 
 function dayKey(date: Date) {

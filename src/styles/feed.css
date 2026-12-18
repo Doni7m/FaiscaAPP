@@ -13,6 +13,18 @@
   line-height: 1.4;
 }
 
+.fa-feed-review {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  color: var(--ink-muted);
+}
+
+.fa-feed-review p { margin: 0; }
+
 .fa-feed-viewport {
   position: relative;
   flex: 1;

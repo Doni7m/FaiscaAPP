@@ -25,7 +25,7 @@ function Information({ privacy }: { privacy: boolean }) {
     {privacy
       ? <>
         <p>O Faísca usa os temas que você escolhe e suas interações com as ideias para organizar o feed. O questionário opcional gera cinco pontuações. As respostas individuais são descartadas ao sair do questionário. Gênero e sexo são opcionais e ficam restritos ao seu perfil.</p>
-        <p>Com uma conta Google, o Faísca sincroniza seus temas, preferências e resultado do questionário com a sua conta. Ideias guardadas, curtidas e histórico de leitura ficam neste navegador. Você pode apagar o questionário da conta ou limpar os dados deste aparelho no Perfil.</p>
+        <p>Com uma conta Google, o Faísca sincroniza seus temas, preferências, resultado do questionário e os cards que você já viu. O tempo de leitura, as ideias guardadas e as curtidas ficam neste navegador. Você pode apagar o questionário da conta ou limpar os dados deste aparelho no Perfil.</p>
       </>
       : <p>Esta é uma prévia do Faísca. As ideias estão em revisão editorial e mostram suas fontes para consulta.</p>}
     <Link className="fa-btn fa-btn-outline" to="/">Voltar</Link>

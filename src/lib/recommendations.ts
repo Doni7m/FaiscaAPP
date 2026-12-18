@@ -7,7 +7,7 @@ export interface Recommendation {
   discovery?: { relatedTopic: string | null }
 }
 
-type ReadingSignals = Pick<LocalState, 'interests' | 'onboardingDone' | 'personalization' | 'views' | 'liked' | 'saved' | 'engagements' | 'recent'>
+type ReadingSignals = Pick<LocalState, 'interests' | 'onboardingDone' | 'personalization' | 'views' | 'liked' | 'saved' | 'engagements' | 'recent' | 'seen'>
 
 const dayMs = 86400000
 const halfLifeDays = 21
@@ -114,7 +114,8 @@ export function recommend(
   }
 
   const placed = new Set(prefix.map(({ idea }) => idea.id))
-  const pending = catalog.filter(idea => !placed.has(idea.id)).map(idea => {
+  const seen = new Set(state.seen)
+  const pending = catalog.filter(idea => !placed.has(idea.id) && !seen.has(idea.id)).map(idea => {
     let mean = 0
     let uncertainty = 0
     let relatedTopic: string | null = null

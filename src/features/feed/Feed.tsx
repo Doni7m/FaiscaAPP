@@ -21,31 +21,13 @@ interface FeedProps {
   onSessionLimit?: (summary: SessionSummary) => void
 }
 
-let lastFeedId: string | undefined
-let lastOrder: Recommendation[] | undefined
-let lastScope: string | undefined
-let lastPreferences = ''
-
-function currentDeck(): Recommendation[] {
+function feedDeck(reviewing = false, prefix: Recommendation[] = [], count = 8): Recommendation[] {
   const state = readLocal()
-  const scope = readLocalScope()
-  const preferences = JSON.stringify([state.interests, state.personalization?.version, state.personalization?.scores])
-  const resume = lastScope !== scope
-  if (resume || lastPreferences !== preferences) {
-    lastScope = scope
-    lastPreferences = preferences
-    lastFeedId = resume ? state.recent[0] : undefined
-    lastOrder = undefined
-  }
   if (!navigator.onLine) return state.recent.flatMap(id => {
     const idea = ideaById.get(id)
     return idea ? [{ idea }] : []
   })
-  if (!lastOrder) {
-    const previous = lastFeedId ? ideaById.get(lastFeedId) : undefined
-    lastOrder = recommend(ideas, state, previous ? [{ idea: previous }] : [])
-  }
-  return lastOrder
+  return recommend(ideas, reviewing ? { ...state, seen: [] } : state, prefix, count)
 }
 
 function motionBehavior(): ScrollBehavior {
@@ -205,6 +187,10 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
   useLayoutEffect(() => {
     ref.current?.showModal()
   }, [])
+  const displayed = cards[index]
+  useEffect(() => {
+    if (displayed) rememberIdea(displayed)
+  }, [displayed])
 
   function next() {
     if (index + 1 === cards.length) onExit()
@@ -260,9 +246,11 @@ function Thread({ initial, onExit }: { initial: Idea; onExit: () => void }) {
 }
 
 export default function Feed({ onSessionLimit }: FeedProps) {
-  const [deck, setDeck] = useState(currentDeck)
+  const { seen } = useLocal()
+  const [deck, setDeck] = useState(() => feedDeck())
   const [offline, setOffline] = useState(!navigator.onLine)
-  const [activeId, setActiveId] = useState(() => deck.find(({ idea }) => idea.id === lastFeedId)?.idea.id ?? deck[0]?.idea.id)
+  const [reviewing, setReviewing] = useState(false)
+  const [activeId, setActiveId] = useState(() => deck[0]?.idea.id)
   const [thread, setThread] = useState<Idea | null>(null)
   const [message, setMessage] = useState<{ text: string; shared?: { ideaId: string; label: string } } | null>(null)
   const [shared, setShared] = useState<Idea | null>(null)
@@ -284,7 +272,8 @@ export default function Feed({ onSessionLimit }: FeedProps) {
   }
 
   function beginReading(id: string | undefined) {
-    if (!id || document.hidden || pauseReading.current || reading.current?.idea.id === id) return
+    if (!id || document.hidden || pauseReading.current || reading.current?.idea.id === id
+        || scope.current !== readLocalScope()) return
     const idea = ideaById.get(id)
     if (!idea) return
     endReading()
@@ -298,16 +287,23 @@ export default function Feed({ onSessionLimit }: FeedProps) {
     if (lane && slide) lane.scrollTo({ top: slide.offsetTop, behavior })
   }
 
-  useLayoutEffect(() => {
-    const index = deck.findIndex(({ idea }) => idea.id === lastFeedId)
-    slideTo(Math.max(0, index), 'auto')
-  }, [offline])
+  function changeDeck(next: Recommendation[]) {
+    endReading()
+    active.current = next[0]?.idea.id
+    setActiveId(active.current)
+    setDeck(next)
+    viewport.current?.scrollTo({ top: 0, behavior: 'auto' })
+  }
+
+  function toggleReview() {
+    setReviewing(!reviewing)
+    changeDeck(feedDeck(!reviewing))
+  }
 
   useEffect(() => {
     function syncConnection() {
-      endReading()
       setOffline(!navigator.onLine)
-      setDeck(currentDeck())
+      changeDeck(feedDeck(reviewing))
     }
     window.addEventListener('online', syncConnection)
     window.addEventListener('offline', syncConnection)
@@ -315,7 +311,18 @@ export default function Feed({ onSessionLimit }: FeedProps) {
       window.removeEventListener('online', syncConnection)
       window.removeEventListener('offline', syncConnection)
     }
-  }, [])
+  }, [reviewing])
+
+  useEffect(() => {
+    if (offline || reviewing) return
+    const viewed = new Set(seen)
+    setDeck(current => {
+      // Preserve the active card and the cards the reader can scroll back to.
+      const currentIndex = current.findIndex(({ idea }) => idea.id === active.current)
+      const next = current.filter(({ idea }, index) => index <= currentIndex || !viewed.has(idea.id))
+      return next.length === current.length ? current : feedDeck(false, next, current.length - next.length)
+    })
+  }, [seen, offline, reviewing])
 
   useEffect(() => {
     const lane = viewport.current
@@ -329,16 +336,11 @@ export default function Feed({ onSessionLimit }: FeedProps) {
         if (!id) return
         if (active.current && active.current !== id) touchSession()
         active.current = id
-        lastFeedId = id
         setActiveId(id)
         beginReading(id)
         const index = deck.findIndex(({ idea }) => idea.id === id)
         if (navigator.onLine && index >= deck.length - 2 && index >= 0) {
-          const next = recommend(ideas, readLocal(), deck, 4)
-          if (next !== deck) {
-            lastOrder = next
-            setDeck(next)
-          }
+          setDeck(current => feedDeck(reviewing, current, 4))
         }
       } else if (entries.some(entry => (entry.target as HTMLElement).dataset.ideaId === reading.current?.idea.id)) {
         endReading()
@@ -357,7 +359,7 @@ export default function Feed({ onSessionLimit }: FeedProps) {
       resize.disconnect()
       observer?.disconnect()
     }
-  }, [deck])
+  }, [deck, reviewing])
 
   useEffect(() => {
     startSession()
@@ -447,7 +449,9 @@ export default function Feed({ onSessionLimit }: FeedProps) {
   }
 
   const index = deck.findIndex(({ idea }) => idea.id === activeId)
-  const atEnd = deck.length > 1 && (offline || deck.length === ideas.length)
+  const atEnd = deck.length > 1 && (offline || (reviewing && deck.length === ideas.length))
+  const exhausted = !offline && !reviewing && ideas.length > 0 && ideas.length <= seen.length
+    && ideas.every(idea => seen.includes(idea.id))
 
   function onFeedKeyDown(event: KeyboardEvent) {
     if ((event.target as Element).closest('dialog')) return
@@ -461,6 +465,12 @@ export default function Feed({ onSessionLimit }: FeedProps) {
   return (
     <main className="fa-feed">
       {offline && <p className="fa-feed-offline" role="status">Sem conexão. Mostrando ideias recentes.</p>}
+      {!offline && (exhausted || reviewing) && <div className="fa-feed-review">
+        <p role="status">{reviewing ? 'Revendo ideias' : 'Você viu todos os cards.'}</p>
+        <Button className="fa-btn-sm" variant="outline" onClick={toggleReview}>
+          {reviewing ? 'Voltar às novidades' : 'Rever cards'}
+        </Button>
+      </div>}
       <div ref={viewport} className="fa-feed-viewport" aria-label="Feed de ideias" tabIndex={0} onKeyDown={onFeedKeyDown}>
         {deck.map(({ idea, discovery }, position) => (
           <FeedSlide key={idea.id} idea={idea} active={idea.id === activeId}
@@ -470,7 +480,7 @@ export default function Feed({ onSessionLimit }: FeedProps) {
             onShare={() => void share(idea)} onThread={() => openThread(idea)}
             onRestart={atEnd && position === deck.length - 1 ? () => slideTo(0, 'auto') : undefined}/>
         ))}
-        {!deck.length && <p className="fa-feed-empty">{offline
+        {!deck.length && !exhausted && <p className="fa-feed-empty">{offline
           ? 'As ideias que você abrir ficam disponíveis aqui quando estiver sem conexão.'
           : 'As ideias estão indisponíveis agora. Atualize o feed para tentar novamente.'}</p>}
       </div>
